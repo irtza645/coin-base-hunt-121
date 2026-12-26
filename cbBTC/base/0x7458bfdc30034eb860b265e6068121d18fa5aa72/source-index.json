@@ -1,0 +1,97 @@
+[
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol",
+    "sha256": "b8e15c76105f03b9d0025f6844aa2bc24e81e8acd54af0970ad5c0cd31f72d5e"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/FiatTokenV2.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/FiatTokenV2.sol",
+    "sha256": "85f8d9cdaef812164d07400b70fe252f9bffa0c5d0046fe9c2a19b776df37dd9"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1.1/FiatTokenV1_1.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1.1/FiatTokenV1_1.sol",
+    "sha256": "75f516c3ee9334d0ff16b36e92a36e3a381253dafbfb3dad2a18b319e6dc37e7"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/AbstractFiatTokenV2.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/AbstractFiatTokenV2.sol",
+    "sha256": "021276c706647ba1c7e48fc0d77354c1e7236e9e5016fa53ee9fadddc2ddf5d6"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/util/EIP712.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/util/EIP712.sol",
+    "sha256": "c779f54e46bc7c1209619bb18999fffab74a6f6585680c02e2b592600d054752"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/EIP712Domain.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/EIP712Domain.sol",
+    "sha256": "5c1126773bb9f4224ed070d691888bb5286f37fcde89de59756174da0f3df0bd"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/EIP3009.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/EIP3009.sol",
+    "sha256": "8ef923619fd43c62bb686d9ebadf35e51405441a06649ec0dfda25c283098bba"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v2/EIP2612.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v2/EIP2612.sol",
+    "sha256": "39701b30144858717f89aabb67614a916d8003cd71c32caf84fd6e2ed10b004e"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1/FiatTokenV1.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1/FiatTokenV1.sol",
+    "sha256": "8a5d5f9cd90f28f6a7fca12b5a63b5bd979fa58979b949e4b79dd2c547b1666b"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1.1/Rescuable.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1.1/Rescuable.sol",
+    "sha256": "44932b3a48bc979a5e4e983abd19a07a6268fd17b1df08da2c8342f871f6a7cd"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1/AbstractFiatTokenV1.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1/AbstractFiatTokenV1.sol",
+    "sha256": "180281417397c9e75dda09cd3d99a8ad35c3b42626ba69ef62704eda24e88392"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/util/ECRecover.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/util/ECRecover.sol",
+    "sha256": "b01e9c19a9f9c6fe5019399cbd384695bd5001991f48fac6749bcfe401f0c4e7"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/math/SafeMath.sol",
+    "sha256": "aa64549e1edf3bd55b4a5f7404edfae8ef704f3fbd0735cdd330b380c118e067"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1/Ownable.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1/Ownable.sol",
+    "sha256": "0e0ef6d0fc9e4e86568a281485ed73963e808f92462f72d3ce86f5e24557c0f4"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1/Pausable.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1/Pausable.sol",
+    "sha256": "087f0eb221cb28b36e1522d9a54ad8567db302f1f137cdcf32e2f387de1c2fe1"
+  },
+  {
+    "compilerPath": "lib/stablecoin-evm/contracts/v1/Blacklistable.sol",
+    "archivePath": "sources/lib/stablecoin-evm/contracts/v1/Blacklistable.sol",
+    "sha256": "d1e8fe82c7e77ca626c27c4205dac994e6c0c97e18f86cb17559d952df8425eb"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "sha256": "331d81d1058f809dc5b3cbae3438ed4e38cd1117778ca2ef2d207a8c46b4085c"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/SafeERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/SafeERC20.sol",
+    "sha256": "305ffee5fb590e99c62b777087253ddeb22eaf0d20c6e8075178210ab3eff73f"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "65e6644738743b23ab1dc72cce8426f0fd6ea5dd96e87a7e16fbb0c4ccbb1633"
+  }
+]

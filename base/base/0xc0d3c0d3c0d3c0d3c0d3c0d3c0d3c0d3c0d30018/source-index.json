@@ -1,0 +1,602 @@
+[
+  {
+    "compilerPath": "contracts/universal/Proxy.sol",
+    "archivePath": "sources/contracts/universal/Proxy.sol",
+    "sha256": "a060031b8c6e8a13fea7027e602a84741ca07a3ccd472ee26d0a61008aec53fd"
+  },
+  {
+    "compilerPath": "contracts/universal/ProxyAdmin.sol",
+    "archivePath": "sources/contracts/universal/ProxyAdmin.sol",
+    "sha256": "e2c4aead84accbb297e0933656e5163e4d14e935d81658bca955fa6bd508ac41"
+  },
+  {
+    "compilerPath": "contracts/legacy/AddressManager.sol",
+    "archivePath": "sources/contracts/legacy/AddressManager.sol",
+    "sha256": "1edafdd332a2b64d03dbc2fb8e47c2b76c9c0228d53df4419f876c91069bf055"
+  },
+  {
+    "compilerPath": "contracts/legacy/L1ChugSplashProxy.sol",
+    "archivePath": "sources/contracts/legacy/L1ChugSplashProxy.sol",
+    "sha256": "666723aef99d628b90d0316676638c480c1c908741a96b48ff7ed880365f699d"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/Context.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/access/Ownable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/access/Ownable.sol",
+    "archivePath": "sources/@openzeppelin/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/utils/Context.sol",
+    "archivePath": "sources/@openzeppelin/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "src/universal/ProxyAdmin.sol",
+    "archivePath": "sources/src/universal/ProxyAdmin.sol",
+    "sha256": "3b3169bcf65d6d9d309d920c8f23e6f6ce8b2d11839c0cc3fd7cdd684b08b6c3"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "compilerPath": "src/universal/Proxy.sol",
+    "archivePath": "sources/src/universal/Proxy.sol",
+    "sha256": "f79733276121da9b1bf45403e9495f07ac3cd03ebd061b8f1b4878ae535bdacd"
+  },
+  {
+    "compilerPath": "src/legacy/AddressManager.sol",
+    "archivePath": "sources/src/legacy/AddressManager.sol",
+    "sha256": "39b048cdcd98d819fc6705bf12b45dfe9a39a056395e112b60b564d8c0f25987"
+  },
+  {
+    "compilerPath": "src/legacy/L1ChugSplashProxy.sol",
+    "archivePath": "sources/src/legacy/L1ChugSplashProxy.sol",
+    "sha256": "2a0f9bfa46aace042ee7414acd6c7616c9eef342b1dcfd79c95ba7390c33fbd7"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "ae1d87b687c6877f2bc27a38d08b99543ee7fffc3a052b88f53588f98ad9734c"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "src/L1/ResourceMetering.sol",
+    "archivePath": "sources/src/L1/ResourceMetering.sol",
+    "sha256": "d1f4f5de9fef22e970f2116947c09e160eb8fdef846198bd95b4ba4abbd1dce4"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4"
+  },
+  {
+    "compilerPath": "src/libraries/Burn.sol",
+    "archivePath": "sources/src/libraries/Burn.sol",
+    "sha256": "80d2554db986103727f6e7e7337d86310777466b5830139743c2f484d18d0f06"
+  },
+  {
+    "compilerPath": "src/libraries/Arithmetic.sol",
+    "archivePath": "sources/src/libraries/Arithmetic.sol",
+    "sha256": "830759d96a3cef4c1d66f051e5189a3c9e3d9ea60e85512195279613185b3021"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4"
+  },
+  {
+    "compilerPath": "lib/solmate/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/lib/solmate/src/utils/FixedPointMathLib.sol",
+    "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb"
+  },
+  {
+    "compilerPath": "src/L1/interfaces/IResourceMetering.sol",
+    "archivePath": "sources/src/L1/interfaces/IResourceMetering.sol",
+    "sha256": "d652813512d3332f574857fa139000eb4c717367073c7edd30127187b4c0255a"
+  },
+  {
+    "compilerPath": "src/legacy/interfaces/IL1ChugSplashProxy.sol",
+    "archivePath": "sources/src/legacy/interfaces/IL1ChugSplashProxy.sol",
+    "sha256": "e36bcd687ba65790282bd5f9d043246d918e7e3b11f91ee7d9b8ec3d725caf4f"
+  },
+  {
+    "compilerPath": "src/universal/interfaces/IStaticERC1967Proxy.sol",
+    "archivePath": "sources/src/universal/interfaces/IStaticERC1967Proxy.sol",
+    "sha256": "96fca556d19436ba21e963be7f868427ff15393e7b14d52305afd77376f818be"
+  },
+  {
+    "compilerPath": "src/legacy/interfaces/IAddressManager.sol",
+    "archivePath": "sources/src/legacy/interfaces/IAddressManager.sol",
+    "sha256": "b27d15dc19439c5a986163c18fde79c6cb0302a0eedfd8757b941e63d29582ba"
+  },
+  {
+    "compilerPath": "src/universal/interfaces/IOwnable.sol",
+    "archivePath": "sources/src/universal/interfaces/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  },
+  {
+    "compilerPath": "src/universal/interfaces/IProxy.sol",
+    "archivePath": "sources/src/universal/interfaces/IProxy.sol",
+    "sha256": "afa99a5f272864370cc880c94480f128fe3f6e322475fcc18555e6bd35395f76"
+  },
+  {
+    "compilerPath": "contracts/L1/L1CrossDomainMessenger.sol",
+    "archivePath": "sources/contracts/L1/L1CrossDomainMessenger.sol",
+    "sha256": "3c8607fec715ba789ecae43b26b86a503be9c1a361ca21c4172b0be060db7715"
+  },
+  {
+    "compilerPath": "contracts/L1/L1ERC721Bridge.sol",
+    "archivePath": "sources/contracts/L1/L1ERC721Bridge.sol",
+    "sha256": "861eb5ec67791dc92385ac55c891d6859b364ac2f5b84681cdc8ea67d753e795"
+  },
+  {
+    "compilerPath": "contracts/L1/L1StandardBridge.sol",
+    "archivePath": "sources/contracts/L1/L1StandardBridge.sol",
+    "sha256": "6edf262afabe18ff3543c2a9d66b4d75970ee6434deac79ed5ca884a175842ed"
+  },
+  {
+    "compilerPath": "contracts/L1/L2OutputOracle.sol",
+    "archivePath": "sources/contracts/L1/L2OutputOracle.sol",
+    "sha256": "1520bebb7d654c42cbb99b7ca331b9e6784d88b3593bd97708a7935e83da2c46"
+  },
+  {
+    "compilerPath": "contracts/L1/OptimismPortal.sol",
+    "archivePath": "sources/contracts/L1/OptimismPortal.sol",
+    "sha256": "7913fc47362ed3a5869949bc29d1080375b1f2ef2c31197ed5471e4a58f710d5"
+  },
+  {
+    "compilerPath": "contracts/L1/ResourceMetering.sol",
+    "archivePath": "sources/contracts/L1/ResourceMetering.sol",
+    "sha256": "fcd8755d0f8b9c3169b870dd65994fa22c7ab7ed064c8b2b0021525960621218"
+  },
+  {
+    "compilerPath": "contracts/L1/SystemConfig.sol",
+    "archivePath": "sources/contracts/L1/SystemConfig.sol",
+    "sha256": "afc550f5bd59e58f1e3623a9bab34d45afb9cc98dab99cb12b57651c47454444"
+  },
+  {
+    "compilerPath": "contracts/L2/BaseFeeVault.sol",
+    "archivePath": "sources/contracts/L2/BaseFeeVault.sol",
+    "sha256": "2d8e076ff602b920f63b1df0cfc8b22da5bf623712caabd7721d6eedd0a02121"
+  },
+  {
+    "compilerPath": "contracts/L2/CrossDomainOwnable.sol",
+    "archivePath": "sources/contracts/L2/CrossDomainOwnable.sol",
+    "sha256": "c63497acd97b30c269c91638b6d5f43e80ecf52ebf51c1e747597c8637b193cd"
+  },
+  {
+    "compilerPath": "contracts/L2/CrossDomainOwnable2.sol",
+    "archivePath": "sources/contracts/L2/CrossDomainOwnable2.sol",
+    "sha256": "640d570df5a65a0b6d168c6c58635a544d8a804c6beaf312c8366a385942735a"
+  },
+  {
+    "compilerPath": "contracts/L2/GasPriceOracle.sol",
+    "archivePath": "sources/contracts/L2/GasPriceOracle.sol",
+    "sha256": "0659ee0448cd454677dc9abc3f9f4339ac26dcced87ad4a6e40fd725e9253788"
+  },
+  {
+    "compilerPath": "contracts/L2/L1Block.sol",
+    "archivePath": "sources/contracts/L2/L1Block.sol",
+    "sha256": "2c8171ae2ee3b7f9ba943a8abf5e4fce5e3121642aff88540a5748b6a0d320c1"
+  },
+  {
+    "compilerPath": "contracts/L2/L1FeeVault.sol",
+    "archivePath": "sources/contracts/L2/L1FeeVault.sol",
+    "sha256": "d86f1812986ab2807453b39d1984853b636fa68ac2c09aaf0620745f8727a2fd"
+  },
+  {
+    "compilerPath": "contracts/L2/L2CrossDomainMessenger.sol",
+    "archivePath": "sources/contracts/L2/L2CrossDomainMessenger.sol",
+    "sha256": "1167d061be4ff231722a1d6362cb0d351bd29e5db6bc53c55ba144d43b9eba07"
+  },
+  {
+    "compilerPath": "contracts/L2/L2ERC721Bridge.sol",
+    "archivePath": "sources/contracts/L2/L2ERC721Bridge.sol",
+    "sha256": "c2927bb5749c82dc6260d3e18bf7e3d454a8139531351f44e86645cccd3b16aa"
+  },
+  {
+    "compilerPath": "contracts/L2/L2StandardBridge.sol",
+    "archivePath": "sources/contracts/L2/L2StandardBridge.sol",
+    "sha256": "99babf68db708232615997e9c4e95d723097fa0f0c29e00003c4cd745d2f7242"
+  },
+  {
+    "compilerPath": "contracts/L2/L2ToL1MessagePasser.sol",
+    "archivePath": "sources/contracts/L2/L2ToL1MessagePasser.sol",
+    "sha256": "2ae63c47bd1150ac72e3c4dd08c6fc61271651c9885e94a5e863a9b7b63f0575"
+  },
+  {
+    "compilerPath": "contracts/L2/SequencerFeeVault.sol",
+    "archivePath": "sources/contracts/L2/SequencerFeeVault.sol",
+    "sha256": "56aa3e5eb43324cd607a5e0090eb4420edf206e3b7b159cbcbfe08a902463e7c"
+  },
+  {
+    "compilerPath": "contracts/deployment/PortalSender.sol",
+    "archivePath": "sources/contracts/deployment/PortalSender.sol",
+    "sha256": "05217c6ae3605035d7f85d74a129c0cb54476e96e2f680cd954b86b1679126dd"
+  },
+  {
+    "compilerPath": "contracts/deployment/SystemDictator.sol",
+    "archivePath": "sources/contracts/deployment/SystemDictator.sol",
+    "sha256": "327209171172446ba09217944d991e177a82269c936c2eddfbe4efdbb22f3dbd"
+  },
+  {
+    "compilerPath": "contracts/legacy/DeployerWhitelist.sol",
+    "archivePath": "sources/contracts/legacy/DeployerWhitelist.sol",
+    "sha256": "0bde0d813e23525845d15996642cfcfba7dc5614d4046a28a61d2ef950d9a12b"
+  },
+  {
+    "compilerPath": "contracts/legacy/L1BlockNumber.sol",
+    "archivePath": "sources/contracts/legacy/L1BlockNumber.sol",
+    "sha256": "a20d5efa6e75f1ff11497294338f308e33a27c3fa9154a45cc64d02f1d58d805"
+  },
+  {
+    "compilerPath": "contracts/legacy/LegacyERC20ETH.sol",
+    "archivePath": "sources/contracts/legacy/LegacyERC20ETH.sol",
+    "sha256": "25ab621389edf835a820fd36cd451165cf73abe2f139a6db849060b39f111fe5"
+  },
+  {
+    "compilerPath": "contracts/legacy/LegacyMessagePasser.sol",
+    "archivePath": "sources/contracts/legacy/LegacyMessagePasser.sol",
+    "sha256": "1cc29de0824575a97958754d0f26b285d086668caaba669e4e0878b43ef3b674"
+  },
+  {
+    "compilerPath": "contracts/legacy/ResolvedDelegateProxy.sol",
+    "archivePath": "sources/contracts/legacy/ResolvedDelegateProxy.sol",
+    "sha256": "a9efb41556858b3683efc433b028fbb4e1e5c509dfbf61532e1ed608e9447380"
+  },
+  {
+    "compilerPath": "contracts/libraries/Arithmetic.sol",
+    "archivePath": "sources/contracts/libraries/Arithmetic.sol",
+    "sha256": "56cf15ffced0bb07f625e61ab7848d033ac79f96e2a125ff1e43e8da44639e5b"
+  },
+  {
+    "compilerPath": "contracts/libraries/Burn.sol",
+    "archivePath": "sources/contracts/libraries/Burn.sol",
+    "sha256": "ca79b85b8e51633091a4a290b7f38c3005ccd8a106f59cd2ed2f3778b14e0d45"
+  },
+  {
+    "compilerPath": "contracts/libraries/Bytes.sol",
+    "archivePath": "sources/contracts/libraries/Bytes.sol",
+    "sha256": "53552357fab8d5b0926eaf16dd5713640ec6eca32aa2344025a391cc06c55449"
+  },
+  {
+    "compilerPath": "contracts/libraries/Constants.sol",
+    "archivePath": "sources/contracts/libraries/Constants.sol",
+    "sha256": "380d93b099325502adae1f29aef17c682e324fbdd28027ef0167f8b2aa6a4946"
+  },
+  {
+    "compilerPath": "contracts/libraries/Encoding.sol",
+    "archivePath": "sources/contracts/libraries/Encoding.sol",
+    "sha256": "c3217579eccbe2ad59938c8d3e00a99783fe9f72e805258d19b13d0c431d715e"
+  },
+  {
+    "compilerPath": "contracts/libraries/Hashing.sol",
+    "archivePath": "sources/contracts/libraries/Hashing.sol",
+    "sha256": "f722d1247d730f16f013566397ae0edf5a3d3163aef93f63d9044a36266bca41"
+  },
+  {
+    "compilerPath": "contracts/libraries/Predeploys.sol",
+    "archivePath": "sources/contracts/libraries/Predeploys.sol",
+    "sha256": "38c6e9bff4bf7cdd7dd7d183396f7c3bbacab5b6358342a81418dfa6d98b9c0c"
+  },
+  {
+    "compilerPath": "contracts/libraries/SafeCall.sol",
+    "archivePath": "sources/contracts/libraries/SafeCall.sol",
+    "sha256": "b75f16c42456fcf6022af3a6d6d0f2423ae887e20287d3bb44b531b4ea2c9782"
+  },
+  {
+    "compilerPath": "contracts/libraries/Types.sol",
+    "archivePath": "sources/contracts/libraries/Types.sol",
+    "sha256": "60cfa3bf895e82a091e74267821bec0d36d70512888c2541f3f989850520d5a3"
+  },
+  {
+    "compilerPath": "contracts/libraries/rlp/RLPReader.sol",
+    "archivePath": "sources/contracts/libraries/rlp/RLPReader.sol",
+    "sha256": "8b943b3f30b12a9c57fbe27653e77addb46fd473815b1ed15696e4d0cec96caa"
+  },
+  {
+    "compilerPath": "contracts/libraries/rlp/RLPWriter.sol",
+    "archivePath": "sources/contracts/libraries/rlp/RLPWriter.sol",
+    "sha256": "23b60472f6f24a478e52258cbb652cc54b8376cccc2885b0cb9d7c2ee61155bf"
+  },
+  {
+    "compilerPath": "contracts/libraries/trie/MerkleTrie.sol",
+    "archivePath": "sources/contracts/libraries/trie/MerkleTrie.sol",
+    "sha256": "dfe27728b88de668b00b042d79181bf588758ce68b3247a638d03255beff3b8f"
+  },
+  {
+    "compilerPath": "contracts/libraries/trie/SecureMerkleTrie.sol",
+    "archivePath": "sources/contracts/libraries/trie/SecureMerkleTrie.sol",
+    "sha256": "84796ac92ce02e7cb4b5955aa3727c9ef98096c8e894e76fecaa079858f20720"
+  },
+  {
+    "compilerPath": "contracts/universal/CrossDomainMessenger.sol",
+    "archivePath": "sources/contracts/universal/CrossDomainMessenger.sol",
+    "sha256": "e826eafa329719f16199e6317b6107fe1b5a6737aa3037ae058d04ebcf166a32"
+  },
+  {
+    "compilerPath": "contracts/universal/ERC721Bridge.sol",
+    "archivePath": "sources/contracts/universal/ERC721Bridge.sol",
+    "sha256": "daa23f125cb974e00ae4674b82569460f152454de1121eb49b9ac5739bdcf42f"
+  },
+  {
+    "compilerPath": "contracts/universal/FeeVault.sol",
+    "archivePath": "sources/contracts/universal/FeeVault.sol",
+    "sha256": "bbfab096e6dcfed8fb349f241f2963e42d4b26f428b0645e76c152d9765f3045"
+  },
+  {
+    "compilerPath": "contracts/universal/IOptimismMintableERC20.sol",
+    "archivePath": "sources/contracts/universal/IOptimismMintableERC20.sol",
+    "sha256": "93350a3786c1e48e98bb8331d0121d44c89113fad00d110eca1725815888447f"
+  },
+  {
+    "compilerPath": "contracts/universal/IOptimismMintableERC721.sol",
+    "archivePath": "sources/contracts/universal/IOptimismMintableERC721.sol",
+    "sha256": "4820b682e59cc5905baacb90aeb93c0046de2e35270dc6c6f635576547edf111"
+  },
+  {
+    "compilerPath": "contracts/universal/OptimismMintableERC20.sol",
+    "archivePath": "sources/contracts/universal/OptimismMintableERC20.sol",
+    "sha256": "307f97b32da74d3861089063811f882cd762b7befc6c167fc2d869201c271512"
+  },
+  {
+    "compilerPath": "contracts/universal/OptimismMintableERC20Factory.sol",
+    "archivePath": "sources/contracts/universal/OptimismMintableERC20Factory.sol",
+    "sha256": "9e721d5b19b12f33c06c9fa54d3631215b3db3aac12569dee3fc96ef9b4244cf"
+  },
+  {
+    "compilerPath": "contracts/universal/OptimismMintableERC721.sol",
+    "archivePath": "sources/contracts/universal/OptimismMintableERC721.sol",
+    "sha256": "1a43c66614c6c3dc6e43f6c182450f0451b326effc3a705f10f61dc3247cbbfc"
+  },
+  {
+    "compilerPath": "contracts/universal/OptimismMintableERC721Factory.sol",
+    "archivePath": "sources/contracts/universal/OptimismMintableERC721Factory.sol",
+    "sha256": "b082a010aec0367a7255a377b0f91ea1afba2496cecc4be3630b4e4899d55ec5"
+  },
+  {
+    "compilerPath": "contracts/universal/Semver.sol",
+    "archivePath": "sources/contracts/universal/Semver.sol",
+    "sha256": "8c2e50fcd06dea12601ba125e6a05d5320faa4b6b1ecbd79b748c44e3e9e6f24"
+  },
+  {
+    "compilerPath": "contracts/universal/StandardBridge.sol",
+    "archivePath": "sources/contracts/universal/StandardBridge.sol",
+    "sha256": "3ccecfabf94972adfd5d0c7e174d06c85289ecba610d5de9b70a29d9409c1ece"
+  },
+  {
+    "compilerPath": "contracts/vendor/AddressAliasHelper.sol",
+    "archivePath": "sources/contracts/vendor/AddressAliasHelper.sol",
+    "sha256": "5e50ac377582ca57313e14676ddb32665726e7f331f6e908158c728655798e2e"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/access/OwnableUpgradeable.sol",
+    "sha256": "da66c17044345dc892d85bd7ddc9745d25df0b3dacfba8f84eb87c60d6e40fe3"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/proxy/utils/Initializable.sol",
+    "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/security/PausableUpgradeable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/security/PausableUpgradeable.sol",
+    "sha256": "c05b019a0b3bee8f3fac2da7c929f7d665b97d6d046aa35126615fff11205119"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/security/ReentrancyGuardUpgradeable.sol",
+    "sha256": "b6adbe9bc075b15cfb4b90f1ae020da4c78e3feada056a4c75b875350285c915"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/utils/AddressUpgradeable.sol",
+    "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts-upgradeable/utils/ContextUpgradeable.sol",
+    "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/governance/utils/IVotes.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/governance/utils/IVotes.sol",
+    "sha256": "55fe90680900ea253e4e5b11d9b6ab5c4ff3e85e48ffb94c8b2c29694d01312b"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/ERC20.sol",
+    "sha256": "5031430cc2613c32736d598037d3075985a2a09e61592a013dbd09a5bc2041b8"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/IERC20.sol",
+    "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20Burnable.sol",
+    "sha256": "0344809a1044e11ece2401b4f7288f414ea41fa9d1dad24143c84b737c9fc02e"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol",
+    "sha256": "fb449cd9e8ce63e968e8b5c3d39e64f9928a854fcfa4db33d6a853f890e47fd6"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+    "sha256": "d070a08919d4a38aa08043c687d1fe1522098b212d2e185aedf2f37275b64087"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "sha256": "3e7aa0e0f69eec8f097ad664d525e7b3f0a3fda8dcdd97de5433ddb131db86ef"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC20/utils/SafeERC20.sol",
+    "sha256": "fa36a21bd954262006d806b988e4495562e7b50420775e2aa0deecb596fd1902"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/ERC721.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/ERC721.sol",
+    "sha256": "c4ce07f401588bc4cad5a85a3d224a1cf3eab58c1387c78324e6ebb4e64d584f"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/IERC721.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/IERC721.sol",
+    "sha256": "fde830ac73ef320f7e3ce977b8cf567173f1e479ba86d584498f8362a67a5dc0"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/IERC721Receiver.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/IERC721Receiver.sol",
+    "sha256": "77f0f7340c2da6bb9edbc90ab6e7d3eb8e2ae18194791b827a3e8c0b11a09b43"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/extensions/ERC721Enumerable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/extensions/ERC721Enumerable.sol",
+    "sha256": "3fe180d29fd7da46f504ed3b9edec43105a67c8cb4d4f72908d13fe7a2ceb13f"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+    "sha256": "ec7cb6a8cc0fdad9e3a707146b503d976595a880d24d62c99565787593f3660b"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/token/ERC721/extensions/IERC721Metadata.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/token/ERC721/extensions/IERC721Metadata.sol",
+    "sha256": "f16b861aa1f623ccc5e173f1a82d8cf45b678a7fb81e05478fd17eb2ccb7b37e"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/Address.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/Counters.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/Counters.sol",
+    "sha256": "2fdcb1343e5621385b62e57b5c7775607c272122b6f2dc77da8f84828aa40cd0"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/Strings.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/Strings.sol",
+    "sha256": "34127ad0054df5963b0fd694c1b313d17e9114a2f426b85526d6d976210298ab"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/cryptography/ECDSA.sol",
+    "sha256": "4e45d53327d561848fbcf381262ec5c0ac91b2f1f06432210bf76db55279d945"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/cryptography/draft-EIP712.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/cryptography/draft-EIP712.sol",
+    "sha256": "fc0e6c5d7184bd03b8deae6ca9a48a1eaaecf9f5e4703611aabfb63401e6d43f"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/introspection/ERC165.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/introspection/ERC165.sol",
+    "sha256": "8806a632d7b656cadb8133ff8f2acae4405b3a64d8709d93b0fa6a216a8a6154"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/introspection/ERC165Checker.sol",
+    "sha256": "267e8d6a7788d50fbb80a5f7f048f365b9d71772ea5e7d6eeb2b09aa6ae62ea5"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/math/Math.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/math/Math.sol",
+    "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/math/SafeCast.sol",
+    "sha256": "e44469cf1affcd59005dc9c69df91af9c7b93e6bc4095148232f86ba9e7f749d"
+  },
+  {
+    "compilerPath": "node_modules/@openzeppelin/contracts/utils/math/SignedMath.sol",
+    "archivePath": "sources/node_modules/@openzeppelin/contracts/utils/math/SignedMath.sol",
+    "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4"
+  },
+  {
+    "compilerPath": "node_modules/@rari-capital/solmate/src/utils/Bytes32AddressLib.sol",
+    "archivePath": "sources/node_modules/@rari-capital/solmate/src/utils/Bytes32AddressLib.sol",
+    "sha256": "91bd0f2204eb2a60a10d94c3f0a5f3145bbc699272fbdfc39fe292ef7296b43f"
+  },
+  {
+    "compilerPath": "node_modules/@rari-capital/solmate/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/node_modules/@rari-capital/solmate/src/utils/FixedPointMathLib.sol",
+    "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IL1ChugSplashProxy.sol",
+    "archivePath": "sources/interfaces/legacy/IL1ChugSplashProxy.sol",
+    "sha256": "3185839907b5e07d1d228e4737854d6c73c326eb2f664da6d851a0d376e5c805"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxy.sol",
+    "archivePath": "sources/interfaces/universal/IProxy.sol",
+    "sha256": "afa99a5f272864370cc880c94480f128fe3f6e322475fcc18555e6bd35395f76"
+  },
+  {
+    "compilerPath": "interfaces/universal/IStaticERC1967Proxy.sol",
+    "archivePath": "sources/interfaces/universal/IStaticERC1967Proxy.sol",
+    "sha256": "96fca556d19436ba21e963be7f868427ff15393e7b14d52305afd77376f818be"
+  }
+]

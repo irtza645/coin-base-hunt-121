@@ -1,0 +1,2069 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "GameType",
+            "name": "gameType_",
+            "type": "uint32"
+          },
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "anchorStateRegistry_",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IDelayedWETH",
+            "name": "delayedWETH",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IVerifier",
+            "name": "teeVerifier",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IVerifier",
+            "name": "zkVerifier",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "teeImageHash",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "rangeHash",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "aggregateHash",
+                "type": "bytes32"
+              }
+            ],
+            "internalType": "struct AggregateVerifier.ZkHashes",
+            "name": "zkHashes",
+            "type": "tuple"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "configHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "l2ChainId",
+            "type": "uint256"
+          },
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "slowBlockInterval",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "slowIntermediateBlockInterval",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "fastBlockInterval",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "fastIntermediateBlockInterval",
+                "type": "uint256"
+              }
+            ],
+            "internalType": "struct AggregateVerifier.IntervalConfig",
+            "name": "intervalConfig",
+            "type": "tuple"
+          },
+          {
+            "components": [
+              {
+                "internalType": "contract IProtocolVersions",
+                "name": "protocolVersions",
+                "type": "address"
+              },
+              {
+                "internalType": "uint256",
+                "name": "genesisBlockNumber",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint64",
+                "name": "genesisTimestamp",
+                "type": "uint64"
+              },
+              {
+                "internalType": "uint64",
+                "name": "blockTime",
+                "type": "uint64"
+              }
+            ],
+            "internalType": "struct AggregateVerifier.ScheduleConfig",
+            "name": "scheduleConfig",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "AlreadyInitialized",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "enum AggregateVerifier.ProofType",
+            "name": "proofType",
+            "type": "uint8"
+          }
+        ],
+        "name": "AlreadyProven",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "BondTransferFailed",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ClaimAlreadyResolved",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GameNotFinalized",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GameNotInProgress",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GameNotOver",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GameNotResolved",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GameOver",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "GamePaused",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "intermediateRoot",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "claim",
+            "type": "bytes32"
+          }
+        ],
+        "name": "IntermediateRootMismatch",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "IntermediateRootSameAsProposed",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "slowBlockInterval",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "slowIntermediateBlockInterval",
+            "type": "uint256"
+          }
+        ],
+        "name": "InvalidBlockInterval",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidIntermediateRootIndex",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidL2BlockTime",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidParentGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidProof",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidProofType",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "claimed",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "actual",
+            "type": "bytes32"
+          }
+        ],
+        "name": "L1OriginHashMismatch",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "l1OriginNumber",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "currentBlock",
+            "type": "uint256"
+          }
+        ],
+        "name": "L1OriginInFuture",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "l1OriginNumber",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "currentBlock",
+            "type": "uint256"
+          }
+        ],
+        "name": "L1OriginTooOld",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "blockNumber",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "genesisBlockNumber",
+            "type": "uint256"
+          }
+        ],
+        "name": "L2BlockBeforeGenesis",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint64",
+            "name": "claimTimestamp",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint256",
+            "name": "l1Timestamp",
+            "type": "uint256"
+          }
+        ],
+        "name": "L2TimestampInFuture",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "blockNumber",
+            "type": "uint256"
+          }
+        ],
+        "name": "L2TimestampOverflow",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "slowCount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "fastCount",
+            "type": "uint256"
+          }
+        ],
+        "name": "MismatchedIntermediateRootCount",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "enum AggregateVerifier.ProofType",
+            "name": "proofType",
+            "type": "uint8"
+          }
+        ],
+        "name": "MissingProof",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NoCreditToClaim",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NotEnoughProofs",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ParentGameNotResolved",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "Reentrancy",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "expectedBlockNumber",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "actualBlockNumber",
+            "type": "uint256"
+          }
+        ],
+        "name": "UnexpectedBlockNumber",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "challenger",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "intermediateRootIndex",
+            "type": "uint256"
+          }
+        ],
+        "name": "Challenged",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "recipient",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          }
+        ],
+        "name": "CreditClaimed",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "nullifier",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "intermediateRootIndex",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes32",
+            "name": "intermediateRoot",
+            "type": "bytes32"
+          }
+        ],
+        "name": "Nullified",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "proposer",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "enum AggregateVerifier.ProofType",
+            "name": "proofType",
+            "type": "uint8"
+          }
+        ],
+        "name": "Proved",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "enum GameStatus",
+            "name": "status",
+            "type": "uint8"
+          }
+        ],
+        "name": "Resolved",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "BLOCKHASH_WINDOW",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "CONFIG_HASH",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "DELAYED_WETH",
+        "outputs": [
+          {
+            "internalType": "contract IDelayedWETH",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "DISPUTE_GAME_FACTORY",
+        "outputs": [
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "EIP2935_CONTRACT",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "EIP2935_WINDOW",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "FAST_BLOCK_INTERVAL",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "FAST_FINALIZATION_DELAY",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "FAST_INTERMEDIATE_BLOCK_INTERVAL",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L2_BLOCK_TIME",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L2_CHAIN_ID",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L2_GENESIS_BLOCK_NUMBER",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L2_GENESIS_TIMESTAMP",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "PROOF_THRESHOLD",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "PROTOCOL_VERSIONS",
+        "outputs": [
+          {
+            "internalType": "contract IProtocolVersions",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "SLOW_BLOCK_INTERVAL",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "SLOW_FINALIZATION_DELAY",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "SLOW_INTERMEDIATE_BLOCK_INTERVAL",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "TEE_IMAGE_HASH",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "TEE_VERIFIER",
+        "outputs": [
+          {
+            "internalType": "contract IVerifier",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "ZK_AGGREGATE_HASH",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "ZK_RANGE_HASH",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "ZK_VERIFIER",
+        "outputs": [
+          {
+            "internalType": "contract IVerifier",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "anchorStateRegistry",
+        "outputs": [
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "bondAmount",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "bondClaimed",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "bondRecipient",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "bondUnlocked",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "proofBytes",
+            "type": "bytes"
+          },
+          {
+            "internalType": "uint256",
+            "name": "intermediateRootIndex",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "intermediateRootToProve",
+            "type": "bytes32"
+          }
+        ],
+        "name": "challenge",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "claimCredit",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "closeGame",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "counteredByIntermediateRootIndexPlusOne",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "createdAt",
+        "outputs": [
+          {
+            "internalType": "Timestamp",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "expectedResolution",
+        "outputs": [
+          {
+            "internalType": "Timestamp",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "extraData",
+        "outputs": [
+          {
+            "internalType": "bytes",
+            "name": "",
+            "type": "bytes"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gameCreator",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gameData",
+        "outputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          },
+          {
+            "internalType": "Claim",
+            "name": "",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "",
+            "type": "bytes"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gameOver",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gameType",
+        "outputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "proof",
+            "type": "bytes"
+          }
+        ],
+        "name": "initializeWithInitData",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "index",
+            "type": "uint256"
+          }
+        ],
+        "name": "intermediateOutputRoot",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "intermediateOutputRoots",
+        "outputs": [
+          {
+            "internalType": "bytes",
+            "name": "",
+            "type": "bytes"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "intermediateOutputRootsCount",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "startingBlock",
+            "type": "uint256"
+          }
+        ],
+        "name": "intervalsForStartingBlock",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1Head",
+        "outputs": [
+          {
+            "internalType": "Hash",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l2SequenceNumber",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "proofBytes",
+            "type": "bytes"
+          },
+          {
+            "internalType": "uint256",
+            "name": "intermediateRootIndex",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "intermediateRootToProve",
+            "type": "bytes32"
+          }
+        ],
+        "name": "nullify",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "parentAddress",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proofCount",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "resolve",
+        "outputs": [
+          {
+            "internalType": "enum GameStatus",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "resolvedAt",
+        "outputs": [
+          {
+            "internalType": "Timestamp",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "rootClaim",
+        "outputs": [
+          {
+            "internalType": "Claim",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "scheduleId",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "startingBlockNumber",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "startingOutputRoot",
+        "outputs": [
+          {
+            "internalType": "Hash",
+            "name": "root",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "l2SequenceNumber",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "startingRootHash",
+        "outputs": [
+          {
+            "internalType": "Hash",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "status",
+        "outputs": [
+          {
+            "internalType": "enum GameStatus",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "teeProver",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "proofBytes",
+            "type": "bytes"
+          }
+        ],
+        "name": "verifyProposalProof",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "wasRespectedGameTypeWhenCreated",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "zkProver",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "errors": {
+        "Reentrancy()": [
+          {
+            "details": "Unauthorized reentrant call."
+          }
+        ]
+      },
+      "events": {
+        "Challenged(address,uint256)": {
+          "params": {
+            "challenger": "The address of the challenger.",
+            "intermediateRootIndex": "The index of the intermediate root that was countered."
+          }
+        },
+        "CreditClaimed(address,uint256)": {
+          "params": {
+            "amount": "The amount of credit claimed.",
+            "recipient": "The address of the recipient."
+          }
+        },
+        "Nullified(address,uint256,bytes32)": {
+          "params": {
+            "intermediateRoot": "The intermediate root.",
+            "intermediateRootIndex": "The index of the intermediate root.",
+            "nullifier": "The address of the nullifier."
+          }
+        },
+        "Proved(address,uint8)": {
+          "params": {
+            "proofType": "The type of proof.",
+            "proposer": "The address of the proposer."
+          }
+        },
+        "Resolved(uint8)": {
+          "params": {
+            "status": "The status of the game."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "anchorStateRegistry()": {
+          "details": "Needed for anchorStateRegistry.isGameRegistered()"
+        },
+        "challenge(bytes,uint256,bytes32)": {
+          "params": {
+            "intermediateRootIndex": "The index of the intermediate root to challenge.",
+            "intermediateRootToProve": "The intermediate root that the proof claims to be correct.",
+            "proofBytes": "The proof bytes."
+          }
+        },
+        "constructor": {
+          "params": {
+            "anchorStateRegistry_": "The anchor state registry.",
+            "configHash": "The hash of the rollup configuration.",
+            "delayedWETH": "The delayed WETH contract.",
+            "gameType_": "The game type.",
+            "intervalConfig": "The slow- and fast-block proposal intervals.",
+            "l2ChainId": "The chain ID of the L2 network.",
+            "scheduleConfig": "Upgrade registry and deterministic L2 timestamp configuration.",
+            "teeImageHash": "The hash of the TEE image.",
+            "teeVerifier": "The TEE verifier.",
+            "zkHashes": "The hashes of the ZK range and aggregate programs.",
+            "zkVerifier": "The ZK verifier."
+          }
+        },
+        "gameData()": {
+          "returns": {
+            "_0": "gameType_ The type of proof system being used.",
+            "_1": "rootClaim_ The root claim of the DisputeGame.",
+            "_2": "extraData_ Any extra data supplied to the dispute game contract by the creator."
+          }
+        },
+        "gameType()": {
+          "details": "For compliance with the IDisputeGame interface."
+        },
+        "initializeWithInitData(bytes)": {
+          "details": "This function may only be called once.The proof-supplied L1 origin hash is verified against the supplied block number and journaled. It need not equal `l1Head()`, which the factory captures at game creation for proofs submitted after initialization.",
+          "params": {
+            "proof": "Encoding: uint8 proofType || bytes32 l1OriginHash || uint256 l1OriginNumber || verifier payload."
+          }
+        },
+        "intermediateOutputRoot(uint256)": {
+          "params": {
+            "index": "The index of the intermediate output root."
+          }
+        },
+        "intermediateOutputRootsCount()": {
+          "details": "At least one as the proposal's root claim is considered an intermediate root.      The constructor requires both interval pairs to yield the same count, so this is constant      across the speedup activation and the CWIA `extraData` layout never changes."
+        },
+        "intervalsForStartingBlock(uint256)": {
+          "details": "Offchain proposers and challengers must resolve intervals per game through this getter         rather than reading `SLOW_BLOCK_INTERVAL` / `SLOW_INTERMEDIATE_BLOCK_INTERVAL`, which describe         only games starting on slow blocks.Selection is on the starting block rather than the ending block so the game chain stays         contiguous across the activation: every game satisfies         `end == parent.end + blockInterval` for the interval its own start selects. Exactly one         game straddles the activation and is proven under the slow-block interval, which is         correct because provers apply fork rules per block by timestamp.",
+          "params": {
+            "startingBlock": "The starting L2 block number of the game."
+          },
+          "returns": {
+            "_0": "The block interval and the intermediate block interval governing that game."
+          }
+        },
+        "l1Head()": {
+          "details": "Proofs submitted through `verifyProposalProof`, `challenge`, and `nullify` journal this factory-captured hash. Initialization instead journals the independently verified L1 origin hash supplied to `initializeWithInitData`."
+        },
+        "nullify(bytes,uint256,bytes32)": {
+          "details": "The first byte of the proof is the proof type.",
+          "params": {
+            "intermediateRootIndex": "Index of the intermediate root to challenge.",
+            "intermediateRootToProve": "The intermediate root that the proof claims to be correct.",
+            "proofBytes": "The proof."
+          }
+        },
+        "verifyProposalProof(bytes)": {
+          "details": "The first byte of the proof is the proof type.",
+          "params": {
+            "proofBytes": "The proof."
+          }
+        },
+        "version()": {
+          "custom:semver": "0.3.0"
+        }
+      },
+      "stateVariables": {
+        "EIP2935_CONTRACT": {
+          "details": "This contract stores blockhashes for the last ~8192 blocks, extending the      256-block window of the native blockhash() opcode."
+        },
+        "FAST_BLOCK_UPGRADE_INDEX": {
+          "details": "This is the one place the contract is tied to a specific hardfork: index 13 is Denim,         which drops the L2 block time from 2s to 200ms. Everything downstream is expressed as         slow-vs-fast blocks, so a later cadence change is a new index and new interval pair         rather than new machinery.Index 13 is one past the end of the current Base mainnet schedule, so `getSchedule()`         returns a shorter array until Denim is registered. `_firstFastBlock()` treats that as         unscheduled, which is the same state an index-in-range zero timestamp produces."
+        },
+        "FAST_INTERMEDIATE_BLOCK_INTERVAL": {
+          "details": "FAST_BLOCK_INTERVAL must be divisible by FAST_INTERMEDIATE_BLOCK_INTERVAL, and their         ratio must equal the slow-block one."
+        },
+        "SLOW_BLOCK_INTERVAL": {
+          "details": "The parent's block number + SLOW_BLOCK_INTERVAL = this proposal's block number."
+        },
+        "SLOW_INTERMEDIATE_BLOCK_INTERVAL": {
+          "details": "SLOW_BLOCK_INTERVAL must be divisible by SLOW_INTERMEDIATE_BLOCK_INTERVAL."
+        },
+        "counteredByIntermediateRootIndexPlusOne": {
+          "details": "The index is 1-based, so the countered intermediate root index is counteredByIntermediateRootIndexPlusOne - 1. 0 is used to indicate that the game was not countered."
+        },
+        "proofTypeToProver": {
+          "details": "The address is the zero address if no proof has been provided or the proof has been nullified."
+        },
+        "scheduleId": {
+          "details": "Pinned once at initialization. The game's ending L2 block deterministically selects      the activation cutoff, so every proof for the game commits to the same historical      schedule even after newer upgrades are registered or activated."
+        },
+        "startingOutputRoot": {
+          "details": "This should match the claim root of the parent game."
+        }
+      },
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "AlreadyInitialized()": [
+          {
+            "notice": "Thrown when a dispute game has already been initialized."
+          }
+        ],
+        "AlreadyProven(uint8)": [
+          {
+            "notice": "When the proof has already been verified."
+          }
+        ],
+        "BondTransferFailed()": [
+          {
+            "notice": "Thrown when the transfer of credit to a recipient account reverts."
+          }
+        ],
+        "ClaimAlreadyResolved()": [
+          {
+            "notice": "Thrown when resolving a claim that has already been resolved."
+          }
+        ],
+        "GameNotFinalized()": [
+          {
+            "notice": "Thrown when the game is not yet finalized."
+          }
+        ],
+        "GameNotInProgress()": [
+          {
+            "notice": "Thrown when an action that requires the game to be `IN_PROGRESS` is invoked when         the game is not in progress."
+          }
+        ],
+        "GameNotOver()": [
+          {
+            "notice": "When the game is not over."
+          }
+        ],
+        "GameNotResolved()": [
+          {
+            "notice": "Thrown when the game is not yet resolved."
+          }
+        ],
+        "GameOver()": [
+          {
+            "notice": "When the game is over."
+          }
+        ],
+        "GamePaused()": [
+          {
+            "notice": "Thrown when trying to close a game while the system is paused."
+          }
+        ],
+        "IntermediateRootMismatch(bytes32,bytes32)": [
+          {
+            "notice": "When the intermediate root does not match the claim."
+          }
+        ],
+        "IntermediateRootSameAsProposed()": [
+          {
+            "notice": "When the intermediate root is the same as the proposed intermediate root."
+          }
+        ],
+        "InvalidBlockInterval(uint256,uint256)": [
+          {
+            "notice": "When the block interval or intermediate block interval is invalid."
+          }
+        ],
+        "InvalidGame()": [
+          {
+            "notice": "When the game is invalid."
+          }
+        ],
+        "InvalidIntermediateRootIndex()": [
+          {
+            "notice": "When the intermediate root index is invalid."
+          }
+        ],
+        "InvalidL2BlockTime()": [
+          {
+            "notice": "Thrown when the configured L2 block time is zero."
+          }
+        ],
+        "InvalidParentGame()": [
+          {
+            "notice": "When the parent game is invalid."
+          }
+        ],
+        "InvalidProof()": [
+          {
+            "notice": "When the proof is invalid."
+          }
+        ],
+        "InvalidProofType()": [
+          {
+            "notice": "When an invalid proof type is provided."
+          }
+        ],
+        "L1OriginHashMismatch(bytes32,bytes32)": [
+          {
+            "notice": "Thrown when the L1 origin hash doesn't match the actual blockhash."
+          }
+        ],
+        "L1OriginInFuture(uint256,uint256)": [
+          {
+            "notice": "Thrown when the L1 origin block number is in the future."
+          }
+        ],
+        "L1OriginTooOld(uint256,uint256)": [
+          {
+            "notice": "Thrown when the L1 origin block is too old to verify."
+          }
+        ],
+        "L2BlockBeforeGenesis(uint256,uint256)": [
+          {
+            "notice": "Thrown when an L2 block precedes the configured genesis block."
+          }
+        ],
+        "L2TimestampInFuture(uint64,uint256)": [
+          {
+            "notice": "Thrown when the claimed L2 block's timestamp has not yet been reached on L1."
+          }
+        ],
+        "L2TimestampOverflow(uint256)": [
+          {
+            "notice": "Thrown when an L2 block timestamp cannot be represented as a uint64."
+          }
+        ],
+        "MismatchedIntermediateRootCount(uint256,uint256)": [
+          {
+            "notice": "When the slow- and fast-block intervals do not yield the same intermediate root count."
+          }
+        ],
+        "MissingProof(uint8)": [
+          {
+            "notice": "When there is no proof of the given type."
+          }
+        ],
+        "NoCreditToClaim()": [
+          {
+            "notice": "Thrown when a credit claim is attempted for a value of 0."
+          }
+        ],
+        "NotEnoughProofs()": [
+          {
+            "notice": "Thrown when there are not enough proofs to resolve the game."
+          }
+        ],
+        "ParentGameNotResolved()": [
+          {
+            "notice": "When the parent game has not resolved."
+          }
+        ],
+        "UnexpectedBlockNumber(uint256,uint256)": [
+          {
+            "notice": "When the block number is unexpected."
+          }
+        ]
+      },
+      "events": {
+        "Challenged(address,uint256)": {
+          "notice": "Emitted when a proposal with a TEE proof is challenged with a ZK proof."
+        },
+        "CreditClaimed(address,uint256)": {
+          "notice": "Emitted when the credit is claimed."
+        },
+        "Nullified(address,uint256,bytes32)": {
+          "notice": "Emitted when the game is nullified."
+        },
+        "Proved(address,uint8)": {
+          "notice": "Emitted when the game is proved."
+        },
+        "Resolved(uint8)": {
+          "notice": "Emitted when the game is resolved."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "BLOCKHASH_WINDOW()": {
+          "notice": "The maximum number of blocks that blockhash() can look back."
+        },
+        "CONFIG_HASH()": {
+          "notice": "The hash of the rollup configuration."
+        },
+        "DELAYED_WETH()": {
+          "notice": "The delayed WETH contract."
+        },
+        "DISPUTE_GAME_FACTORY()": {
+          "notice": "The dispute game factory."
+        },
+        "EIP2935_CONTRACT()": {
+          "notice": "The EIP-2935 blockhash history contract address (deployed post-Pectra)."
+        },
+        "EIP2935_WINDOW()": {
+          "notice": "The maximum number of blocks that EIP-2935 can look back (~8192)."
+        },
+        "FAST_BLOCK_INTERVAL()": {
+          "notice": "The block interval between each proposal, for games starting on fast blocks."
+        },
+        "FAST_FINALIZATION_DELAY()": {
+          "notice": "The fast finalization delay."
+        },
+        "FAST_INTERMEDIATE_BLOCK_INTERVAL()": {
+          "notice": "The block interval for intermediate proposals, for games starting on fast blocks."
+        },
+        "L2_BLOCK_TIME()": {
+          "notice": "The legacy number of seconds between consecutive L2 blocks."
+        },
+        "L2_CHAIN_ID()": {
+          "notice": "The chain ID of the L2 network this contract argues about."
+        },
+        "L2_GENESIS_BLOCK_NUMBER()": {
+          "notice": "The L2 genesis block number used as the timestamp anchor."
+        },
+        "L2_GENESIS_TIMESTAMP()": {
+          "notice": "The timestamp of the L2 genesis block."
+        },
+        "PROOF_THRESHOLD()": {
+          "notice": "The minimum number of proofs required to resolve the game."
+        },
+        "PROTOCOL_VERSIONS()": {
+          "notice": "The ProtocolVersions upgrade schedule contract."
+        },
+        "SLOW_BLOCK_INTERVAL()": {
+          "notice": "The block interval between each proposal, for games starting on slow blocks."
+        },
+        "SLOW_FINALIZATION_DELAY()": {
+          "notice": "The slow finalization delay."
+        },
+        "SLOW_INTERMEDIATE_BLOCK_INTERVAL()": {
+          "notice": "The block interval for intermediate proposals, for games starting on slow blocks."
+        },
+        "TEE_IMAGE_HASH()": {
+          "notice": "The hash of the TEE image."
+        },
+        "TEE_VERIFIER()": {
+          "notice": "The TEE prover."
+        },
+        "ZK_AGGREGATE_HASH()": {
+          "notice": "The hash of the ZK aggregate program."
+        },
+        "ZK_RANGE_HASH()": {
+          "notice": "The hash of the ZK range program."
+        },
+        "ZK_VERIFIER()": {
+          "notice": "The ZK prover."
+        },
+        "anchorStateRegistry()": {
+          "notice": "The anchor state registry."
+        },
+        "bondAmount()": {
+          "notice": "The amount of the bond."
+        },
+        "bondClaimed()": {
+          "notice": "Whether or not the bond has been claimed."
+        },
+        "bondRecipient()": {
+          "notice": "The address that can claim the bond."
+        },
+        "bondUnlocked()": {
+          "notice": "Whether or not the bond has been unlocked."
+        },
+        "challenge(bytes,uint256,bytes32)": {
+          "notice": "Challenges the TEE proof with a ZK proof."
+        },
+        "claimCredit()": {
+          "notice": "Claim the credit belonging to the bond recipient. Reverts if the game isn't         finalized or if the bond transfer fails."
+        },
+        "closeGame()": {
+          "notice": "Closes the game by trying to update the anchor state."
+        },
+        "counteredByIntermediateRootIndexPlusOne()": {
+          "notice": "The index of the intermediate root that countered this game."
+        },
+        "createdAt()": {
+          "notice": "The starting timestamp of the game."
+        },
+        "expectedResolution()": {
+          "notice": "The timestamp of the game's expected resolution."
+        },
+        "extraData()": {
+          "notice": "Getter for the extra data."
+        },
+        "gameCreator()": {
+          "notice": "Getter for the creator of the dispute game."
+        },
+        "gameData()": {
+          "notice": "A compliant implementation of this interface should return the components of the         game UUID's preimage provided in the cwia payload. The preimage of the UUID is         constructed as `keccak256(gameType . rootClaim . extraData)` where `.` denotes         concatenation."
+        },
+        "gameOver()": {
+          "notice": "Determines if the game is finished."
+        },
+        "gameType()": {
+          "notice": "The game type."
+        },
+        "initializeWithInitData(bytes)": {
+          "notice": "Initializes the contract."
+        },
+        "intermediateOutputRoot(uint256)": {
+          "notice": "The intermediate output root at the given index."
+        },
+        "intermediateOutputRoots()": {
+          "notice": "The intermediate output roots of the game."
+        },
+        "intermediateOutputRootsCount()": {
+          "notice": "The number of intermediate output roots."
+        },
+        "intervalsForStartingBlock(uint256)": {
+          "notice": "Returns the proposal intervals that govern a game starting at `startingBlock`."
+        },
+        "l1Head()": {
+          "notice": "Getter for the parent hash of the L1 block when the dispute game was created."
+        },
+        "l2SequenceNumber()": {
+          "notice": "The L2 sequence number for which this game is proposing an output root (in this case - the block number)."
+        },
+        "nullify(bytes,uint256,bytes32)": {
+          "notice": "Nullifies the game if a soundness issue is found."
+        },
+        "parentAddress()": {
+          "notice": "The parent UUID of the game."
+        },
+        "proofCount()": {
+          "notice": "The number of proofs provided."
+        },
+        "resolve()": {
+          "notice": "Resolves the game after a proof has been provided and enough time has passed."
+        },
+        "resolvedAt()": {
+          "notice": "The timestamp of the game's global resolution."
+        },
+        "rootClaim()": {
+          "notice": "Getter for the root claim."
+        },
+        "scheduleId()": {
+          "notice": "Commitment to upgrades activated at this game's ending L2 block."
+        },
+        "startingBlockNumber()": {
+          "notice": "The starting block number of the game."
+        },
+        "startingOutputRoot()": {
+          "notice": "The starting output root of the game that is proven from in case of a challenge."
+        },
+        "startingRootHash()": {
+          "notice": "The starting output root of the game."
+        },
+        "status()": {
+          "notice": "The current status of the game."
+        },
+        "teeProver()": {
+          "notice": "Address that provided a TEE proof."
+        },
+        "verifyProposalProof(bytes)": {
+          "notice": "Verifies a proof for the current game."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        },
+        "wasRespectedGameTypeWhenCreated()": {
+          "notice": "A boolean for whether or not the game type was respected when the game was created."
+        },
+        "zkProver()": {
+          "notice": "Address that provided a ZK proof."
+        }
+      },
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/L1/proofs/AggregateVerifier.sol": "AggregateVerifier"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":ds-test/=lib/solady/lib/ds-test/src/",
+      ":solady/=lib/solady/"
+    ]
+  },
+  "sources": {
+    "interfaces/L1/IProtocolVersions.sol": {
+      "keccak256": "0xeb104f2c24ca49a7c9aeac5bc7666ac650f437a9dd7fd8590f6a980e30215835",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c0cbfdce6097899da163be1930b00728c34fb7e219c757248ab89c9498d054f0",
+        "dweb:/ipfs/QmY1z9rNhQ9kzSytgKmLqp15mf9FgHoDhYx5qRh5QtRDFP"
+      ]
+    },
+    "interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "interfaces/L1/proofs/IAnchorStateRegistry.sol": {
+      "keccak256": "0xc124ff3c9cffd7c51bd2818ced848502853303e6eed22ad11d2d388123a22caf",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d61ad577e445d26ff6686b828f79f52d7dad90bb0cee67a392b47526760e76f7",
+        "dweb:/ipfs/QmW7hkm6X3sC8rS2kyudfkn42dUqyWYeNms75wwwcUDJWT"
+      ]
+    },
+    "interfaces/L1/proofs/IDelayedWETH.sol": {
+      "keccak256": "0x65e07fab7da61403d4515245f91587dae39afc307f8f6228f10f75697c300d94",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://677e1a4925e8d6a58174e9f8e776dda2da2c6f3d2551d5b4211ae63e0023397d",
+        "dweb:/ipfs/QmYFnWzhQYEbquCx317BSqxa6pDX4GhpG7H11MkPAgiFLn"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGame.sol": {
+      "keccak256": "0xf1fb449c8cf4b631065e6c3c8b5396c5c5f07ca56b21fb69058d06b918285e4a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://08a04e7727f4bb431449fd7e4d3d2af7359ed512ee82797fd2271bac406c8cdc",
+        "dweb:/ipfs/QmSaQVb9RHpZoE4utjYAm7q8Rtf97zBGWNua12Bi1p5LgR"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGameFactory.sol": {
+      "keccak256": "0xb360d68bef2d0cda14ea8312a993cc836b6888c96ae78d112e56c97b7c6a82fd",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://41c717fc3ce7003fc6a6972ff4057832c196a504a71271df48bddf1682e88315",
+        "dweb:/ipfs/QmfJyJMqsQGhWUntEYfSZ1bM2gumv9obbwtQQpWLBVgYNF"
+      ]
+    },
+    "interfaces/L1/proofs/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "interfaces/L1/proofs/IVerifier.sol": {
+      "keccak256": "0xa8f60c109ee72bfdbc30e3c4695ac9e0e985ebe58a0159bc4826196d5a8b7067",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a79bd84cbec374b39344baa56a65734d59c1d2e0c4aa3cf6252b3f5c627394a5",
+        "dweb:/ipfs/QmfGnw53fx5ddRjSeoEPKkiaVP5TH85EppXF8NxJ7uS6ox"
+      ]
+    },
+    "interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/solady/src/utils/Clone.sol": {
+      "keccak256": "0xb408dc90294bacd394e59c83619e7dc76f45c83ad6f8e923eb07d3a5bab89f22",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c3abeb55ad062c4b29b5b5edab6167de36615c51621ef71ef3ddfd9f6735a93b",
+        "dweb:/ipfs/Qmboh4zX6ZgFVhetUhZGJ14kKXiaGeB9bW3Vseg2MLMGHW"
+      ]
+    },
+    "lib/solady/src/utils/FixedPointMathLib.sol": {
+      "keccak256": "0x1fbad6f61bd3e5875e6b0060b67626cb1ccb9542c0da368a44eb3870c9a9e160",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5189fcd5ecff0f449475cf3183e9d6b509cd1221555aba6cd76c70b097cc8260",
+        "dweb:/ipfs/Qmbt34Kf5h2DeYzmqXtg3jprYxDCFdENtf41NgCdcARA7u"
+      ]
+    },
+    "lib/solady/src/utils/ReentrancyGuard.sol": {
+      "keccak256": "0x3f8fbccf90db39be4b7056a2694a84cc992b7cf262649779b9567dc45defedbc",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://bb1009a66e5960f607fc1b28ee87a03ef89c8aa5cd36c5bf5a01d4b678b0e510",
+        "dweb:/ipfs/QmeWbBws6EqEAMZayj5Y2E9AWyxbmDQHt6i1LdKmacztei"
+      ]
+    },
+    "src/L1/proofs/AggregateVerifier.sol": {
+      "keccak256": "0xc307577bc15ab41d3d936b5222e80c9cefa004bf25184d78255b9a85f55d3166",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6f445b72b465ab335bb6a4e81d74f1fe2621be731705cfa444a9c52c0c79dae4",
+        "dweb:/ipfs/QmZH9MdtpyEuMS5HRxrGC9nUrHxP9uYUhABQJoVPUXzYjz"
+      ]
+    },
+    "src/libraries/bridge/Errors.sol": {
+      "keccak256": "0xc7bdf64c6a10445a55ad199154ca8f0a11c9d46ef22b7a25cd7d7efa9f7cbb90",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://36313a5c3506672a3b0187bdd2db3b1db9f3feaf49572d94b641cdfbae1a7b0f",
+        "dweb:/ipfs/QmSvAKuKfktZN5ser5DJ6b4vcNogWDoJvZSfgnTxoSbmk7"
+      ]
+    },
+    "src/libraries/bridge/LibUDT.sol": {
+      "keccak256": "0x1ccd16620831c21b6c11f5d29d5e53b237f28cb9fd06ac2ec504a0c3d6f5d9df",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://63fe7b9811c47009eb197020517000763b098ff9057f7366de3e487a21ff37dd",
+        "dweb:/ipfs/QmR251VgbMigtZYeX2YPWnQZZstTBrUzB47k98sCm9jw1x"
+      ]
+    },
+    "src/libraries/bridge/Types.sol": {
+      "keccak256": "0xa8a74d3165bd04ce536afe1da0fabbeca057bcae18cafb4ae421e75379c0bd25",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a38872ed42a6bf6f73a5e21660c5c73333f675c4fc58c68d52a95f9c9173f48f",
+        "dweb:/ipfs/QmU5NtmSeH6YvycdYh1Q2SXzwky9PWPGJqiYc1L3tzxgLQ"
+      ]
+    }
+  },
+  "version": 1
+}

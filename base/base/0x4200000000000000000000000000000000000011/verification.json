@@ -1,0 +1,56 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x4200000000000000000000000000000000000011",
+  "label": "SequencerFeeVault",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0x4200000000000000000000000000000000000011",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000011?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:09.671177+00:00",
+  "matchId": "52479",
+  "match": "match",
+  "creationMatch": null,
+  "runtimeMatch": "match",
+  "verifiedAt": "2024-08-08T10:39:00Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 10000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": []
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x31574645D1Cc22778e10b394BF3713beA4aa2B68",
+        "name": "SequencerFeeVault"
+      }
+    ]
+  },
+  "sourcesArchived": 1,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "c3f0da1fdb33fcd64b5672330e60f37b201d6de8cb52e0a916a9d024659a0877"
+}

@@ -1,0 +1,48 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x4200000000000000000000000000000000000006",
+  "label": "WETH9",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0x4200000000000000000000000000000000000006",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000006?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:09.664358+00:00",
+  "matchId": "37651",
+  "match": "match",
+  "creationMatch": null,
+  "runtimeMatch": "match",
+  "verifiedAt": "2024-08-08T10:35:47Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.5.17+commit.d19bba13",
+    "compilerSettings": {
+      "libraries": {},
+      "optimizer": {
+        "runs": 10000,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": []
+    },
+    "name": "WETH9",
+    "fullyQualifiedName": "WETH9.sol:WETH9"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 1,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "a2e99902ce139cd47346b4c7c997a985dd5cd23f188c1474094445ba65c980d4"
+}

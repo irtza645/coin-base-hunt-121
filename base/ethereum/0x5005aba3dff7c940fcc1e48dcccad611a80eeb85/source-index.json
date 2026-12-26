@@ -1,0 +1,32 @@
+[
+  {
+    "compilerPath": "src/RiscZeroSetVerifier.sol",
+    "archivePath": "sources/src/RiscZeroSetVerifier.sol",
+    "sha256": "1b9b674650c8162e29ddc734e8cfa9bc1c541dd00be6932eace75a24ab172a0d"
+  },
+  {
+    "compilerPath": "../lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+    "archivePath": "sources/__parent__/lib/openzeppelin-contracts/contracts/utils/cryptography/MerkleProof.sol",
+    "sha256": "a174525c74ab5d2f066206ec9cebb6b3c618384c53ec35ad224ac1fbbf06b3f0"
+  },
+  {
+    "compilerPath": "src/IRiscZeroVerifier.sol",
+    "archivePath": "sources/src/IRiscZeroVerifier.sol",
+    "sha256": "cfd7c80872313134d028c0250ddc86036448fb4df290ce4dba113ea80646e180"
+  },
+  {
+    "compilerPath": "src/IRiscZeroSetVerifier.sol",
+    "archivePath": "sources/src/IRiscZeroSetVerifier.sol",
+    "sha256": "6ee92ab745b0c8529d13d32b9bba342b741882fb3b57a1c4c85058b781d227bf"
+  },
+  {
+    "compilerPath": "../lib/openzeppelin-contracts/contracts/utils/cryptography/Hashes.sol",
+    "archivePath": "sources/__parent__/lib/openzeppelin-contracts/contracts/utils/cryptography/Hashes.sol",
+    "sha256": "a83c3f8475456c2e8bf4655314f8e5d6af586f46e9dbd0b827009c57bb42ae96"
+  },
+  {
+    "compilerPath": "src/Util.sol",
+    "archivePath": "sources/src/Util.sol",
+    "sha256": "4711aa3c42754c996278f62091ffd1422132512e0900a9cdea3fe54235fa5896"
+  }
+]

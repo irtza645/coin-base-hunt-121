@@ -1,0 +1,603 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [
+      {
+        "name": "_disputeGameFinalityDelaySeconds",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "AnchorStateRegistry_InvalidAnchorGame",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "AnchorStateRegistry_Unauthorized",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ReinitializableBase_ZeroInitVersion",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "AnchorUpdated",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "game",
+        "type": "address",
+        "indexed": true,
+        "internalType": "contract IFaultDisputeGame"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "DisputeGameBlacklisted",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "disputeGame",
+        "type": "address",
+        "indexed": true,
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "Initialized",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "version",
+        "type": "uint8",
+        "indexed": false,
+        "internalType": "uint8"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "RespectedGameTypeSet",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "indexed": false,
+        "internalType": "GameType"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "RetirementTimestampSet",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "timestamp",
+        "type": "uint256",
+        "indexed": false,
+        "internalType": "uint256"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "anchorGame",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IFaultDisputeGame"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "anchors",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "internalType": "Hash"
+      },
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "blacklistDisputeGame",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_disputeGame",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "disputeGameBlacklist",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "disputeGameFactory",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IDisputeGameFactory"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "disputeGameFinalityDelaySeconds",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "getAnchorRoot",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "internalType": "Hash"
+      },
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "getStartingAnchorRoot",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "root",
+            "type": "bytes32",
+            "internalType": "Hash"
+          },
+          {
+            "name": "l2SequenceNumber",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "internalType": "struct Proposal"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "initVersion",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint8",
+        "internalType": "uint8"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "initialize",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_systemConfig",
+        "type": "address",
+        "internalType": "contract ISystemConfig"
+      },
+      {
+        "name": "_disputeGameFactory",
+        "type": "address",
+        "internalType": "contract IDisputeGameFactory"
+      },
+      {
+        "name": "_startingAnchorRoot",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "root",
+            "type": "bytes32",
+            "internalType": "Hash"
+          },
+          {
+            "name": "l2SequenceNumber",
+            "type": "uint256",
+            "internalType": "uint256"
+          }
+        ],
+        "internalType": "struct Proposal"
+      },
+      {
+        "name": "_startingRespectedGameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "isGameBlacklisted",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameClaimValid",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameFinalized",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameProper",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameRegistered",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameResolved",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameRespected",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "isGameRetired",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "paused",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "proxyAdmin",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IProxyAdmin"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "proxyAdminOwner",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "respectedGameType",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "retirementTimestamp",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64",
+        "internalType": "uint64"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "setAnchorState",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_game",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "setRespectedGameType",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "superchainConfig",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract ISuperchainConfig"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "systemConfig",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract ISystemConfig"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "updateRetirementTimestamp",
+    "type": "function",
+    "inputs": [],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "version",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "internalType": "string"
+      }
+    ],
+    "stateMutability": "view"
+  }
+]

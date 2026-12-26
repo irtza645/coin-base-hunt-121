@@ -1,0 +1,127 @@
+[
+  {
+    "compilerPath": "src/L1/L1ERC721Bridge.sol",
+    "archivePath": "sources/src/L1/L1ERC721Bridge.sol",
+    "sha256": "578071ac4bd6e46ed73d3c750827e59556cae9ef7d6761c02bfc8d257ead9aff"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/@openzeppelin/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/token/ERC721/IERC721.sol",
+    "archivePath": "sources/@openzeppelin/contracts/token/ERC721/IERC721.sol",
+    "sha256": "fde830ac73ef320f7e3ce977b8cf567173f1e479ba86d584498f8362a67a5dc0"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/utils/Address.sol",
+    "archivePath": "sources/@openzeppelin/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "@openzeppelin/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/@openzeppelin/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "forge-std/Vm.sol",
+    "archivePath": "sources/forge-std/Vm.sol",
+    "sha256": "f88ff92aecb55986328e1e4158dc5971258c9b95f2244b0fef8e08f1655af085"
+  },
+  {
+    "compilerPath": "interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "4272c08846ed1438203e963963b4a2e411faf4afab373cff7b2b6968216092d8"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISystemConfig.sol",
+    "sha256": "8d9882d8316ed332d6acb30a7ebc5bd0747437b16bedfdba9a4a2f542780b584"
+  },
+  {
+    "compilerPath": "interfaces/L2/IL2ERC721Bridge.sol",
+    "archivePath": "sources/interfaces/L2/IL2ERC721Bridge.sol",
+    "sha256": "5a12fd5e53d39d7d353f18b6732c891c2be472695167f8574f67d2bb0d2c5e4f"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "interfaces/universal/ICrossDomainMessenger.sol",
+    "archivePath": "sources/interfaces/universal/ICrossDomainMessenger.sol",
+    "sha256": "638e336709abf0f7c360bc9f5cc790afe1f862926f88489d0001c1d4d9dc24ad"
+  },
+  {
+    "compilerPath": "interfaces/universal/IERC721Bridge.sol",
+    "archivePath": "sources/interfaces/universal/IERC721Bridge.sol",
+    "sha256": "ccbb9a58da396e98d671b51ad0d207710b4202187f4b3a155fc1b1425458f145"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "scripts/libraries/Config.sol",
+    "archivePath": "sources/scripts/libraries/Config.sol",
+    "sha256": "de3035f47f31e30ff9bc7430ca3d76cc91cdcf62771c3c58847d0857d95c6791"
+  },
+  {
+    "compilerPath": "src/L1/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/src/L1/ProxyAdminOwnedBase.sol",
+    "sha256": "3ab06c07d580ee7a1bc0f68ae3e66c05f8b86a0fb89b09043ed8fa217c462818"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "0b39d47948c2c9fa06e9a3db89dd1d7f163729990c293527727042746858c6a9"
+  },
+  {
+    "compilerPath": "src/libraries/EOA.sol",
+    "archivePath": "sources/src/libraries/EOA.sol",
+    "sha256": "65c83beb99d30fa3898941cfb559bc557fff1f943c050f9c31cfb9b757828e8d"
+  },
+  {
+    "compilerPath": "src/libraries/Predeploys.sol",
+    "archivePath": "sources/src/libraries/Predeploys.sol",
+    "sha256": "c2d21c97440955d45af339e32bdbbe9d75671bd297a0f5e7164580979a262b86"
+  },
+  {
+    "compilerPath": "src/libraries/Storage.sol",
+    "archivePath": "sources/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "src/universal/ERC721Bridge.sol",
+    "archivePath": "sources/src/universal/ERC721Bridge.sol",
+    "sha256": "e6af10745280cf6434fda7b10f38066977f2a3f7f0ea1e390478b48489a08ecc"
+  },
+  {
+    "compilerPath": "src/universal/ReinitializableBase.sol",
+    "archivePath": "sources/src/universal/ReinitializableBase.sol",
+    "sha256": "0bf64aa25763b7de2f3f2c5cae042f95c8ce5105502d44ef97b797bb75db105a"
+  }
+]

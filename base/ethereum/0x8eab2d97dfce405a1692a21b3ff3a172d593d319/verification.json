@@ -1,0 +1,58 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x8EaB2D97Dfce405A1692a21b3ff3A172d593D319",
+  "label": "RiscZeroVerifierRouter",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x8eab2d97dfce405a1692a21b3ff3a172d593d319",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x8EaB2D97Dfce405A1692a21b3ff3A172d593D319?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:43.501702+00:00",
+  "matchId": "2746559",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T16:22:21Z",
+  "deployment": {
+    "transactionHash": "0x774c014f325042473274112d8757ba07f06843165ae054bf6661e2ea53057a94",
+    "blockNumber": "20079232",
+    "transactionIndex": "32",
+    "deployer": "0xC450a7c66f97202605c1B46ED0735DbE49c8F4fB"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.23+commit.f704f362",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 200,
+        "enabled": true
+      },
+      "evmVersion": "paris",
+      "remappings": [
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+        ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":openzeppelin/=lib/openzeppelin-contracts/"
+      ]
+    },
+    "name": "RiscZeroVerifierRouter",
+    "fullyQualifiedName": "contracts/src/RiscZeroVerifierRouter.sol:RiscZeroVerifierRouter"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 6,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "998759438e52ecc23180acfb119145e18bb8d80e8fbc1a87cce1c87b04320094"
+}

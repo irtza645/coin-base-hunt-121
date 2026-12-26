@@ -1,0 +1,17 @@
+[
+  {
+    "compilerPath": "lib/contracts/src/universal/Proxy.sol",
+    "archivePath": "sources/lib/contracts/src/universal/Proxy.sol",
+    "sha256": "a124473ec747e5909787bfa421dfc3fa9f5457c26d24833dc77c2a6bf2383872"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Constants.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  }
+]

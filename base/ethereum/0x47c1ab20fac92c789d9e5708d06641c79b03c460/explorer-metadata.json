@@ -1,0 +1,13 @@
+{
+  "ContractName": "NitroValidator",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Runs": "10000",
+  "ConstructorArguments": "0x0000000000000000000000007227d8c477cd0a9ec1446a19b1fcf940ba3fba17000000000000000000000000e0aa6868e14300355001130c6dc29f2f4467d86c",
+  "EVMVersion": "cancun",
+  "Library": "",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "SwarmSource": ""
+}

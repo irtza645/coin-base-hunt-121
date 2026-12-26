@@ -1,0 +1,62 @@
+[
+  {
+    "compilerPath": "src/L1/ProtocolVersions.sol",
+    "archivePath": "sources/src/L1/ProtocolVersions.sol",
+    "sha256": "7aaebc1d5949a9ba17fe7d4bdfa1a4205a9f38cf983fb0587d7bf9ac13be17ea"
+  },
+  {
+    "compilerPath": "src/universal/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/src/universal/ProxyAdminOwnedBase.sol",
+    "sha256": "1cd103e70adfe34b05eafedfa2f8669f98f9cb109cccaea5ed0161f2445de24f"
+  },
+  {
+    "compilerPath": "src/universal/ReinitializableBase.sol",
+    "archivePath": "sources/src/universal/ReinitializableBase.sol",
+    "sha256": "0bf64aa25763b7de2f3f2c5cae042f95c8ce5105502d44ef97b797bb75db105a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "src/libraries/Storage.sol",
+    "archivePath": "sources/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

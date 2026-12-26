@@ -1,0 +1,309 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_admin",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "previousAdmin",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "newAdmin",
+            "type": "address"
+          }
+        ],
+        "name": "AdminChanged",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "implementation",
+            "type": "address"
+          }
+        ],
+        "name": "Upgraded",
+        "type": "event"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "fallback"
+      },
+      {
+        "inputs": [],
+        "name": "admin",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_admin",
+            "type": "address"
+          }
+        ],
+        "name": "changeAdmin",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "implementation",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_implementation",
+            "type": "address"
+          }
+        ],
+        "name": "upgradeTo",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_implementation",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_data",
+            "type": "bytes"
+          }
+        ],
+        "name": "upgradeToAndCall",
+        "outputs": [
+          {
+            "internalType": "bytes",
+            "name": "",
+            "type": "bytes"
+          }
+        ],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "events": {
+        "AdminChanged(address,address)": {
+          "params": {
+            "newAdmin": "The new owner of the contract",
+            "previousAdmin": "The previous owner of the contract"
+          }
+        },
+        "Upgraded(address)": {
+          "params": {
+            "implementation": "The address of the implementation contract"
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "admin()": {
+          "returns": {
+            "_0": "Owner address."
+          }
+        },
+        "changeAdmin(address)": {
+          "params": {
+            "_admin": "New owner of the proxy contract."
+          }
+        },
+        "constructor": {
+          "params": {
+            "_admin": "Address of the initial contract admin. Admin has the ability to access the               transparent proxy interface."
+          }
+        },
+        "implementation()": {
+          "returns": {
+            "_0": "Implementation address."
+          }
+        },
+        "upgradeTo(address)": {
+          "params": {
+            "_implementation": "Address of the implementation contract."
+          }
+        },
+        "upgradeToAndCall(address,bytes)": {
+          "params": {
+            "_data": "Calldata to delegatecall the new implementation with.",
+            "_implementation": "Address of the implementation contract."
+          }
+        }
+      },
+      "title": "Proxy",
+      "version": 1
+    },
+    "userdoc": {
+      "events": {
+        "AdminChanged(address,address)": {
+          "notice": "An event that is emitted each time the owner is upgraded. This event is part of the         EIP-1967 specification."
+        },
+        "Upgraded(address)": {
+          "notice": "An event that is emitted each time the implementation is changed. This event is part         of the EIP-1967 specification."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "admin()": {
+          "notice": "Gets the owner of the proxy contract."
+        },
+        "changeAdmin(address)": {
+          "notice": "Changes the owner of the proxy contract. Only callable by the owner."
+        },
+        "constructor": {
+          "notice": "Sets the initial admin during contract deployment. Admin address is stored at the         EIP-1967 admin storage slot so that accidental storage collision with the         implementation is not possible."
+        },
+        "upgradeTo(address)": {
+          "notice": "Set the implementation contract address. The code at the given address will execute         when this contract is called."
+        },
+        "upgradeToAndCall(address,bytes)": {
+          "notice": "Set the implementation and call a function in a single transaction. Useful to ensure         atomic execution of initialization-based upgrades."
+        }
+      },
+      "notice": "Proxy is a transparent proxy that passes through the call if the caller is the owner or         if the caller is address(0), meaning that the call originated from an off-chain         simulation.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "lib/contracts/src/universal/Proxy.sol": "Proxy"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "remappings": [
+      ":@base-contracts/=lib/contracts/",
+      ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+      ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+      ":contracts/=lib/contracts/src/",
+      ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      ":interfaces/L1/=lib/contracts/interfaces/L1/",
+      ":interfaces/cannon/=lib/contracts/interfaces/cannon/",
+      ":interfaces/dispute/=lib/contracts/interfaces/dispute/",
+      ":interfaces/legacy/=lib/contracts/interfaces/legacy/",
+      ":interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+      ":interfaces/universal/=lib/contracts/interfaces/universal/",
+      ":kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":lib/op-enclave/=lib/op-enclave/",
+      ":nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+      ":op-enclave/=lib/op-enclave/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+      ":optimism/=lib/op-enclave/contracts/lib/optimism/",
+      ":prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+      ":risc0-ethereum/=lib/risc0-ethereum/",
+      ":safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/src/",
+      ":solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+      ":solmate/=lib/solmate/src/",
+      ":sp1-contracts/=lib/sp1-contracts/contracts/",
+      ":src/L1/=lib/contracts/src/L1/",
+      ":src/cannon/=lib/contracts/src/cannon/",
+      ":src/dispute/=lib/contracts/src/dispute/",
+      ":src/libraries/=lib/contracts/src/libraries/",
+      ":src/multiproof/=lib/contracts/src/multiproof/",
+      ":src/universal/=lib/contracts/src/universal/",
+      ":src/vendor/=lib/contracts/src/vendor/"
+    ]
+  },
+  "sources": {
+    "lib/contracts/interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "lib/contracts/src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "lib/contracts/src/universal/Proxy.sol": {
+      "keccak256": "0x3833b85ca53c6437c231b237d30308dde418c565bb9937142376360a4e80213f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ec58c4216c0fe7f82709542f0194bec861eccd5c9136cbc90b2513277e7a8485",
+        "dweb:/ipfs/QmWEjPpLKRu1wkXHmvXFqWCBuNjGxkdDFhgodJk2noKPeS"
+      ]
+    }
+  },
+  "version": 1
+}

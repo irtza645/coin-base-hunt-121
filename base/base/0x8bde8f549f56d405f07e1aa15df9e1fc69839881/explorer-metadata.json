@@ -1,0 +1,53 @@
+{
+  "id": "eth:8453:0x8bde8f549f56d405f07e1aa15df9e1fc69839881",
+  "contract_id": "eth:8453:0x8bde8f549f56d405f07e1aa15df9e1fc69839881",
+  "balance": "",
+  "network_id": "8453",
+  "public": true,
+  "verification_date": "2026-10-27T19:11:24Z",
+  "address": "0x8bde8f549f56d405f07e1aa15df9e1fc69839881",
+  "contract_name": "L1Block",
+  "ens_domain": null,
+  "type": "contract",
+  "evm_version": "london",
+  "compiler_version": "v0.8.15+commit.e14f2714",
+  "optimizations_used": true,
+  "optimization_runs": 999999,
+  "libraries": null,
+  "compiler_settings": {
+    "remappings": [
+      "forge-std/=../../lib/forge-std/src/",
+      "@base-contracts/=../../lib/contracts/",
+      "interfaces/=../../lib/contracts/interfaces/",
+      "src/=../../lib/contracts/src/",
+      "lib/=../../lib/",
+      "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+      "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+      "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+      "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+      "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+      "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+      "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+      "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+      "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+    ],
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "evmVersion": "london",
+    "metadata": {
+      "useLiteralContent": false,
+      "bytecodeHash": "none"
+    },
+    "viaIR": false
+  },
+  "creation_block": 0,
+  "creation_tx": "",
+  "creator_address": "",
+  "created_at": "2026-12-26T10:00:32Z",
+  "language": "solidity",
+  "in_project": false
+}

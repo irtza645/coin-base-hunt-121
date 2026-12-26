@@ -1,0 +1,82 @@
+[
+  {
+    "compilerPath": "lib/contracts/src/dispute/DelayedWETH.sol",
+    "archivePath": "sources/lib/contracts/src/dispute/DelayedWETH.sol",
+    "sha256": "e63a915c3176f5a7df9d509128522005b2cad1db0365e9f4716803a9fcb9a34b"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "6166f84ded782b5c1f471fc4aed9ee3d1fb74f55ec79e920f50510392e235eaa"
+  },
+  {
+    "compilerPath": "lib/contracts/src/universal/WETH98.sol",
+    "archivePath": "sources/lib/contracts/src/universal/WETH98.sol",
+    "sha256": "e6bd6c08c89b5bdd62e17e16c8c3ae1d12b550a376a4710888b9e68c95e62d30"
+  },
+  {
+    "compilerPath": "lib/contracts/src/universal/ReinitializableBase.sol",
+    "archivePath": "sources/lib/contracts/src/universal/ReinitializableBase.sol",
+    "sha256": "0bf64aa25763b7de2f3f2c5cae042f95c8ce5105502d44ef97b797bb75db105a"
+  },
+  {
+    "compilerPath": "lib/contracts/src/L1/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/lib/contracts/src/L1/ProxyAdminOwnedBase.sol",
+    "sha256": "1cd103e70adfe34b05eafedfa2f8669f98f9cb109cccaea5ed0161f2445de24f"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Storage.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Constants.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

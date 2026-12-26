@@ -1,0 +1,32 @@
+[
+  {
+    "compilerPath": "src/CertManager.sol",
+    "archivePath": "sources/src/CertManager.sol",
+    "sha256": "5966e8c640aed712df781c7de5c94398032fcd38b0a89ca2bef0a33b996dcb4a"
+  },
+  {
+    "compilerPath": "src/Sha2Ext.sol",
+    "archivePath": "sources/src/Sha2Ext.sol",
+    "sha256": "31b428b1c484d4dac80d8cd3031f90a73121342423df30df37a34fa9669e4c3b"
+  },
+  {
+    "compilerPath": "src/Asn1Decode.sol",
+    "archivePath": "sources/src/Asn1Decode.sol",
+    "sha256": "234a02b5308d5b4dc0b281f950ebd994e8ebdf5f43d16c6363fd8d6e14402972"
+  },
+  {
+    "compilerPath": "src/LibBytes.sol",
+    "archivePath": "sources/src/LibBytes.sol",
+    "sha256": "e9d9f1d1168f035728ed741a66ee60bea33664741fdb1f7ecb1ce75a211a6bfb"
+  },
+  {
+    "compilerPath": "src/ICertManager.sol",
+    "archivePath": "sources/src/ICertManager.sol",
+    "sha256": "420022bce229d34c398f59926766770622bc217d814dab08327ffefab5808f65"
+  },
+  {
+    "compilerPath": "src/IP384Verifier.sol",
+    "archivePath": "sources/src/IP384Verifier.sol",
+    "sha256": "03cbe0e39011b6f4c3b4e702ff632a066772baffdf0227f4f0c3a4e812ce3817"
+  }
+]

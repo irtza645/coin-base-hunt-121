@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x8ee6fB13c6c9a7e401531168E196Fbf8b05cEabB",
+  "label": "Implementation",
+  "role": "implementation",
+  "parentAddress": "0x05cc379EBD9B30BbA19C6fA282AB29218EC61D84",
+  "directory": "base/ethereum/0x8ee6fb13c6c9a7e401531168e196fbf8b05ceabb",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x8ee6fB13c6c9a7e401531168E196Fbf8b05cEabB",
+  "retrievedAt": "2026-12-26T09:58:41.103967+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 46,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "e2497acd6810de614f63c94ced7ba5a42225a1e28af417f0383c31954f733da3",
+  "proxyResolution": {
+    "isProxy": false,
+    "implementations": []
+  },
+  "contractName": "OptimismMintableERC20Factory",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

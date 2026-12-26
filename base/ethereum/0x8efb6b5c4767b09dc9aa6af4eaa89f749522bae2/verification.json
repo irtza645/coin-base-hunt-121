@@ -1,0 +1,66 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x8EfB6B5c4767B09Dc9AA6Af4eAA89F749522BaE2",
+  "label": "AddressManager",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x8efb6b5c4767b09dc9aa6af4eaa89f749522bae2",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x8EfB6B5c4767B09Dc9AA6Af4eAA89F749522BaE2?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:25.954172+00:00",
+  "matchId": "251279",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T11:03:58Z",
+  "deployment": {
+    "transactionHash": "0x01fb3e2e9a399c212ea33b0798810581c043dfa2ccbbaa1ffb01f6256489ba14",
+    "blockNumber": "17482143",
+    "transactionIndex": "122",
+    "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@base-contracts/=lib/base-contracts/",
+        ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+        ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+        ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":@rari-capital/solmate/=lib/solmate/",
+        ":base-contracts/=lib/base-contracts/",
+        ":ds-test/=lib/forge-std/lib/ds-test/src/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":optimism/=lib/optimism/",
+        ":safe-contracts/=lib/safe-contracts/contracts/",
+        ":solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "AddressManager",
+    "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol:AddressManager"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 3,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "a45fcaee759592ef3220ef803c17318885ed33fe6e48039f060ce7642e63e5a7"
+}

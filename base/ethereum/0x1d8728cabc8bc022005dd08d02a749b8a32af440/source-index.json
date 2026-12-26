@@ -1,0 +1,122 @@
+[
+  {
+    "compilerPath": "src/L1/proofs/tee/TEEProverRegistry.sol",
+    "archivePath": "sources/src/L1/proofs/tee/TEEProverRegistry.sol",
+    "sha256": "00f9634c172c2d216e297c4a3c04f90638c7bad74c934babcc8edcd02efe3608"
+  },
+  {
+    "compilerPath": "lib/nitro-validator/src/CborDecode.sol",
+    "archivePath": "sources/lib/nitro-validator/src/CborDecode.sol",
+    "sha256": "8545bf73f1f2021d7975d8ba74e066122fd4b8dc179109fa1e311a9178110d85"
+  },
+  {
+    "compilerPath": "src/vendor/EnumerableSetLib.sol",
+    "archivePath": "sources/src/vendor/EnumerableSetLib.sol",
+    "sha256": "ac2ea51d7fa7e7d5412dcad8dfdc9616e76bede8f438f6fe3ff27629bb98f251"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "sha256": "a7df3aec1a640ff77187d8459b678e98c82322280dfd5fddb3ab75333ce06d29"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/tee/INitroValidator.sol",
+    "archivePath": "sources/interfaces/L1/proofs/tee/INitroValidator.sol",
+    "sha256": "ab077298f2a76462cb2e947cc2e4e5a520c23f2e6fd205d63649966e01ca63b8"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "src/universal/OwnableManagedUpgradeable.sol",
+    "archivePath": "sources/src/universal/OwnableManagedUpgradeable.sol",
+    "sha256": "5d9683abe5961a360498bb0bc13828c374de5349031a41736fcbee289a2e29c5"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/Types.sol",
+    "archivePath": "sources/src/libraries/bridge/Types.sol",
+    "sha256": "4eb797c1d00d7422809ff0c1805c9fa8a4482090e58fa7d877880fe3117614e2"
+  },
+  {
+    "compilerPath": "lib/nitro-validator/src/LibBytes.sol",
+    "archivePath": "sources/lib/nitro-validator/src/LibBytes.sol",
+    "sha256": "e9d9f1d1168f035728ed741a66ee60bea33664741fdb1f7ecb1ce75a211a6bfb"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGame.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGame.sol",
+    "sha256": "c75ac70c4f2505db3088927cf64d364fa9de35e226c164200ebd52d888d5f779"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/LibUDT.sol",
+    "archivePath": "sources/src/libraries/bridge/LibUDT.sol",
+    "sha256": "85ceabfb7af9f5b920e76fe4cb8428785791718c3951b9c471b8c4c62c07e526"
+  },
+  {
+    "compilerPath": "interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "interfaces/universal/IReinitializableBase.sol",
+    "archivePath": "sources/interfaces/universal/IReinitializableBase.sol",
+    "sha256": "f0cba9cf3d6a10047dc99daeeb8da902d29cb74d44e89dd1b573c9d4e42c4094"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IInitializable.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IInitializable.sol",
+    "sha256": "0d19fb1d995fc4f9b12991b2faff33be330a5b2b014c4b208e9a9a6bc81bbbbc"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "sha256": "b6ebe71d5b8bd27fc64b3487bef4893c2cf396b6eca6f40c383c5b7b64416095"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

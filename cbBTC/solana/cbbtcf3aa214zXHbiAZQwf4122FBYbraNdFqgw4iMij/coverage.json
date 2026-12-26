@@ -1,0 +1,10 @@
+{
+  "product": "cbBTC",
+  "chainId": null,
+  "network": "solana",
+  "name": "cbBTC mint",
+  "address": "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij",
+  "scopeReference": "https://www.coinbase.com/cbbtc",
+  "status": "mint_identifier_recorded_no_custom_program_source_claimed",
+  "note": "This address identifies an SPL token mint, not an executable Solana program. No custom Coinbase program source or verified build was established. Generic SPL Token source is not substituted for Coinbase source."
+}

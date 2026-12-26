@@ -1,0 +1,137 @@
+[
+  {
+    "name": "AlreadyExists",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "Registered",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "uid",
+        "type": "bytes32",
+        "indexed": true,
+        "internalType": "bytes32"
+      },
+      {
+        "name": "registerer",
+        "type": "address",
+        "indexed": true,
+        "internalType": "address"
+      },
+      {
+        "name": "schema",
+        "type": "tuple",
+        "indexed": false,
+        "components": [
+          {
+            "name": "uid",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "resolver",
+            "type": "address",
+            "internalType": "contract ISchemaResolver"
+          },
+          {
+            "name": "revocable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "schema",
+            "type": "string",
+            "internalType": "string"
+          }
+        ],
+        "internalType": "struct SchemaRecord"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "getSchema",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "uid",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "tuple",
+        "components": [
+          {
+            "name": "uid",
+            "type": "bytes32",
+            "internalType": "bytes32"
+          },
+          {
+            "name": "resolver",
+            "type": "address",
+            "internalType": "contract ISchemaResolver"
+          },
+          {
+            "name": "revocable",
+            "type": "bool",
+            "internalType": "bool"
+          },
+          {
+            "name": "schema",
+            "type": "string",
+            "internalType": "string"
+          }
+        ],
+        "internalType": "struct SchemaRecord"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "register",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "schema",
+        "type": "string",
+        "internalType": "string"
+      },
+      {
+        "name": "resolver",
+        "type": "address",
+        "internalType": "contract ISchemaResolver"
+      },
+      {
+        "name": "revocable",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "version",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "internalType": "string"
+      }
+    ],
+    "stateMutability": "view"
+  }
+]

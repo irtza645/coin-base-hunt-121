@@ -1,0 +1,55 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x4200000000000000000000000000000000000015",
+  "label": "L1Block",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0x4200000000000000000000000000000000000015",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000015?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:13.407451+00:00",
+  "matchId": "37695",
+  "match": "match",
+  "creationMatch": null,
+  "runtimeMatch": "match",
+  "verifiedAt": "2024-08-08T10:35:48Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 10000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": []
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881"
+      }
+    ]
+  },
+  "sourcesArchived": 1,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "d48f76b9b72138aafa5d8055c882b20166cf0ac35105376f0c921388a65bb112"
+}

@@ -1,0 +1,56 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x420000000000000000000000000000000000000F",
+  "label": "GasPriceOracle",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0x420000000000000000000000000000000000000f",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x420000000000000000000000000000000000000F?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:13.406128+00:00",
+  "matchId": "2905937",
+  "match": "match",
+  "creationMatch": null,
+  "runtimeMatch": "match",
+  "verifiedAt": "2024-08-08T16:59:37Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 10000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": []
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1",
+        "name": "GasPriceOracle"
+      }
+    ]
+  },
+  "sourcesArchived": 1,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "371e215224b583d28e8a33c5e4845ffd3cc1c4d477754e602710456238dadde8"
+}

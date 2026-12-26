@@ -1,0 +1,62 @@
+[
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/L2/IL1Block.sol",
+    "archivePath": "sources/interfaces/L2/IL1Block.sol",
+    "sha256": "a82108267194b2ca452e7616d521147a4a771f39fc11df314252ec817fc4baa3"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/forge-std/src/Vm.sol",
+    "archivePath": "sources/lib/forge-std/src/Vm.sol",
+    "sha256": "f88ff92aecb55986328e1e4158dc5971258c9b95f2244b0fef8e08f1655af085"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4"
+  },
+  {
+    "compilerPath": "lib/solady/src/utils/LibZip.sol",
+    "archivePath": "sources/lib/solady/src/utils/LibZip.sol",
+    "sha256": "0a34cf3ff06ca525212bcecb31720ea5213d89e292ef3d47ff6c6b8a0ddb3b44"
+  },
+  {
+    "compilerPath": "lib/solmate/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/lib/solmate/src/utils/FixedPointMathLib.sol",
+    "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb"
+  },
+  {
+    "compilerPath": "scripts/libraries/Config.sol",
+    "archivePath": "sources/scripts/libraries/Config.sol",
+    "sha256": "1c59db7aad0df82cbf83118c33ab1a5efa7d53129f339019abdeaa5e67485e0c"
+  },
+  {
+    "compilerPath": "src/L2/GasPriceOracle.sol",
+    "archivePath": "sources/src/L2/GasPriceOracle.sol",
+    "sha256": "3e5c921edeee84b3fe6b986e55a5066377e289cb54c5df6412cc7007e5d0a777"
+  },
+  {
+    "compilerPath": "src/libraries/Arithmetic.sol",
+    "archivePath": "sources/src/libraries/Arithmetic.sol",
+    "sha256": "75e899760857c51153a1f9a916f782fdabba29daf56829c4f6bd9e20362bb630"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "0b39d47948c2c9fa06e9a3db89dd1d7f163729990c293527727042746858c6a9"
+  },
+  {
+    "compilerPath": "src/libraries/Predeploys.sol",
+    "archivePath": "sources/src/libraries/Predeploys.sol",
+    "sha256": "c2d21c97440955d45af339e32bdbbe9d75671bd297a0f5e7164580979a262b86"
+  }
+]

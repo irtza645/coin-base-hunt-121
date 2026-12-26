@@ -1,0 +1,22 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [
+      {
+        "name": "_addressManager",
+        "type": "address",
+        "internalType": "contract AddressManager"
+      },
+      {
+        "name": "_implementationName",
+        "type": "string",
+        "internalType": "string"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "type": "fallback",
+    "stateMutability": "payable"
+  }
+]

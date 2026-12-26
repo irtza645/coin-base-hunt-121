@@ -1,0 +1,27 @@
+[
+  {
+    "compilerPath": "@openzeppelin/contracts/utils/Address.sol",
+    "archivePath": "sources/@openzeppelin/contracts/utils/Address.sol",
+    "sha256": "65e6644738743b23ab1dc72cce8426f0fd6ea5dd96e87a7e16fbb0c4ccbb1633"
+  },
+  {
+    "compilerPath": "centre-tokens/contracts/v1/FiatTokenProxy.sol",
+    "archivePath": "sources/centre-tokens/contracts/v1/FiatTokenProxy.sol",
+    "sha256": "8c681cd559316643ba64bbed3b5ee6ecfdc7f3bab0bb449ec26e891367c14ba5"
+  },
+  {
+    "compilerPath": "centre-tokens/contracts/upgradeability/Proxy.sol",
+    "archivePath": "sources/centre-tokens/contracts/upgradeability/Proxy.sol",
+    "sha256": "d21905d81b0f3fdcbd1efa3086f723dfff6d04d91343da01ca5f59948c88bcc4"
+  },
+  {
+    "compilerPath": "centre-tokens/contracts/upgradeability/UpgradeabilityProxy.sol",
+    "archivePath": "sources/centre-tokens/contracts/upgradeability/UpgradeabilityProxy.sol",
+    "sha256": "4ecb3e5b0caee0a193343cf12d305752c44e7040e43869497707fddc66e96743"
+  },
+  {
+    "compilerPath": "centre-tokens/contracts/upgradeability/AdminUpgradeabilityProxy.sol",
+    "archivePath": "sources/centre-tokens/contracts/upgradeability/AdminUpgradeabilityProxy.sol",
+    "sha256": "78cde2f2e0e08193fd00ed6af0291f7aedb013f9b37e2108fb0469c605407a28"
+  }
+]

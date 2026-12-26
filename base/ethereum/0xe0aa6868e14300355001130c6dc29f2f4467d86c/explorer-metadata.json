@@ -1,0 +1,12 @@
+{
+  "ContractName": "P384Verifier",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Runs": "10000",
+  "EVMVersion": "cancun",
+  "Library": "",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "SwarmSource": ""
+}

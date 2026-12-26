@@ -1,0 +1,92 @@
+[
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/L2/IL2ToL1MessagePasser.sol",
+    "archivePath": "sources/interfaces/L2/IL2ToL1MessagePasser.sol",
+    "sha256": "fc83c9794454dcf3bbe9ec1ab8c8fffbadd374c9b68b2270f84a5fe312f624af"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/forge-std/src/Vm.sol",
+    "archivePath": "sources/lib/forge-std/src/Vm.sol",
+    "sha256": "f88ff92aecb55986328e1e4158dc5971258c9b95f2244b0fef8e08f1655af085"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4"
+  },
+  {
+    "compilerPath": "scripts/libraries/Config.sol",
+    "archivePath": "sources/scripts/libraries/Config.sol",
+    "sha256": "de3035f47f31e30ff9bc7430ca3d76cc91cdcf62771c3c58847d0857d95c6791"
+  },
+  {
+    "compilerPath": "src/L2/L2CrossDomainMessenger.sol",
+    "archivePath": "sources/src/L2/L2CrossDomainMessenger.sol",
+    "sha256": "2728f14b93f78f03d6a2daf36d048405ea3fe621226d5afea5a48014bbf172f5"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "0b39d47948c2c9fa06e9a3db89dd1d7f163729990c293527727042746858c6a9"
+  },
+  {
+    "compilerPath": "src/libraries/Encoding.sol",
+    "archivePath": "sources/src/libraries/Encoding.sol",
+    "sha256": "d8c7d4723819da11c98572142c262979415786f28e6479a0fafa75ff3c1b174e"
+  },
+  {
+    "compilerPath": "src/libraries/Hashing.sol",
+    "archivePath": "sources/src/libraries/Hashing.sol",
+    "sha256": "35966dc33b1199b69260a3aaef1e910dc40aa2c147f98f4d3cc19fb2efff4518"
+  },
+  {
+    "compilerPath": "src/libraries/Predeploys.sol",
+    "archivePath": "sources/src/libraries/Predeploys.sol",
+    "sha256": "c2d21c97440955d45af339e32bdbbe9d75671bd297a0f5e7164580979a262b86"
+  },
+  {
+    "compilerPath": "src/libraries/SafeCall.sol",
+    "archivePath": "sources/src/libraries/SafeCall.sol",
+    "sha256": "cf5ee6f0b967b8098b164c67bd9d652493f0aa621ab50581fa2bb81f7575af6b"
+  },
+  {
+    "compilerPath": "src/libraries/Types.sol",
+    "archivePath": "sources/src/libraries/Types.sol",
+    "sha256": "100f2f7f3183837fe114f26b24c41fc8c50786d274699bd1330796fc97e93bd9"
+  },
+  {
+    "compilerPath": "src/libraries/rlp/RLPWriter.sol",
+    "archivePath": "sources/src/libraries/rlp/RLPWriter.sol",
+    "sha256": "b8cfaea3c14d42152fb63fd73262d1454ce8717bd4901a2fa07b947d7326ae5d"
+  },
+  {
+    "compilerPath": "src/universal/CrossDomainMessenger.sol",
+    "archivePath": "sources/src/universal/CrossDomainMessenger.sol",
+    "sha256": "b54cc62890c6f7c410cc59534a33be57803dd21d368e4a5307e2e7dcc05b2243"
+  },
+  {
+    "compilerPath": "src/vendor/AddressAliasHelper.sol",
+    "archivePath": "sources/src/vendor/AddressAliasHelper.sol",
+    "sha256": "5e50ac377582ca57313e14676ddb32665726e7f331f6e908158c728655798e2e"
+  }
+]

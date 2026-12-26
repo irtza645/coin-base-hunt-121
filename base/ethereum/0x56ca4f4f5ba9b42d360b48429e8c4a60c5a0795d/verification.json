@@ -1,0 +1,62 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x56ca4f4F5Ba9B42d360B48429e8C4a60C5A0795D",
+  "label": "SystemConfig",
+  "role": "implementation",
+  "parentAddress": "0x73a79Fab69143498Ed3712e519A88a918e1f4072",
+  "directory": "base/ethereum/0x56ca4f4f5ba9b42d360b48429e8c4a60c5a0795d",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x56ca4f4F5Ba9B42d360B48429e8C4a60C5A0795D?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:13.632015+00:00",
+  "matchId": "53252644",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-09-27T03:10:56Z",
+  "deployment": {
+    "transactionHash": "0x6952fbc7f113fe887aa916a98572225d6f9455a1d75a62c6f95c4e7c55b499a5",
+    "blockNumber": "26048273",
+    "transactionIndex": "63",
+    "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 5000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "ds-test/=lib/solmate/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+        "forge-std/=lib/openzeppelin-contracts-upgradeable/lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "solady/=lib/solady/",
+        "solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "SystemConfig",
+    "fullyQualifiedName": "src/L1/SystemConfig.sol:SystemConfig"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 27,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "07b4f730150927955ec5ae2485425f2414c63959f95c29674da6481ac2add218"
+}

@@ -1,0 +1,1029 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_delay",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ReinitializableBase_ZeroInitVersion",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "src",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "guy",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "Approval",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "dst",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "Deposit",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "src",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "dst",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "Transfer",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "src",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "Withdrawal",
+        "type": "event"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "fallback"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "owner",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "spender",
+            "type": "address"
+          }
+        ],
+        "name": "allowance",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "guy",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "approve",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "src",
+            "type": "address"
+          }
+        ],
+        "name": "balanceOf",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "config",
+        "outputs": [
+          {
+            "internalType": "contract ISuperchainConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "decimals",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "delay",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "deposit",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_guy",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "hold",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_guy",
+            "type": "address"
+          }
+        ],
+        "name": "hold",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "initVersion",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "_systemConfig",
+            "type": "address"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "name",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdmin",
+        "outputs": [
+          {
+            "internalType": "contract IProxyAdmin",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdminOwner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "recover",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "symbol",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "systemConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "totalSupply",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "dst",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "transfer",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "src",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "dst",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "transferFrom",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_guy",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "unlock",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "withdraw",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_guy",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_wad",
+            "type": "uint256"
+          }
+        ],
+        "name": "withdraw",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "withdrawals",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "timestamp",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "custom:proxied": "true",
+      "kind": "dev",
+      "methods": {
+        "allowance(address,address)": {
+          "params": {
+            "owner": "The address that owns the WETH.",
+            "spender": "The address that is approved to transfer the WETH."
+          },
+          "returns": {
+            "_0": "The amount of WETH that the spender can transfer on behalf of the owner."
+          }
+        },
+        "approve(address,uint256)": {
+          "params": {
+            "guy": "The address that is approved to transfer the WETH.",
+            "wad": "The amount that is approved to transfer."
+          },
+          "returns": {
+            "_0": "True if the approval was successful."
+          }
+        },
+        "balanceOf(address)": {
+          "params": {
+            "src": "The address to query the balance of."
+          },
+          "returns": {
+            "_0": "The balance of the given address."
+          }
+        },
+        "config()": {
+          "returns": {
+            "_0": "ISuperchainConfig The SuperchainConfig contract."
+          }
+        },
+        "constructor": {
+          "params": {
+            "_delay": "The delay for withdrawals in seconds."
+          }
+        },
+        "delay()": {
+          "returns": {
+            "_0": "The withdrawal delay in seconds."
+          }
+        },
+        "hold(address)": {
+          "params": {
+            "_guy": "The address to recover the WETH from."
+          }
+        },
+        "hold(address,uint256)": {
+          "params": {
+            "_guy": "The address to recover the WETH from.",
+            "_wad": "The amount of WETH to recover."
+          }
+        },
+        "initVersion()": {
+          "returns": {
+            "_0": "The current initialization version."
+          }
+        },
+        "initialize(address)": {
+          "params": {
+            "_systemConfig": "Address of the SystemConfig contract."
+          }
+        },
+        "name()": {
+          "returns": {
+            "_0": "name_ The name of the token."
+          }
+        },
+        "recover(uint256)": {
+          "params": {
+            "_wad": "The amount of WETH to recover."
+          }
+        },
+        "symbol()": {
+          "returns": {
+            "_0": "symbol_ The symbol of the token."
+          }
+        },
+        "totalSupply()": {
+          "returns": {
+            "_0": "The total supply of WETH."
+          }
+        },
+        "transfer(address,uint256)": {
+          "params": {
+            "dst": "The address to transfer the WETH to.",
+            "wad": "The amount of WETH to transfer."
+          },
+          "returns": {
+            "_0": "True if the transfer was successful."
+          }
+        },
+        "transferFrom(address,address,uint256)": {
+          "params": {
+            "dst": "The address to transfer the WETH to.",
+            "src": "The address to transfer the WETH from.",
+            "wad": "The amount of WETH to transfer."
+          },
+          "returns": {
+            "_0": "True if the transfer was successful."
+          }
+        },
+        "unlock(address,uint256)": {
+          "params": {
+            "_guy": "Sub-account to unlock.",
+            "_wad": "The amount of WETH to unlock."
+          }
+        },
+        "withdraw(address,uint256)": {
+          "params": {
+            "_guy": "Sub-account to withdraw from.",
+            "_wad": "The amount of WETH to withdraw."
+          }
+        },
+        "withdraw(uint256)": {
+          "params": {
+            "_wad": "The amount of ETH to withdraw."
+          }
+        }
+      },
+      "stateVariables": {
+        "version": {
+          "custom:semver": "1.5.0"
+        }
+      },
+      "title": "DelayedWETH",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "ProxyAdminOwnedBase_NotProxyAdmin()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner or the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotResolvedDelegateProxy()": [
+          {
+            "notice": "Thrown when the current contract is not a ResolvedDelegateProxy."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotSharedProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not the same as the         ProxyAdmin owner of the other Proxy address provided."
+          }
+        ],
+        "ProxyAdminOwnedBase_ProxyAdminNotFound()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not found."
+          }
+        ],
+        "ReinitializableBase_ZeroInitVersion()": [
+          {
+            "notice": "Thrown when the initialization version is zero."
+          }
+        ]
+      },
+      "events": {
+        "Approval(address,address,uint256)": {
+          "notice": "Emitted when an approval is made."
+        },
+        "Deposit(address,uint256)": {
+          "notice": "Emitted when a deposit is made."
+        },
+        "Transfer(address,address,uint256)": {
+          "notice": "Emitted when a transfer is made."
+        },
+        "Withdrawal(address,uint256)": {
+          "notice": "Emitted when a withdrawal is made."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "allowance(address,address)": {
+          "notice": "Returns the amount of WETH that the spender can transfer on behalf of the owner."
+        },
+        "approve(address,uint256)": {
+          "notice": "Approves the given address to transfer the WETH on behalf of the caller."
+        },
+        "balanceOf(address)": {
+          "notice": "Returns the balance of the given address."
+        },
+        "config()": {
+          "notice": "Returns the SuperchainConfig contract."
+        },
+        "decimals()": {
+          "notice": "Returns the number of decimals the token uses."
+        },
+        "delay()": {
+          "notice": "Returns the withdrawal delay in seconds."
+        },
+        "deposit()": {
+          "notice": "Allows WETH to be deposited by sending ether to the contract."
+        },
+        "hold(address)": {
+          "notice": "Allows the owner to recover from error cases by pulling all WETH from a specific owner."
+        },
+        "hold(address,uint256)": {
+          "notice": "Allows the owner to recover from error cases by pulling a specific amount of WETH from a specific owner."
+        },
+        "initVersion()": {
+          "notice": "Getter for the current initialization version."
+        },
+        "initialize(address)": {
+          "notice": "Initializes the contract."
+        },
+        "name()": {
+          "notice": "Returns the name of the token."
+        },
+        "proxyAdmin()": {
+          "notice": "Getter for the ProxyAdmin contract that owns this Proxy contract."
+        },
+        "proxyAdminOwner()": {
+          "notice": "Getter for the owner of the ProxyAdmin."
+        },
+        "recover(uint256)": {
+          "notice": "Allows the owner to recover from error cases by pulling ETH out of the contract."
+        },
+        "symbol()": {
+          "notice": "Returns the symbol of the token."
+        },
+        "systemConfig()": {
+          "notice": "Address of the SystemConfig contract."
+        },
+        "totalSupply()": {
+          "notice": "Returns the total supply of WETH."
+        },
+        "transfer(address,uint256)": {
+          "notice": "Transfers the given amount of WETH to the given address."
+        },
+        "transferFrom(address,address,uint256)": {
+          "notice": "Transfers the given amount of WETH from the given address to the given address."
+        },
+        "unlock(address,uint256)": {
+          "notice": "Unlocks withdrawals for the sender's account, after a time delay."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        },
+        "withdraw(address,uint256)": {
+          "notice": "Extension to withdrawal, must provide a sub-account to withdraw from."
+        },
+        "withdraw(uint256)": {
+          "notice": "Withdraws an amount of ETH."
+        },
+        "withdrawals(address,address)": {
+          "notice": "Returns a withdrawal request for the given address."
+        }
+      },
+      "notice": "DelayedWETH is an extension to WETH9 that allows for delayed withdrawals. Accounts must trigger an unlock         function before they can withdraw WETH. Accounts must trigger unlock by specifying a sub-account and an         amount of WETH to unlock. Accounts can trigger the unlock function at any time, but must wait a delay         period before they can withdraw after the unlock function is triggered. DelayedWETH is designed to be used         by the DisputeGame contracts where unlock will only be triggered after a dispute is resolved. DelayedWETH         is meant to sit behind a proxy contract and has an owner address that can pull WETH from any account and         can recover ETH from the contract itself. Variable and function naming vaguely follows the vibe of WETH9.         Not the prettiest contract in the world, but it gets the job done.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "lib/contracts/src/dispute/DelayedWETH.sol": "DelayedWETH"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "remappings": [
+      ":@base-contracts/=lib/contracts/",
+      ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+      ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+      ":contracts/=lib/contracts/src/",
+      ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      ":interfaces/L1/=lib/contracts/interfaces/L1/",
+      ":interfaces/cannon/=lib/contracts/interfaces/cannon/",
+      ":interfaces/dispute/=lib/contracts/interfaces/dispute/",
+      ":interfaces/legacy/=lib/contracts/interfaces/legacy/",
+      ":interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+      ":interfaces/universal/=lib/contracts/interfaces/universal/",
+      ":kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":lib/op-enclave/=lib/op-enclave/",
+      ":nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+      ":op-enclave/=lib/op-enclave/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+      ":optimism/=lib/op-enclave/contracts/lib/optimism/",
+      ":prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+      ":risc0-ethereum/=lib/risc0-ethereum/",
+      ":safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/src/",
+      ":solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+      ":solmate/=lib/solmate/src/",
+      ":sp1-contracts/=lib/sp1-contracts/contracts/",
+      ":src/L1/=lib/contracts/src/L1/",
+      ":src/cannon/=lib/contracts/src/cannon/",
+      ":src/dispute/=lib/contracts/src/dispute/",
+      ":src/libraries/=lib/contracts/src/libraries/",
+      ":src/multiproof/=lib/contracts/src/multiproof/",
+      ":src/universal/=lib/contracts/src/universal/",
+      ":src/vendor/=lib/contracts/src/vendor/"
+    ]
+  },
+  "sources": {
+    "lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "lib/contracts/interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "lib/contracts/interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "lib/contracts/interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/contracts/src/L1/ProxyAdminOwnedBase.sol": {
+      "keccak256": "0x3408bbee5ff0e2d4c5963300100e4e83d2f33bf069f15a2eda1dd8683c8573a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4fc94957a63217f207d3eed0b1c1e8ed7792aa6e7f8c7a4ac1b0b5caa8b8033e",
+        "dweb:/ipfs/QmSSBmvfeKrANfavbWqEswxyP7sW15uVF73xFsPs14wyhV"
+      ]
+    },
+    "lib/contracts/src/dispute/DelayedWETH.sol": {
+      "keccak256": "0x3822f1a0e1b62305c32ecb2810794cfac3e52ab9ac6cff25afa8aa8aaf253820",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://2ec5d2a87c9376a742ac31da920e6d50c9f2ad49106caf26224e83ffb027a85f",
+        "dweb:/ipfs/QmSvenonx81PPPpTUMjrLftQEFLQ1aQQ8KnaBzs6cjzzqz"
+      ]
+    },
+    "lib/contracts/src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "lib/contracts/src/libraries/Storage.sol": {
+      "keccak256": "0x7ce27a05552aa69afa6b2ab6684dfe99f27366cf8ef2046baeb1fb62fff0022f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a6a24f3ed56681720707a5ab0372fd67fcb1a4f6fb072c7140cda28bdb70f269",
+        "dweb:/ipfs/QmW9uTpUULV4xmP7A7MoBDeDhVfQgmJG5qVUFGtXxWpWWK"
+      ]
+    },
+    "lib/contracts/src/universal/ReinitializableBase.sol": {
+      "keccak256": "0xe9ac7737a59b3b2cbbd866eeeea3ecd82f318717eef1508fcd0aba53eeab1b5b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://44d504c605d78ce8ab24b70aa76c410e626b7fea47733a00f037defa7125d704",
+        "dweb:/ipfs/QmeHDbWPawsW6fU7sJkuwfup69tXJdGEz9ieNxJ7kP3NWw"
+      ]
+    },
+    "lib/contracts/src/universal/WETH98.sol": {
+      "keccak256": "0x71e3bd6b37b70b8e741171a64b1811bcd48d0ad44cf534e30c68f56acdee45cc",
+      "license": "GPL-3.0",
+      "urls": [
+        "bzz-raw://72a2e2e1cf3ed12f63a188284e4629802cfcc9f219684fa2e81f022fbf862945",
+        "dweb:/ipfs/QmTURh9zdKAhgEEfhWNDjsi1oRRcfarAZ6eNqXZ7DYe9tM"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x3d6069be9b4c01fb81840fb9c2c4dc58dd6a6a4aafaa2c6837de8699574d84c6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://720d6bb56ea0c4ef781c0bd65c5bd0541f5a46100163b2587170f97658d2deed",
+        "dweb:/ipfs/QmTS2biLVPrv8CeeXCaKmkFxonMiRvc1LxiYBRYDAJHQUS"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0x006dd67219697fe68d7fbfdea512e7c4cb64a43565ed86171d67e844982da6fa",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://2455248c8ddd9cc6a7af76a13973cddf222072427e7b0e2a7d1aff345145e931",
+        "dweb:/ipfs/QmfYjnjRbWqYpuxurqveE6HtzsY1Xx323J428AKQgtBJZm"
+      ]
+    }
+  },
+  "version": 1
+}

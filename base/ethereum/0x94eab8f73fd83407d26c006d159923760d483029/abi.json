@@ -1,0 +1,621 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "GameAlreadyExists",
+    "type": "error",
+    "inputs": [
+      {
+        "name": "uuid",
+        "type": "bytes32",
+        "internalType": "Hash"
+      }
+    ]
+  },
+  {
+    "name": "IncorrectBondAmount",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "NoImplementation",
+    "type": "error",
+    "inputs": [
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ]
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "ReinitializableBase_ZeroInitVersion",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "DisputeGameCreated",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "disputeProxy",
+        "type": "address",
+        "indexed": true,
+        "internalType": "address"
+      },
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "indexed": true,
+        "internalType": "GameType"
+      },
+      {
+        "name": "rootClaim",
+        "type": "bytes32",
+        "indexed": true,
+        "internalType": "Claim"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "ImplementationArgsSet",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "indexed": true,
+        "internalType": "GameType"
+      },
+      {
+        "name": "args",
+        "type": "bytes",
+        "indexed": false,
+        "internalType": "bytes"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "ImplementationSet",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "impl",
+        "type": "address",
+        "indexed": true,
+        "internalType": "address"
+      },
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "indexed": true,
+        "internalType": "GameType"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "InitBondUpdated",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "gameType",
+        "type": "uint32",
+        "indexed": true,
+        "internalType": "GameType"
+      },
+      {
+        "name": "newBond",
+        "type": "uint256",
+        "indexed": true,
+        "internalType": "uint256"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "Initialized",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "version",
+        "type": "uint8",
+        "indexed": false,
+        "internalType": "uint8"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "OwnershipTransferred",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "previousOwner",
+        "type": "address",
+        "indexed": true,
+        "internalType": "address"
+      },
+      {
+        "name": "newOwner",
+        "type": "address",
+        "indexed": true,
+        "internalType": "address"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "create",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_rootClaim",
+        "type": "bytes32",
+        "internalType": "Claim"
+      },
+      {
+        "name": "_extraData",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "proxy_",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "name": "createWithInitData",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_rootClaim",
+        "type": "bytes32",
+        "internalType": "Claim"
+      },
+      {
+        "name": "_extraData",
+        "type": "bytes",
+        "internalType": "bytes"
+      },
+      {
+        "name": "_initData",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "proxy_",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "stateMutability": "payable"
+  },
+  {
+    "name": "findLatestGames",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_start",
+        "type": "uint256",
+        "internalType": "uint256"
+      },
+      {
+        "name": "_n",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "games_",
+        "type": "tuple[]",
+        "components": [
+          {
+            "name": "index",
+            "type": "uint256",
+            "internalType": "uint256"
+          },
+          {
+            "name": "metadata",
+            "type": "bytes32",
+            "internalType": "GameId"
+          },
+          {
+            "name": "timestamp",
+            "type": "uint64",
+            "internalType": "Timestamp"
+          },
+          {
+            "name": "rootClaim",
+            "type": "bytes32",
+            "internalType": "Claim"
+          },
+          {
+            "name": "extraData",
+            "type": "bytes",
+            "internalType": "bytes"
+          }
+        ],
+        "internalType": "struct DisputeGameFactory.GameSearchResult[]"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "gameArgs",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "gameAtIndex",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_index",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "gameType_",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "timestamp_",
+        "type": "uint64",
+        "internalType": "Timestamp"
+      },
+      {
+        "name": "proxy_",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "gameCount",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "gameCount_",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "gameImpls",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "games",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_rootClaim",
+        "type": "bytes32",
+        "internalType": "Claim"
+      },
+      {
+        "name": "_extraData",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "proxy_",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      },
+      {
+        "name": "timestamp_",
+        "type": "uint64",
+        "internalType": "Timestamp"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "getGameUUID",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_rootClaim",
+        "type": "bytes32",
+        "internalType": "Claim"
+      },
+      {
+        "name": "_extraData",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "uuid_",
+        "type": "bytes32",
+        "internalType": "Hash"
+      }
+    ],
+    "stateMutability": "pure"
+  },
+  {
+    "name": "initBonds",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "internalType": "GameType"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "initVersion",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint8",
+        "internalType": "uint8"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "initialize",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_owner",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "owner",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "proxyAdmin",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IProxyAdmin"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "proxyAdminOwner",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "renounceOwnership",
+    "type": "function",
+    "inputs": [],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "setImplementation",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_impl",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "setImplementation",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_impl",
+        "type": "address",
+        "internalType": "contract IDisputeGame"
+      },
+      {
+        "name": "_args",
+        "type": "bytes",
+        "internalType": "bytes"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "setInitBond",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "_gameType",
+        "type": "uint32",
+        "internalType": "GameType"
+      },
+      {
+        "name": "_initBond",
+        "type": "uint256",
+        "internalType": "uint256"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "transferOwnership",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "newOwner",
+        "type": "address",
+        "internalType": "address"
+      }
+    ],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "version",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "internalType": "string"
+      }
+    ],
+    "stateMutability": "view"
+  }
+]

@@ -1,0 +1,426 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "localToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "remoteToken",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "deployer",
+            "type": "address"
+          }
+        ],
+        "name": "OptimismMintableERC20Created",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "remoteToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "localToken",
+            "type": "address"
+          }
+        ],
+        "name": "StandardL2TokenCreated",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "BRIDGE",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "bridge",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "string",
+            "name": "_name",
+            "type": "string"
+          },
+          {
+            "internalType": "string",
+            "name": "_symbol",
+            "type": "string"
+          }
+        ],
+        "name": "createOptimismMintableERC20",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "string",
+            "name": "_name",
+            "type": "string"
+          },
+          {
+            "internalType": "string",
+            "name": "_symbol",
+            "type": "string"
+          },
+          {
+            "internalType": "uint8",
+            "name": "_decimals",
+            "type": "uint8"
+          }
+        ],
+        "name": "createOptimismMintableERC20WithDecimals",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "string",
+            "name": "_name",
+            "type": "string"
+          },
+          {
+            "internalType": "string",
+            "name": "_symbol",
+            "type": "string"
+          }
+        ],
+        "name": "createStandardL2Token",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_bridge",
+            "type": "address"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "kind": "dev",
+      "methods": {
+        "BRIDGE()": {
+          "custom:legacy": "",
+          "returns": {
+            "_0": "Address of the StandardBridge on this chain."
+          }
+        },
+        "createOptimismMintableERC20(address,string,string)": {
+          "params": {
+            "_name": "ERC20 name.",
+            "_remoteToken": "Address of the token on the remote chain.",
+            "_symbol": "ERC20 symbol."
+          },
+          "returns": {
+            "_0": "Address of the newly created token."
+          }
+        },
+        "createOptimismMintableERC20WithDecimals(address,string,string,uint8)": {
+          "params": {
+            "_decimals": "ERC20 decimals",
+            "_name": "ERC20 name.",
+            "_remoteToken": "Address of the token on the remote chain.",
+            "_symbol": "ERC20 symbol."
+          },
+          "returns": {
+            "_0": "Address of the newly created token."
+          }
+        },
+        "createStandardL2Token(address,string,string)": {
+          "custom:legacy": "@notice Creates an instance of the OptimismMintableERC20 contract. Legacy version of the         newer createOptimismMintableERC20 function, which has a more intuitive name.",
+          "params": {
+            "_name": "ERC20 name.",
+            "_remoteToken": "Address of the token on the remote chain.",
+            "_symbol": "ERC20 symbol."
+          },
+          "returns": {
+            "_0": "Address of the newly created token."
+          }
+        },
+        "initialize(address)": {
+          "params": {
+            "_bridge": "Address of the StandardBridge on this chain."
+          }
+        }
+      },
+      "version": 1
+    },
+    "userdoc": {
+      "events": {
+        "OptimismMintableERC20Created(address,address,address)": {
+          "notice": "Emitted whenever a new OptimismMintableERC20 is created."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "BRIDGE()": {
+          "notice": "Getter function for the address of the StandardBridge on this chain.         Public getter is legacy and will be removed in the future. Use `bridge` instead."
+        },
+        "bridge()": {
+          "notice": "Address of the StandardBridge on this chain."
+        },
+        "createOptimismMintableERC20(address,string,string)": {
+          "notice": "Creates an instance of the OptimismMintableERC20 contract."
+        },
+        "createOptimismMintableERC20WithDecimals(address,string,string,uint8)": {
+          "notice": "Creates an instance of the OptimismMintableERC20 contract, with specified decimals."
+        },
+        "initialize(address)": {
+          "notice": "Initializes the contract."
+        },
+        "version()": {
+          "notice": "The semver MUST be bumped any time that there is a change in         the OptimismMintableERC20 token contract since this contract         is responsible for deploying OptimismMintableERC20 contracts.Semantic version."
+        }
+      },
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/ERC20Factory.sol": "ERC20Factory"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@base-contracts/=lib/base-contracts/",
+      ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":base-contracts/=lib/base-contracts/src/",
+      ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+      ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":openzeppelin/=lib/openzeppelin-contracts/contracts/",
+      ":optimism/=lib/optimism/packages/contracts-bedrock/src/",
+      ":solady/=lib/solady/src/",
+      ":solmate/=lib/solmate/src/",
+      ":src/universal/=lib/optimism/packages/contracts-bedrock/src/universal/"
+    ]
+  },
+  "sources": {
+    "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x3d6069be9b4c01fb81840fb9c2c4dc58dd6a6a4aafaa2c6837de8699574d84c6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://720d6bb56ea0c4ef781c0bd65c5bd0541f5a46100163b2587170f97658d2deed",
+        "dweb:/ipfs/QmTS2biLVPrv8CeeXCaKmkFxonMiRvc1LxiYBRYDAJHQUS"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol": {
+      "keccak256": "0xa56ca923f70c1748830700250b19c61b70db9a683516dc5e216694a50445d99c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://cac938788bc4be12101e59d45588b4e059579f4e61062e1cda8d6b06c0191b15",
+        "dweb:/ipfs/QmV2JKCyjTVH3rkWNrfdJRhAT7tZ3usAN2XcnD4h53Mvih"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": {
+      "keccak256": "0x287b55befed2961a7eabd7d7b1b2839cbca8a5b80ef8dcbb25ed3d4c2002c305",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://bd39944e8fc06be6dbe2dd1d8449b5336e23c6a7ba3e8e9ae5ae0f37f35283f5",
+        "dweb:/ipfs/QmPV3FGYjVwvKSgAXKUN3r9T9GwniZz83CxBpM7vyj2G53"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "keccak256": "0x8de418a5503946cabe331f35fe242d3201a73f67f77aaeb7110acb1f30423aca",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a376d3dda2cb70536c0a45c208b29b34ac560c4cb4f513a42079f96ba47d2dd",
+        "dweb:/ipfs/QmZQg6gn1sUpM8wHzwNvSnihumUCAhxD119MpXeKp8B9s8"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0x006dd67219697fe68d7fbfdea512e7c4cb64a43565ed86171d67e844982da6fa",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://2455248c8ddd9cc6a7af76a13973cddf222072427e7b0e2a7d1aff345145e931",
+        "dweb:/ipfs/QmfYjnjRbWqYpuxurqveE6HtzsY1Xx323J428AKQgtBJZm"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Context.sol": {
+      "keccak256": "0xe2e337e6dde9ef6b680e07338c493ebea1b5fd09b43424112868e9cc1706bca7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6df0ddf21ce9f58271bdfaa85cde98b200ef242a05a3f85c2bc10a8294800a92",
+        "dweb:/ipfs/QmRK2Y5Yc6BK7tGKkgsgn3aJEQGi5aakeSPZvS65PV8Xp3"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": {
+      "keccak256": "0x447a5f3ddc18419d41ff92b3773fb86471b1db25773e07f877f548918a185bf1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://be161e54f24e5c6fae81a12db1a8ae87bc5ae1b0ddc805d82a1440a68455088f",
+        "dweb:/ipfs/QmP7C3CHdY9urF4dEMb9wmsp1wMxHF6nhA2yQE5SKiPAdy"
+      ]
+    },
+    "lib/optimism/packages/contracts-bedrock/src/universal/IOptimismMintableERC20.sol": {
+      "keccak256": "0x6f8133b39efcbcbd5088f195dfacf1bedc3146508429c3865443909af735a04c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://adc36971e2e120458769f050428d9d2b0504516660345020c2521ee46e6d8abf",
+        "dweb:/ipfs/QmPbFusQkZgGKpU8Fv5JoqL4oVeJtM3yqnhRGLY9eZT5zZ"
+      ]
+    },
+    "lib/optimism/packages/contracts-bedrock/src/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20.sol": {
+      "keccak256": "0x18721f41a831ec39d47002e73ecc2aa3e6624f8d1ab7b9f25b53348e8b0765df",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://2162fa7529a77b199a07f37fca26c778542f6c8805f0365f1ceef90c5cd3a3a7",
+        "dweb:/ipfs/QmaMmHJS52Bp95AGnrjh1zV7fLLqV3uAbFzkVLziMnPJYa"
+      ]
+    },
+    "lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20Factory.sol": {
+      "keccak256": "0xb508dc7b6f7fbf6e7156a11ae7a1e6ceed86f627c82b94d4f37dd98691b5e00f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5e27f27581f94a983c92809aeda85232e37e1de4552777fbf734c9a0fd84a5a9",
+        "dweb:/ipfs/QmVNzxCwipUN2UgcrYf8n7Ei7y6uE76cCYcorAwRg96Kp3"
+      ]
+    },
+    "src/ERC20Factory.sol": {
+      "keccak256": "0x47ec28530998bc102d56f978e6f197e06cbb923e5a44a3b07688ee7c15459419",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://53d54d03edc04ce880520d278aed24bb7bfc8940e5cf6f6a6247e26c9ab3d6a4",
+        "dweb:/ipfs/QmS3XQQVXGJKaicVcVM8Bj4peAqEfu9cz7APnCKmdLKphQ"
+      ]
+    }
+  },
+  "version": 1
+}

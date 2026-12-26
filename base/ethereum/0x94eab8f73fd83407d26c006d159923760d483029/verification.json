@@ -1,0 +1,62 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x94eab8f73fd83407D26C006D159923760D483029",
+  "label": "DisputeGameFactory",
+  "role": "implementation",
+  "parentAddress": "0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e",
+  "directory": "base/ethereum/0x94eab8f73fd83407d26c006d159923760d483029",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x94eab8f73fd83407D26C006D159923760D483029?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:10.516131+00:00",
+  "matchId": "52057874",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-09-25T00:45:39Z",
+  "deployment": {
+    "transactionHash": "0xf0f82ea5623d52cd4538bed4f84d378223ef8f86dc4abcbe3dfcefae3308afd4",
+    "blockNumber": "26048274",
+    "transactionIndex": "30",
+    "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 5000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "ds-test/=lib/solmate/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+        "forge-std/=lib/openzeppelin-contracts-upgradeable/lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "solady/=lib/solady/",
+        "solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "DisputeGameFactory",
+    "fullyQualifiedName": "src/L1/proofs/DisputeGameFactory.sol:DisputeGameFactory"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 26,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "1257a30999b9a7316e71aa55e78797f1c116ad35bf43ce2e651f65b268a8b249"
+}

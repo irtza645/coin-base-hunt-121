@@ -1,0 +1,106 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA",
+  "label": "TEEProverRegistryProxy",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x1af2a7e537de2ee795de5b8bfbb1ad0dd513a5aa",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:43.977533+00:00",
+  "matchId": "46827335",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2026-08-26T12:15:54Z",
+  "deployment": {
+    "transactionHash": "0x050816abd8454edd9aee85bd901bf790dbb4d779eb9508ff473d3d970c9a3f33",
+    "blockNumber": "25145975",
+    "transactionIndex": "494",
+    "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "ipfs",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 200,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "@rari-capital/solmate/=lib/solmate/",
+        "@base-contracts/=lib/contracts/",
+        "solady/=lib/solady/src/",
+        "@solady/=lib/solady/src/",
+        "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+        "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+        "forge-std/=lib/forge-std/src/",
+        "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+        "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+        "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+        "interfaces/universal/=lib/contracts/interfaces/universal/",
+        "interfaces/L1/=lib/contracts/interfaces/L1/",
+        "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+        "src/dispute/=lib/contracts/src/dispute/",
+        "src/multiproof/=lib/contracts/src/multiproof/",
+        "src/universal/=lib/contracts/src/universal/",
+        "src/L1/=lib/contracts/src/L1/",
+        "src/cannon/=lib/contracts/src/cannon/",
+        "src/vendor/=lib/contracts/src/vendor/",
+        "src/libraries/=lib/contracts/src/libraries/",
+        "lib/op-enclave/=lib/op-enclave/",
+        "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+        "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+        "@solady-test/=lib/lib-keccak/lib/solady/test/",
+        "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+        "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+        "contracts/=lib/contracts/src/",
+        "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+        "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+        "lib-keccak/=lib/lib-keccak/contracts/",
+        "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+        "op-enclave/=lib/op-enclave/contracts/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "optimism/=lib/op-enclave/contracts/lib/optimism/",
+        "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+        "risc0-ethereum/=lib/risc0-ethereum/",
+        "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+        "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+        "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+        "solmate/=lib/solmate/src/",
+        "sp1-contracts/=lib/sp1-contracts/contracts/"
+      ]
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "lib/contracts/src/universal/Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x1d8728CabC8BC022005dd08D02a749B8a32Af440",
+        "name": "TEEProverRegistry"
+      }
+    ]
+  },
+  "sourcesArchived": 3,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "0650d788aef0fd252f3aa9bd9ae8d7728fc548800daa1336ce24f48499960bcf"
+}

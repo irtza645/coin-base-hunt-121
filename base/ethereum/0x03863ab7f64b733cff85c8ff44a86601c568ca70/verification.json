@@ -1,0 +1,61 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70",
+  "label": "OptimismPortal2",
+  "role": "implementation",
+  "parentAddress": "0x49048044D57e1C92A77f79988d21Fa8fAF74E97e",
+  "directory": "base/ethereum/0x03863ab7f64b733cff85c8ff44a86601c568ca70",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:13.606446+00:00",
+  "matchId": "54957399",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-10-06T06:24:52Z",
+  "deployment": {
+    "transactionHash": "0x64d63897b27ef91aa5fcb3cdd140277536cb1bc5afe2c7ea6b8ef1d0767d42bb",
+    "blockNumber": "26128256",
+    "transactionIndex": "55",
+    "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 5000,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "ds-test/=lib/solmate/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        "forge-std/=lib/openzeppelin-contracts/lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "solady/=lib/solady/",
+        "solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "OptimismPortal2",
+    "fullyQualifiedName": "src/L1/OptimismPortal2.sol:OptimismPortal2"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 41,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "08ea11b434dcf9516211c15e626d5fbae2719480d8fb466715af3b3b2e25a475"
+}

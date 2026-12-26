@@ -1,0 +1,1075 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "l1Token",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "l2Token",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "DepositFinalized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "localToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "remoteToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "ERC20BridgeFinalized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "localToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "remoteToken",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "ERC20BridgeInitiated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "ETHBridgeFinalized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "ETHBridgeInitiated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "l1Token",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "l2Token",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "WithdrawalInitiated",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "MESSENGER",
+        "outputs": [
+          {
+            "internalType": "contract ICrossDomainMessenger",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "OTHER_BRIDGE",
+        "outputs": [
+          {
+            "internalType": "contract StandardBridge",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_localToken",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "bridgeERC20",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_localToken",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "bridgeERC20To",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "bridgeETH",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "bridgeETHTo",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "deposits",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_localToken",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_remoteToken",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_from",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "finalizeBridgeERC20",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_from",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "finalizeBridgeETH",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract StandardBridge",
+            "name": "_otherBridge",
+            "type": "address"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1TokenBridge",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "messenger",
+        "outputs": [
+          {
+            "internalType": "contract ICrossDomainMessenger",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "otherBridge",
+        "outputs": [
+          {
+            "internalType": "contract StandardBridge",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "paused",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_l2Token",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "withdraw",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_l2Token",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_amount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_minGasLimit",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_extraData",
+            "type": "bytes"
+          }
+        ],
+        "name": "withdrawTo",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "custom:predeploy": "0x4200000000000000000000000000000000000010",
+      "custom:proxied": "true",
+      "events": {
+        "DepositFinalized(address,address,address,address,uint256,bytes)": {
+          "custom:legacy": "@notice Emitted whenever an ERC20 deposit is finalized.",
+          "params": {
+            "amount": "Amount of the ERC20 deposited.",
+            "extraData": "Extra data attached to the deposit.",
+            "from": "Address of the depositor.",
+            "l1Token": "Address of the token on L1.",
+            "l2Token": "Address of the corresponding token on L2.",
+            "to": "Address of the recipient on L2."
+          }
+        },
+        "WithdrawalInitiated(address,address,address,address,uint256,bytes)": {
+          "custom:legacy": "@notice Emitted whenever a withdrawal from L2 to L1 is initiated.",
+          "params": {
+            "amount": "Amount of the ERC20 withdrawn.",
+            "extraData": "Extra data attached to the withdrawal.",
+            "from": "Address of the withdrawer.",
+            "l1Token": "Address of the token on L1.",
+            "l2Token": "Address of the corresponding token on L2.",
+            "to": "Address of the recipient on L1."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "MESSENGER()": {
+          "custom:legacy": "",
+          "returns": {
+            "_0": "Contract of the messenger on this domain."
+          }
+        },
+        "OTHER_BRIDGE()": {
+          "custom:legacy": "",
+          "returns": {
+            "_0": "Contract of the bridge on the other network."
+          }
+        },
+        "bridgeERC20(address,address,uint256,uint32,bytes)": {
+          "params": {
+            "_amount": "Amount of local tokens to deposit.",
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                     not be triggered with this data, but it will be emitted and can be used                     to identify the transaction.",
+            "_localToken": "Address of the ERC20 on this chain.",
+            "_minGasLimit": "Minimum amount of gas that the bridge can be relayed with.",
+            "_remoteToken": "Address of the corresponding token on the remote chain."
+          }
+        },
+        "bridgeERC20To(address,address,address,uint256,uint32,bytes)": {
+          "params": {
+            "_amount": "Amount of local tokens to deposit.",
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                     not be triggered with this data, but it will be emitted and can be used                     to identify the transaction.",
+            "_localToken": "Address of the ERC20 on this chain.",
+            "_minGasLimit": "Minimum amount of gas that the bridge can be relayed with.",
+            "_remoteToken": "Address of the corresponding token on the remote chain.",
+            "_to": "Address of the receiver."
+          }
+        },
+        "bridgeETH(uint32,bytes)": {
+          "params": {
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                     not be triggered with this data, but it will be emitted and can be used                     to identify the transaction.",
+            "_minGasLimit": "Minimum amount of gas that the bridge can be relayed with."
+          }
+        },
+        "bridgeETHTo(address,uint32,bytes)": {
+          "params": {
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                     not be triggered with this data, but it will be emitted and can be used                     to identify the transaction.",
+            "_minGasLimit": "Minimum amount of gas that the bridge can be relayed with.",
+            "_to": "Address of the receiver."
+          }
+        },
+        "finalizeBridgeERC20(address,address,address,address,uint256,bytes)": {
+          "params": {
+            "_amount": "Amount of the ERC20 being bridged.",
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                     not be triggered with this data, but it will be emitted and can be used                     to identify the transaction.",
+            "_from": "Address of the sender.",
+            "_localToken": "Address of the ERC20 on this chain.",
+            "_remoteToken": "Address of the corresponding token on the remote chain.",
+            "_to": "Address of the receiver."
+          }
+        },
+        "finalizeBridgeETH(address,address,uint256,bytes)": {
+          "params": {
+            "_amount": "Amount of ETH being bridged.",
+            "_extraData": "Extra data to be sent with the transaction. Note that the recipient will                   not be triggered with this data, but it will be emitted and can be used                   to identify the transaction.",
+            "_from": "Address of the sender.",
+            "_to": "Address of the receiver."
+          }
+        },
+        "initialize(address)": {
+          "params": {
+            "_otherBridge": "Contract for the corresponding bridge on the other chain."
+          }
+        },
+        "l1TokenBridge()": {
+          "custom:legacy": "@notice Retrieves the access of the corresponding L1 bridge contract.",
+          "returns": {
+            "_0": "Address of the corresponding L1 bridge contract."
+          }
+        },
+        "paused()": {
+          "returns": {
+            "_0": "Whether or not the contract is paused."
+          }
+        },
+        "version()": {
+          "custom:semver": "1.13.0"
+        },
+        "withdraw(address,uint256,uint32,bytes)": {
+          "custom:legacy": "@notice Initiates a withdrawal from L2 to L1.         This function only works with OptimismMintableERC20 tokens or ether. Use the         `bridgeERC20` function to bridge native L2 tokens to L1.         Subject to be deprecated in the future.",
+          "params": {
+            "_amount": "Amount of the L2 token to withdraw.",
+            "_extraData": "Extra data attached to the withdrawal.",
+            "_l2Token": "Address of the L2 token to withdraw.",
+            "_minGasLimit": "Minimum gas limit to use for the transaction."
+          }
+        },
+        "withdrawTo(address,address,uint256,uint32,bytes)": {
+          "custom:legacy": "@notice Initiates a withdrawal from L2 to L1 to a target account on L1.         Note that if ETH is sent to a contract on L1 and the call fails, then that ETH will         be locked in the L1StandardBridge. ETH may be recoverable if the call can be         successfully replayed by increasing the amount of gas supplied to the call. If the         call will fail for any amount of gas, then the ETH will be locked permanently.         This function only works with OptimismMintableERC20 tokens or ether. Use the         `bridgeERC20To` function to bridge native L2 tokens to L1.         Subject to be deprecated in the future.",
+          "params": {
+            "_amount": "Amount of the L2 token to withdraw.",
+            "_extraData": "Extra data attached to the withdrawal.",
+            "_l2Token": "Address of the L2 token to withdraw.",
+            "_minGasLimit": "Minimum gas limit to use for the transaction.",
+            "_to": "Recipient account on L1."
+          }
+        }
+      },
+      "title": "L2StandardBridge",
+      "version": 1
+    },
+    "userdoc": {
+      "events": {
+        "ERC20BridgeFinalized(address,address,address,address,uint256,bytes)": {
+          "notice": "Emitted when an ERC20 bridge is finalized on this chain."
+        },
+        "ERC20BridgeInitiated(address,address,address,address,uint256,bytes)": {
+          "notice": "Emitted when an ERC20 bridge is initiated to the other chain."
+        },
+        "ETHBridgeFinalized(address,address,uint256,bytes)": {
+          "notice": "Emitted when an ETH bridge is finalized on this chain."
+        },
+        "ETHBridgeInitiated(address,address,uint256,bytes)": {
+          "notice": "Emitted when an ETH bridge is initiated to the other chain."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "MESSENGER()": {
+          "notice": "Getter for messenger contract.         Public getter is legacy and will be removed in the future. Use `messenger` instead."
+        },
+        "OTHER_BRIDGE()": {
+          "notice": "Getter for the other bridge contract.         Public getter is legacy and will be removed in the future. Use `otherBridge` instead."
+        },
+        "bridgeERC20(address,address,uint256,uint32,bytes)": {
+          "notice": "Sends ERC20 tokens to the sender's address on the other chain."
+        },
+        "bridgeERC20To(address,address,address,uint256,uint32,bytes)": {
+          "notice": "Sends ERC20 tokens to a receiver's address on the other chain."
+        },
+        "bridgeETH(uint32,bytes)": {
+          "notice": "Sends ETH to the sender's address on the other chain."
+        },
+        "bridgeETHTo(address,uint32,bytes)": {
+          "notice": "Sends ETH to a receiver's address on the other chain. Note that if ETH is sent to a         smart contract and the call fails, the ETH will be temporarily locked in the         StandardBridge on the other chain until the call is replayed. If the call cannot be         replayed with any amount of gas (call always reverts), then the ETH will be         permanently locked in the StandardBridge on the other chain. ETH will also         be locked if the receiver is the other bridge, because finalizeBridgeETH will revert         in that case."
+        },
+        "constructor": {
+          "notice": "Constructs the L2StandardBridge contract."
+        },
+        "deposits(address,address)": {
+          "notice": "Mapping that stores deposits for a given pair of local and remote tokens."
+        },
+        "finalizeBridgeERC20(address,address,address,address,uint256,bytes)": {
+          "notice": "Finalizes an ERC20 bridge on this chain. Can only be triggered by the other         StandardBridge contract on the remote chain."
+        },
+        "finalizeBridgeETH(address,address,uint256,bytes)": {
+          "notice": "Finalizes an ETH bridge on this chain. Can only be triggered by the other         StandardBridge contract on the remote chain."
+        },
+        "initialize(address)": {
+          "notice": "Initializer."
+        },
+        "messenger()": {
+          "notice": "Messenger contract on this domain."
+        },
+        "otherBridge()": {
+          "notice": "Corresponding bridge on the other domain."
+        },
+        "paused()": {
+          "notice": "This function should return true if the contract is paused.         On L1 this function will check the SuperchainConfig for its paused status.         On L2 this function should be a no-op."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The L2StandardBridge is responsible for transfering ETH and ERC20 tokens between L1 and         L2. In the case that an ERC20 token is native to L2, it will be escrowed within this         contract. If the ERC20 token is native to L1, it will be burnt.         NOTE: this contract is not intended to support all variations of ERC20 tokens. Examples         of some token types that may not be properly supported by this contract include, but are         not limited to: tokens with transfer fees, rebasing tokens, and tokens with blocklists.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "../../lib/contracts/src/L2/L2StandardBridge.sol": "L2StandardBridge"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@base-contracts/=../../lib/contracts/",
+      ":@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+      ":@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+      ":contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+      ":ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+      ":erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      ":forge-std/=../../lib/forge-std/src/",
+      ":halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      ":interfaces/=../../lib/contracts/interfaces/",
+      ":lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+      ":lib/=../../lib/",
+      ":openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+      ":solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/",
+      ":src/=../../lib/contracts/src/"
+    ]
+  },
+  "sources": {
+    "../../lib/contracts/interfaces/legacy/ILegacyMintableERC20.sol": {
+      "keccak256": "0xf7a28fc70a87a78de0f5be415caffa9f3bf07f8c648c72258c906bf64c2e1ed7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7b4a4ff82fee728c706d6d27bd68b4e2054c685192a7858ef2a6a8d1b108a9a8",
+        "dweb:/ipfs/QmUPkRU2io9k41jNVifqcXoJ1rV7sErNaUcVW1rZbGnMXE"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/ICrossDomainMessenger.sol": {
+      "keccak256": "0x4e7337c279c37277b5d93dcc3c58c5be27d0557846570edda11fc3d17e5541e9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://22329b2e3bff1f1478428c42fb6c72c76cc76a3842dab91d2a8b0f96e5723072",
+        "dweb:/ipfs/QmawcFJdBFvj4mdhmxVvbG9dXHTTtqWoR1oxsui82w7s6v"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/IOptimismMintableERC20.sol": {
+      "keccak256": "0xc0691592fde050d7eef89c911a29c8a90ba6a18b10b108cec42f687900a37411",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5f47daad7dd02dae8cd73c4e655750db7b1a1e148d48d90a243a6c3ab1e02fc8",
+        "dweb:/ipfs/Qmeubr298KkQ1tDvcitHSzBzcG5kQ8tbbQsSunU5Gp3KhB"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "../../lib/contracts/src/L2/L2StandardBridge.sol": {
+      "keccak256": "0x4d955cbf6849a483565a2dea7a4a45c309dd1d006efc626d3761fb1453fd0293",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9b36783999ed68e01c74953506e642a05d6a7da9c8a26c4133f40df6f837995e",
+        "dweb:/ipfs/QmQTK886NM718uHp4iuTHd2YRYWBhN7ncFoPHMruQhPWTv"
+      ]
+    },
+    "../../lib/contracts/src/libraries/EOA.sol": {
+      "keccak256": "0x7086244cf010d0b1370c21f963eedf5550dff714e2de6d28b3e37cce9d8a2627",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1a25eb07489b5b046e815f72519ddaca2ce600aa12ae5948c08afd1ddbb92bb8",
+        "dweb:/ipfs/QmVzDQ2h3yF8MGkQsbLQ2xgsLSoDRc8TRA8wmCSAYzMWdZ"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Predeploys.sol": {
+      "keccak256": "0x4f281a20fdb594b60034f167a7ff8a87566f79c37365b7cae222bd920fc8cb0c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://60233327bf43fc0da508b9de8671e7b4942d546664f896987ef6b3d21ffda356",
+        "dweb:/ipfs/QmZocPUyspu8yL9KyBJwpcMfYNBNj9QF8kFuQZvrF3E3ud"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Preinstalls.sol": {
+      "keccak256": "0xf0c320a0d3b326b21782821e017ecc32954033e2b972ea45605015f0ca1cdb4f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://31cc154349829cc0e6113e03988c84ffecb6e635f1bc5e154793edc1a36c0449",
+        "dweb:/ipfs/QmV3V2EmsuUBJxeWpPPNZBznPAanyjWqX2YqywC97CakUW"
+      ]
+    },
+    "../../lib/contracts/src/libraries/SafeCall.sol": {
+      "keccak256": "0xd3f58c10e2022d00be74c9bfc2f7dc8db70c6b656b02a1cd937cf3f4ba47802a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://95fbca272702b2c32467d499faa23b8ada303dbb1462cbd9c82e87779eb5a28c",
+        "dweb:/ipfs/QmcY9FRFtVHt2bMsmRfJRMYhr9w3WHqiYHbHJHG724z6Ms"
+      ]
+    },
+    "../../lib/contracts/src/universal/OptimismMintableERC20.sol": {
+      "keccak256": "0xad07042fe2d1f34b708cfb085b89b86a49761cbd3b1029c60423cd2ae5d7db4d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://865d311619bf4d38a2e11e67e5285067faec2bc7b69f0f8f9a796d1e131316f8",
+        "dweb:/ipfs/QmdWpUtdU6VqTgjE6PnGsbURDfhMTr9isoHH2FLj3Qi34E"
+      ]
+    },
+    "../../lib/contracts/src/universal/StandardBridge.sol": {
+      "keccak256": "0x77c3ff3e025e619f77214f024c754e9a5ff665e87d5a8ea98a4cdf80fed6122b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ff24e0b79c7acc3c5a61c2ba9a3f442838139cf724478b78aa221e137c34527e",
+        "dweb:/ipfs/QmXU8UHbzj2sPEaD7AGoHYVyVKPivZarYoPu6T5wjXgsVh"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x2a21b14ff90012878752f230d3ffd5c3405e5938d06c97a7d89c0a64561d0d66",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://3313a8f9bb1f9476857c9050067b31982bf2140b83d84f3bc0cec1f62bbe947f",
+        "dweb:/ipfs/Qma17Pk8NRe7aB4UD3jjVxk7nSFaov3eQyv86hcyqkwJRV"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol": {
+      "keccak256": "0x24b04b8aacaaf1a4a0719117b29c9c3647b1f479c5ac2a60f5ff1bb6d839c238",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://43e46da9d9f49741ecd876a269e71bc7494058d7a8e9478429998adb5bc3eaa0",
+        "dweb:/ipfs/QmUtp4cqzf22C5rJ76AabKADquGWcjsc33yjYXxXC4sDvy"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol": {
+      "keccak256": "0x9750c6b834f7b43000631af5cc30001c5f547b3ceb3635488f140f60e897ea6b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a7d5b1ef5d8d5889ad2ed89d8619c09383b80b72ab226e0fe7bde1636481e34",
+        "dweb:/ipfs/QmebXWgtEfumQGBdVeM6c71McLixYXQP5Bk6kKXuoY4Bmr"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol": {
+      "keccak256": "0x8de418a5503946cabe331f35fe242d3201a73f67f77aaeb7110acb1f30423aca",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a376d3dda2cb70536c0a45c208b29b34ac560c4cb4f513a42079f96ba47d2dd",
+        "dweb:/ipfs/QmZQg6gn1sUpM8wHzwNvSnihumUCAhxD119MpXeKp8B9s8"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-ERC20Permit.sol": {
+      "keccak256": "0x07536242e24ee7067295d32c08e495a33e605f3c52f8ee4ec3bdcb7a351313d2",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://01f99dbf2ce567a64a03fc4d38b76d64d52bf1a2302922971446b1cf777220ec",
+        "dweb:/ipfs/QmSiotbcG2KMuXfbKyKTcHu9ujBp67jmbULJyYLDpsrpC1"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol": {
+      "keccak256": "0xf41ca991f30855bf80ffd11e9347856a517b977f0a6c2d52e6421a99b7840329",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b2717fd2bdac99daa960a6de500754ea1b932093c946388c381da48658234b95",
+        "dweb:/ipfs/QmP6QVMn6UeA3ByahyJbYQr5M6coHKBKsf3ySZSfbyA8R7"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol": {
+      "keccak256": "0x032807210d1d7d218963d7355d62e021a84bf1b3339f4f50be2f63b53cccaf29",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://11756f42121f6541a35a8339ea899ee7514cfaa2e6d740625fcc844419296aa6",
+        "dweb:/ipfs/QmekMuk6BY4DAjzeXr4MSbKdgoqqsZnA8JPtuyWc6CwXHf"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0xd6153ce99bcdcce22b124f755e72553295be6abcd63804cfdffceb188b8bef10",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://35c47bece3c03caaa07fab37dd2bb3413bfbca20db7bd9895024390e0a469487",
+        "dweb:/ipfs/QmPGWT2x3QHcKxqe6gRmAkdakhbaRgx3DLzcakHz5M4eXG"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/Context.sol": {
+      "keccak256": "0xe2e337e6dde9ef6b680e07338c493ebea1b5fd09b43424112868e9cc1706bca7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6df0ddf21ce9f58271bdfaa85cde98b200ef242a05a3f85c2bc10a8294800a92",
+        "dweb:/ipfs/QmRK2Y5Yc6BK7tGKkgsgn3aJEQGi5aakeSPZvS65PV8Xp3"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/Counters.sol": {
+      "keccak256": "0xf0018c2440fbe238dd3a8732fa8e17a0f9dce84d31451dc8a32f6d62b349c9f1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://59e1c62884d55b70f3ae5432b44bb3166ad71ae3acd19c57ab6ddc3c87c325ee",
+        "dweb:/ipfs/QmezuXg5GK5oeA4F91EZhozBFekhq5TD966bHPH18cCqhu"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/Strings.sol": {
+      "keccak256": "0xaf159a8b1923ad2a26d516089bceca9bdeaeacd04be50983ea00ba63070f08a3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6f2cf1c531122bc7ca96b8c8db6a60deae60441e5223065e792553d4849b5638",
+        "dweb:/ipfs/QmPBdJmBBABMDCfyDjCbdxgiqRavgiSL88SYPGibgbPas9"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": {
+      "keccak256": "0xdb7f5c28fc61cda0bd8ab60ce288e206b791643bcd3ba464a70cbec18895a2f5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://bf52bdf22a33263f5ca6227a35faeac3b81e7d2c692fbcc6a079d488710c5900",
+        "dweb:/ipfs/QmcmsjkP4yq3UhiJbvyzwufaY2EKh1zhHaRK8ATag2cpD2"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol": {
+      "keccak256": "0x6688fad58b9ec0286d40fa957152e575d5d8bd4c3aa80985efdb11b44f776ae7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://8bc00ab7f133cdaafd212a5cc6a16c8d37319721105d130c8e5af0c4e8f170ba",
+        "dweb:/ipfs/QmVmf6LVMfFiEkvKYLzSv3bGHzymEW93AcUuFrNUdY3NtT"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol": {
+      "keccak256": "0xc65c83c1039508fa7a42a09a3c6a32babd1c438ba4dbb23581255e784b5d5eed",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a1b3b38db0f76429db899909025e534c366415e9ea8b5ddc4c8901e6a7fc1461",
+        "dweb:/ipfs/QmYv1KxyHjLEky9JWNSsSfpGJbiCxFyzVFgTwQKpiqYGUg"
+      ]
+    },
+    "../../lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol": {
+      "keccak256": "0x447a5f3ddc18419d41ff92b3773fb86471b1db25773e07f877f548918a185bf1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://be161e54f24e5c6fae81a12db1a8ae87bc5ae1b0ddc805d82a1440a68455088f",
+        "dweb:/ipfs/QmP7C3CHdY9urF4dEMb9wmsp1wMxHF6nhA2yQE5SKiPAdy"
+      ]
+    }
+  },
+  "version": 1
+}

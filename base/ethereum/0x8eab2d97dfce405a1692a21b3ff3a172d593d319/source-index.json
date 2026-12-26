@@ -1,0 +1,32 @@
+[
+  {
+    "compilerPath": "contracts/src/Util.sol",
+    "archivePath": "sources/contracts/src/Util.sol",
+    "sha256": "4711aa3c42754c996278f62091ffd1422132512e0900a9cdea3fe54235fa5896"
+  },
+  {
+    "compilerPath": "contracts/src/IRiscZeroVerifier.sol",
+    "archivePath": "sources/contracts/src/IRiscZeroVerifier.sol",
+    "sha256": "194a053a035e37dadc801718ba237f981c5edc230b2ad6ce9b062fc989e05aa1"
+  },
+  {
+    "compilerPath": "contracts/src/RiscZeroVerifierRouter.sol",
+    "archivePath": "sources/contracts/src/RiscZeroVerifierRouter.sol",
+    "sha256": "917b675fcd700ba1b12da18e864fea6b7c5c5b31f25f0dadcc860e6bd48ca2aa"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "sha256": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol",
+    "sha256": "90f1f1cdd07ce4b90e987065e82899fdaa6ef967d1996915143c6e39818e160c"
+  }
+]

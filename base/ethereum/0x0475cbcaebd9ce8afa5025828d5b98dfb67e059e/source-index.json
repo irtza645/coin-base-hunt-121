@@ -1,0 +1,32 @@
+[
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol",
+    "sha256": "a060031b8c6e8a13fea7027e602a84741ca07a3ccd472ee26d0a61008aec53fd"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/ProxyAdmin.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/ProxyAdmin.sol",
+    "sha256": "e2c4aead84accbb297e0933656e5163e4d14e935d81658bca955fa6bd508ac41"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol",
+    "sha256": "1edafdd332a2b64d03dbc2fb8e47c2b76c9c0228d53df4419f876c91069bf055"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/legacy/L1ChugSplashProxy.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/legacy/L1ChugSplashProxy.sol",
+    "sha256": "666723aef99d628b90d0316676638c480c1c908741a96b48ff7ed880365f699d"
+  }
+]

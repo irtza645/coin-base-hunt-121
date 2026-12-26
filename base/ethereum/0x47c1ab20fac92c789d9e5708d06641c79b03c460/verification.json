@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x47C1ab20fac92c789d9e5708D06641c79b03C460",
+  "label": "NitroValidator",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x47c1ab20fac92c789d9e5708d06641c79b03c460",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x47C1ab20fac92c789d9e5708D06641c79b03C460",
+  "retrievedAt": "2026-12-26T09:58:34.965600+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 6,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "a0f4383cf1b747d02078d34cafe56f525d00b2d8fc38a7f6c46564a10068685f",
+  "proxyResolution": {
+    "isProxy": false,
+    "implementations": []
+  },
+  "contractName": "NitroValidator",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

@@ -1,0 +1,13 @@
+{
+  "ContractName": "Proxy",
+  "CompilerVersion": "v0.8.15+commit.e14f2714",
+  "OptimizationUsed": "1",
+  "Runs": "999999",
+  "ConstructorArguments": "0x000000000000000000000000581fec17d7a7046e926595fcc963d750597bc5f2",
+  "EVMVersion": "london",
+  "Library": "",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0xE01aF68e2cb6c4335b17279393E0D60f6F0406f2",
+  "SwarmSource": ""
+}

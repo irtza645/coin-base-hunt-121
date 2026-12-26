@@ -1,0 +1,1664 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_proofMaturityDelaySeconds",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "ContentLengthMismatch",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "EmptyItem",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidDataRemainder",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidHeader",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_AlreadyFinalized",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_BadTarget",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_CallPaused",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_CalldataTooLarge",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_DelegatedTargetCallFailed",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_GasEstimation",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_GasLimitTooLow",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_ImproperDisputeGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_InvalidDisputeGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_InvalidMerkleProof",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_InvalidOutputRootProof",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_InvalidProofTimestamp",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_InvalidRootClaim",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_NoReentrancy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_NotAllowedOnCGTMode",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_ProofNotOldEnough",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OptimismPortal_Unproven",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "OutOfGas",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ReinitializableBase_ZeroInitVersion",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "UnexpectedList",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "UnexpectedString",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "uint256",
+            "name": "version",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "opaqueData",
+            "type": "bytes"
+          }
+        ],
+        "name": "TransactionDeposited",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "withdrawalHash",
+            "type": "bytes32"
+          },
+          {
+            "indexed": false,
+            "internalType": "bool",
+            "name": "success",
+            "type": "bool"
+          }
+        ],
+        "name": "WithdrawalFinalized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "withdrawalHash",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          }
+        ],
+        "name": "WithdrawalProven",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "withdrawalHash",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "proofSubmitter",
+            "type": "address"
+          }
+        ],
+        "name": "WithdrawalProvenExtension1",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "anchorStateRegistry",
+        "outputs": [
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "_withdrawalHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "_proofSubmitter",
+            "type": "address"
+          }
+        ],
+        "name": "checkWithdrawal",
+        "outputs": [],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_to",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_value",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint64",
+            "name": "_gasLimit",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bool",
+            "name": "_isCreation",
+            "type": "bool"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_data",
+            "type": "bytes"
+          }
+        ],
+        "name": "depositTransaction",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_disputeGame",
+            "type": "address"
+          }
+        ],
+        "name": "disputeGameBlacklist",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "disputeGameFactory",
+        "outputs": [
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "disputeGameFinalityDelaySeconds",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "donateETH",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "nonce",
+                "type": "uint256"
+              },
+              {
+                "internalType": "address",
+                "name": "sender",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "target",
+                "type": "address"
+              },
+              {
+                "internalType": "uint256",
+                "name": "value",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "gasLimit",
+                "type": "uint256"
+              },
+              {
+                "internalType": "bytes",
+                "name": "data",
+                "type": "bytes"
+              }
+            ],
+            "internalType": "struct Types.WithdrawalTransaction",
+            "name": "_tx",
+            "type": "tuple"
+          }
+        ],
+        "name": "finalizeWithdrawalTransaction",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "nonce",
+                "type": "uint256"
+              },
+              {
+                "internalType": "address",
+                "name": "sender",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "target",
+                "type": "address"
+              },
+              {
+                "internalType": "uint256",
+                "name": "value",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "gasLimit",
+                "type": "uint256"
+              },
+              {
+                "internalType": "bytes",
+                "name": "data",
+                "type": "bytes"
+              }
+            ],
+            "internalType": "struct Types.WithdrawalTransaction",
+            "name": "_tx",
+            "type": "tuple"
+          },
+          {
+            "internalType": "address",
+            "name": "_proofSubmitter",
+            "type": "address"
+          }
+        ],
+        "name": "finalizeWithdrawalTransactionExternalProof",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "name": "finalizedWithdrawals",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "guardian",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "initVersion",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "_systemConfig",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "_anchorStateRegistry",
+            "type": "address"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l2Sender",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint64",
+            "name": "_byteCount",
+            "type": "uint64"
+          }
+        ],
+        "name": "minimumGasLimit",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "_withdrawalHash",
+            "type": "bytes32"
+          }
+        ],
+        "name": "numProofSubmitters",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "params",
+        "outputs": [
+          {
+            "internalType": "uint128",
+            "name": "prevBaseFee",
+            "type": "uint128"
+          },
+          {
+            "internalType": "uint64",
+            "name": "prevBoughtGas",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "prevBlockNum",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "paused",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proofMaturityDelaySeconds",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "name": "proofSubmitters",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "nonce",
+                "type": "uint256"
+              },
+              {
+                "internalType": "address",
+                "name": "sender",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "target",
+                "type": "address"
+              },
+              {
+                "internalType": "uint256",
+                "name": "value",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint256",
+                "name": "gasLimit",
+                "type": "uint256"
+              },
+              {
+                "internalType": "bytes",
+                "name": "data",
+                "type": "bytes"
+              }
+            ],
+            "internalType": "struct Types.WithdrawalTransaction",
+            "name": "_tx",
+            "type": "tuple"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_disputeGameIndex",
+            "type": "uint256"
+          },
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "version",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "stateRoot",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "messagePasserStorageRoot",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "latestBlockhash",
+                "type": "bytes32"
+              }
+            ],
+            "internalType": "struct Types.OutputRootProof",
+            "name": "_outputRootProof",
+            "type": "tuple"
+          },
+          {
+            "internalType": "bytes[]",
+            "name": "_withdrawalProof",
+            "type": "bytes[]"
+          }
+        ],
+        "name": "proveWithdrawalTransaction",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "provenWithdrawals",
+        "outputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "disputeGameProxy",
+            "type": "address"
+          },
+          {
+            "internalType": "uint64",
+            "name": "timestamp",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdmin",
+        "outputs": [
+          {
+            "internalType": "contract IProxyAdmin",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdminOwner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "respectedGameType",
+        "outputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "respectedGameTypeUpdatedAt",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "superchainConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISuperchainConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "systemConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "custom:proxied": "true",
+      "events": {
+        "TransactionDeposited(address,address,uint256,bytes)": {
+          "params": {
+            "from": "Address that triggered the deposit transaction.",
+            "opaqueData": "ABI encoded deposit data to be parsed off-chain.",
+            "to": "Address that the deposit transaction is directed to.",
+            "version": "Version of this deposit transaction event."
+          }
+        },
+        "WithdrawalFinalized(bytes32,bool)": {
+          "params": {
+            "success": "Whether the withdrawal transaction was successful.",
+            "withdrawalHash": "Hash of the withdrawal transaction."
+          }
+        },
+        "WithdrawalProven(bytes32,address,address)": {
+          "params": {
+            "from": "Address that triggered the withdrawal transaction.",
+            "to": "Address that the withdrawal transaction is directed to.",
+            "withdrawalHash": "Hash of the withdrawal transaction."
+          }
+        },
+        "WithdrawalProvenExtension1(bytes32,address)": {
+          "params": {
+            "proofSubmitter": "Address of the proof submitter.",
+            "withdrawalHash": "Hash of the withdrawal transaction."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "checkWithdrawal(bytes32,address)": {
+          "params": {
+            "_proofSubmitter": "Address of the proof submitter.",
+            "_withdrawalHash": "Hash of the withdrawal."
+          }
+        },
+        "constructor": {
+          "params": {
+            "_proofMaturityDelaySeconds": "The proof maturity delay in seconds."
+          }
+        },
+        "depositTransaction(address,uint256,uint64,bool,bytes)": {
+          "details": "The `msg.value` is minted as ETH when the deposit arrives on L2, while `_value`         specifies how much ETH to send to the target.",
+          "params": {
+            "_data": "Data to trigger the recipient with.",
+            "_gasLimit": "Amount of L2 gas to purchase by burning gas on L1.",
+            "_isCreation": "Whether or not the transaction is a contract creation.",
+            "_to": "Target address on L2.",
+            "_value": "ETH value to send to the recipient."
+          }
+        },
+        "disputeGameBlacklist(address)": {
+          "custom:legacy": "@notice Getter for the dispute game blacklist.",
+          "params": {
+            "_disputeGame": "The dispute game to check."
+          },
+          "returns": {
+            "_0": "Whether the dispute game is blacklisted."
+          }
+        },
+        "disputeGameFinalityDelaySeconds()": {
+          "custom:legacy": "@notice Getter for the dispute game finality delay."
+        },
+        "finalizeWithdrawalTransaction((uint256,address,address,uint256,uint256,bytes))": {
+          "params": {
+            "_tx": "Withdrawal transaction to finalize."
+          }
+        },
+        "finalizeWithdrawalTransactionExternalProof((uint256,address,address,uint256,uint256,bytes),address)": {
+          "params": {
+            "_proofSubmitter": "Address of the proof submitter.",
+            "_tx": "Withdrawal transaction to finalize."
+          }
+        },
+        "guardian()": {
+          "custom:legacy": "@notice Getter function for the address of the guardian."
+        },
+        "initVersion()": {
+          "returns": {
+            "_0": "The current initialization version."
+          }
+        },
+        "initialize(address,address)": {
+          "params": {
+            "_anchorStateRegistry": "Address of the AnchorStateRegistry.",
+            "_systemConfig": "Address of the SystemConfig."
+          }
+        },
+        "minimumGasLimit(uint64)": {
+          "params": {
+            "_byteCount": "Number of bytes in the calldata."
+          },
+          "returns": {
+            "_0": "The minimum gas limit for a deposit."
+          }
+        },
+        "numProofSubmitters(bytes32)": {
+          "params": {
+            "_withdrawalHash": "Hash of the withdrawal."
+          },
+          "returns": {
+            "_0": "The number of proof submitters for the withdrawal hash."
+          }
+        },
+        "proveWithdrawalTransaction((uint256,address,address,uint256,uint256,bytes),uint256,(bytes32,bytes32,bytes32,bytes32),bytes[])": {
+          "params": {
+            "_disputeGameIndex": "Index of the dispute game to prove the withdrawal against.",
+            "_outputRootProof": "Inclusion proof of the L2ToL1MessagePasser storage root.",
+            "_tx": "Withdrawal transaction to finalize.",
+            "_withdrawalProof": "Inclusion proof of the withdrawal within the L2ToL1MessagePasser."
+          }
+        },
+        "respectedGameType()": {
+          "custom:legacy": "@notice Getter for the respected game type."
+        },
+        "respectedGameTypeUpdatedAt()": {
+          "custom:legacy": "@notice Getter for the retirement timestamp. Note that this value NO LONGER reflects the         timestamp at which the respected game type was updated. Game retirement and         respected game type value have been decoupled, this function now only returns the         retirement timestamp."
+        },
+        "superchainConfig()": {
+          "returns": {
+            "_0": "ISuperchainConfig The SuperchainConfig contract."
+          }
+        },
+        "version()": {
+          "custom:semver": "6.0.1"
+        }
+      },
+      "stateVariables": {
+        "spacer_52_0_32": {
+          "custom:legacy": "@custom:spacer provenWithdrawals"
+        },
+        "spacer_53_0_1": {
+          "custom:legacy": "@custom:spacer paused"
+        },
+        "spacer_53_1_20": {
+          "custom:legacy": "@custom:spacer superchainConfig"
+        },
+        "spacer_54_0_20": {
+          "custom:legacy": "@custom:spacer l2Oracle"
+        },
+        "spacer_56_0_20": {
+          "custom:network-specific": "@custom:legacy",
+          "custom:spacer": "disputeGameFactory"
+        },
+        "spacer_58_0_32": {
+          "custom:legacy": "@custom:spacer disputeGameBlacklist"
+        },
+        "spacer_59_0_4": {
+          "custom:legacy": "@custom:spacer respectedGameType"
+        },
+        "spacer_59_4_8": {
+          "custom:legacy": "@custom:spacer respectedGameTypeUpdatedAt"
+        },
+        "spacer_61_0_32": {
+          "custom:legacy": "@custom:spacer _balance"
+        },
+        "spacer_63_0_20": {
+          "custom:legacy": "@custom:spacer"
+        },
+        "spacer_63_20_1": {
+          "custom:legacy": "@custom:spacer superRootsActive"
+        },
+        "systemConfig": {
+          "custom:network-specific": ""
+        }
+      },
+      "title": "OptimismPortal2",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "ContentLengthMismatch()": [
+          {
+            "notice": "The length of the content must be greater than the RLP item length"
+          }
+        ],
+        "EmptyItem()": [
+          {
+            "notice": "The length of an RLP item must be greater than zero to be decodable"
+          }
+        ],
+        "InvalidDataRemainder()": [
+          {
+            "notice": "The RLP item has an invalid data remainder"
+          }
+        ],
+        "InvalidHeader()": [
+          {
+            "notice": "Invalid RLP header for RLP item"
+          }
+        ],
+        "OptimismPortal_AlreadyFinalized()": [
+          {
+            "notice": "Thrown when a withdrawal has already been finalized."
+          }
+        ],
+        "OptimismPortal_BadTarget()": [
+          {
+            "notice": "Thrown when the target of a withdrawal is unsafe."
+          }
+        ],
+        "OptimismPortal_CallPaused()": [
+          {
+            "notice": "Thrown when the portal is paused."
+          }
+        ],
+        "OptimismPortal_CalldataTooLarge()": [
+          {
+            "notice": "Thrown when the calldata for a deposit is too large."
+          }
+        ],
+        "OptimismPortal_DelegatedTargetCallFailed()": [
+          {
+            "notice": "Thrown when the call to the target of a withdrawal fails and the target is a 7702 delegated EOA."
+          }
+        ],
+        "OptimismPortal_GasEstimation()": [
+          {
+            "notice": "Thrown when a gas estimation transaction is being executed."
+          }
+        ],
+        "OptimismPortal_GasLimitTooLow()": [
+          {
+            "notice": "Thrown when the gas limit for a deposit is too low."
+          }
+        ],
+        "OptimismPortal_ImproperDisputeGame()": [
+          {
+            "notice": "Thrown when the target of a withdrawal is not a proper dispute game."
+          }
+        ],
+        "OptimismPortal_InvalidDisputeGame()": [
+          {
+            "notice": "Thrown when a withdrawal has not been proven against a valid dispute game."
+          }
+        ],
+        "OptimismPortal_InvalidMerkleProof()": [
+          {
+            "notice": "Thrown when a withdrawal has not been proven against a valid merkle proof."
+          }
+        ],
+        "OptimismPortal_InvalidOutputRootProof()": [
+          {
+            "notice": "Thrown when a withdrawal has not been proven against a valid output root proof."
+          }
+        ],
+        "OptimismPortal_InvalidProofTimestamp()": [
+          {
+            "notice": "Thrown when a withdrawal's timestamp is not greater than the dispute game's creation timestamp."
+          }
+        ],
+        "OptimismPortal_InvalidRootClaim()": [
+          {
+            "notice": "Thrown when the root claim of a dispute game is invalid."
+          }
+        ],
+        "OptimismPortal_NoReentrancy()": [
+          {
+            "notice": "Thrown when a withdrawal is being finalized by a reentrant call."
+          }
+        ],
+        "OptimismPortal_NotAllowedOnCGTMode()": [
+          {
+            "notice": "Thrown when a CGT withdrawal is not allowed."
+          }
+        ],
+        "OptimismPortal_ProofNotOldEnough()": [
+          {
+            "notice": "Thrown when a withdrawal has not been proven for long enough."
+          }
+        ],
+        "OptimismPortal_Unproven()": [
+          {
+            "notice": "Thrown when a withdrawal has not been proven."
+          }
+        ],
+        "OutOfGas()": [
+          {
+            "notice": "Error returned when too much gas resource is consumed."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdmin()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner or the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotResolvedDelegateProxy()": [
+          {
+            "notice": "Thrown when the current contract is not a ResolvedDelegateProxy."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotSharedProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not the same as the         ProxyAdmin owner of the other Proxy address provided."
+          }
+        ],
+        "ProxyAdminOwnedBase_ProxyAdminNotFound()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not found."
+          }
+        ],
+        "ReinitializableBase_ZeroInitVersion()": [
+          {
+            "notice": "Thrown when the initialization version is zero."
+          }
+        ],
+        "UnexpectedList()": [
+          {
+            "notice": "Decoded item type for bytes is not a string item"
+          }
+        ],
+        "UnexpectedString()": [
+          {
+            "notice": "The decoded item type for list is not a list item"
+          }
+        ]
+      },
+      "events": {
+        "TransactionDeposited(address,address,uint256,bytes)": {
+          "notice": "Emitted when a transaction is deposited from L1 to L2. The parameters of this event         are read by the rollup node and used to derive deposit transactions on L2."
+        },
+        "WithdrawalFinalized(bytes32,bool)": {
+          "notice": "Emitted when a withdrawal transaction is finalized."
+        },
+        "WithdrawalProven(bytes32,address,address)": {
+          "notice": "Emitted when a withdrawal transaction is proven."
+        },
+        "WithdrawalProvenExtension1(bytes32,address)": {
+          "notice": "Emitted when a withdrawal transaction is proven. Exists as a separate event to         allow for backwards compatibility for tooling that observes the WithdrawalProven         event."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "anchorStateRegistry()": {
+          "notice": "Address of the AnchorStateRegistry contract."
+        },
+        "checkWithdrawal(bytes32,address)": {
+          "notice": "Checks that a withdrawal has been proven and is ready to be finalized."
+        },
+        "depositTransaction(address,uint256,uint64,bool,bytes)": {
+          "notice": "Accepts deposits of ETH and data, and emits a TransactionDeposited event for use in         deriving deposit transactions. Note that if a deposit is made by a contract, its         address will be aliased when retrieved using `tx.origin` or `msg.sender`. Consider         using the CrossDomainMessenger contracts for a simpler developer experience."
+        },
+        "disputeGameFactory()": {
+          "notice": "Getter for the address of the DisputeGameFactory contract."
+        },
+        "donateETH()": {
+          "notice": "Accepts ETH value without triggering a deposit to L2."
+        },
+        "finalizeWithdrawalTransaction((uint256,address,address,uint256,uint256,bytes))": {
+          "notice": "Finalizes a withdrawal transaction."
+        },
+        "finalizeWithdrawalTransactionExternalProof((uint256,address,address,uint256,uint256,bytes),address)": {
+          "notice": "Finalizes a withdrawal transaction, using an external proof submitter."
+        },
+        "finalizedWithdrawals(bytes32)": {
+          "notice": "A list of withdrawal hashes which have been successfully finalized."
+        },
+        "initVersion()": {
+          "notice": "Getter for the current initialization version."
+        },
+        "initialize(address,address)": {
+          "notice": "Initializer."
+        },
+        "l2Sender()": {
+          "notice": "Address of the L2 account which initiated a withdrawal in this transaction.         If the value of this variable is the default L2 sender address, then we are NOT         inside of a call to finalizeWithdrawalTransaction."
+        },
+        "minimumGasLimit(uint64)": {
+          "notice": "Computes the minimum gas limit for a deposit.         The minimum gas limit linearly increases based on the size of the calldata.         This is to prevent users from creating L2 resource usage without paying for it.         This function can be used when interacting with the portal to ensure forwards         compatibility."
+        },
+        "numProofSubmitters(bytes32)": {
+          "notice": "External getter for the number of proof submitters for a withdrawal hash."
+        },
+        "params()": {
+          "notice": "EIP-1559 style gas parameters."
+        },
+        "paused()": {
+          "notice": "Getter for the current paused status."
+        },
+        "proofMaturityDelaySeconds()": {
+          "notice": "Getter for the proof maturity delay."
+        },
+        "proofSubmitters(bytes32,uint256)": {
+          "notice": "Mapping of withdrawal hashes to addresses that have submitted a proof for the         withdrawal. Original OptimismPortal contract only allowed one proof to be submitted         for any given withdrawal hash. This contract allows multiple proofs for the same         withdrawal hash to prevent a malicious user from blocking other withdrawals by         proving them against invalid proposals. Submitters are tracked in an array to         simplify the off-chain process of determining which proof submission should be used         when finalizing a withdrawal."
+        },
+        "proveWithdrawalTransaction((uint256,address,address,uint256,uint256,bytes),uint256,(bytes32,bytes32,bytes32,bytes32),bytes[])": {
+          "notice": "Proves a withdrawal transaction using an Output Root proof."
+        },
+        "provenWithdrawals(bytes32,address)": {
+          "notice": "A mapping of withdrawal hashes to proof submitters to ProvenWithdrawal data."
+        },
+        "proxyAdmin()": {
+          "notice": "Getter for the ProxyAdmin contract that owns this Proxy contract."
+        },
+        "proxyAdminOwner()": {
+          "notice": "Getter for the owner of the ProxyAdmin."
+        },
+        "superchainConfig()": {
+          "notice": "Returns the SuperchainConfig contract."
+        },
+        "systemConfig()": {
+          "notice": "Address of the SystemConfig contract."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The OptimismPortal is a low-level contract responsible for passing messages between L1         and L2. Messages sent directly to the OptimismPortal have no form of replayability.         Users are encouraged to use the L1CrossDomainMessenger for a higher-level interface.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/L1/OptimismPortal2.sol": "OptimismPortal2"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 5000
+    },
+    "remappings": [
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":ds-test/=lib/solmate/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/openzeppelin-contracts/lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "interfaces/L1/proofs/IAnchorStateRegistry.sol": {
+      "keccak256": "0xc124ff3c9cffd7c51bd2818ced848502853303e6eed22ad11d2d388123a22caf",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d61ad577e445d26ff6686b828f79f52d7dad90bb0cee67a392b47526760e76f7",
+        "dweb:/ipfs/QmW7hkm6X3sC8rS2kyudfkn42dUqyWYeNms75wwwcUDJWT"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGame.sol": {
+      "keccak256": "0xf1fb449c8cf4b631065e6c3c8b5396c5c5f07ca56b21fb69058d06b918285e4a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://08a04e7727f4bb431449fd7e4d3d2af7359ed512ee82797fd2271bac406c8cdc",
+        "dweb:/ipfs/QmSaQVb9RHpZoE4utjYAm7q8Rtf97zBGWNua12Bi1p5LgR"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGameFactory.sol": {
+      "keccak256": "0xb360d68bef2d0cda14ea8312a993cc836b6888c96ae78d112e56c97b7c6a82fd",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://41c717fc3ce7003fc6a6972ff4057832c196a504a71271df48bddf1682e88315",
+        "dweb:/ipfs/QmfJyJMqsQGhWUntEYfSZ1bM2gumv9obbwtQQpWLBVgYNF"
+      ]
+    },
+    "interfaces/L1/proofs/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x2a21b14ff90012878752f230d3ffd5c3405e5938d06c97a7d89c0a64561d0d66",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://3313a8f9bb1f9476857c9050067b31982bf2140b83d84f3bc0cec1f62bbe947f",
+        "dweb:/ipfs/Qma17Pk8NRe7aB4UD3jjVxk7nSFaov3eQyv86hcyqkwJRV"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0xd6153ce99bcdcce22b124f755e72553295be6abcd63804cfdffceb188b8bef10",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://35c47bece3c03caaa07fab37dd2bb3413bfbca20db7bd9895024390e0a469487",
+        "dweb:/ipfs/QmPGWT2x3QHcKxqe6gRmAkdakhbaRgx3DLzcakHz5M4eXG"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/Math.sol": {
+      "keccak256": "0xd15c3e400531f00203839159b2b8e7209c5158b35618f570c695b7e47f12e9f0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b600b852e0597aa69989cc263111f02097e2827edc1bdc70306303e3af5e9929",
+        "dweb:/ipfs/QmU4WfM28A1nDqghuuGeFmN3CnVrk6opWtiF65K4vhFPeC"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol": {
+      "keccak256": "0xb3ebde1c8d27576db912d87c3560dab14adfb9cd001be95890ec4ba035e652e7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a709421c4f5d4677db8216055d2d4dac96a613efdb08178a9f7041f0c5cef689",
+        "dweb:/ipfs/QmYs2rStvVLDnSJs8HgaMD1ABwoKKWdiVbQyNfLfFWTjTy"
+      ]
+    },
+    "lib/solmate/src/utils/FixedPointMathLib.sol": {
+      "keccak256": "0x622fcd8a49e132df5ec7651cc6ae3aaf0cf59bdcd67a9a804a1b9e2485113b7d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://af77088eb606427d4c55e578984a615779c86bc30646a20f7bb27299ba390f7c",
+        "dweb:/ipfs/QmZGQdhdQDtHc7gZXWrKXgA3govc74X8U63BiWhPQK3mK8"
+      ]
+    },
+    "src/L1/OptimismPortal2.sol": {
+      "keccak256": "0x2df20925776fdbb390373989452e2b4b8650cbb7b310a32fb9d16d417bf51a9b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4582a0d7cb79b974756a4aa48d03d830d865889a194105d6f829cf0187914e01",
+        "dweb:/ipfs/QmTqYLuWwhHStNrTwh41gARxCG76bnAzHeD3Xu1Wp8J9Rp"
+      ]
+    },
+    "src/L1/ResourceMetering.sol": {
+      "keccak256": "0xb18e3c08bcd147cd56ce9dc6fc383f5a21a9d1959d1ddf61a5deb86d6c06e7c0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://cd2ad6708522966eba0c9ec75822da7120f0393a2addf93bf2269bc173b1140f",
+        "dweb:/ipfs/QmNbUjRLPKGvuYgMW9C7d5Q5VTfHFWjjFxKUjUJq6kyvgC"
+      ]
+    },
+    "src/libraries/Arithmetic.sol": {
+      "keccak256": "0x5801e519474cf8c6007a80aee80f07ed2eec76ebaf683ad8eea6fcbfc99a9b11",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://19a60912789ab6a3cd4a66ce60b8adcb1285298e24438fe4747b272e3b588bf5",
+        "dweb:/ipfs/QmYXRXW3FnhV51pjXFDVabqewCc7gS8FMNZsHuKbPQWUkG"
+      ]
+    },
+    "src/libraries/Burn.sol": {
+      "keccak256": "0x90a795bcea3ef06d6d5011256c4bd63d1a4271f519246dbf1ee3e8f1c0e21010",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9f60c3aa77cf0c484ddda4754157cff4dc0e2eace4bea67990daff4c0612ab5f",
+        "dweb:/ipfs/QmSYGanMFve9uBC17X7hFneSFnwnJxz86Jgh6MX9BRMweb"
+      ]
+    },
+    "src/libraries/Bytes.sol": {
+      "keccak256": "0x827f47d123b0fdf3b08816d5b33831811704dbf4e554e53f2269354f6bba8859",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://3137ac7204d30a245a8b0d67aa6da5286f1bd8c90379daab561f84963b6db782",
+        "dweb:/ipfs/QmWRhisw3axJK833gUScs23ETh2MLFbVzzqzYVMKSDN3S9"
+      ]
+    },
+    "src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "src/libraries/EOA.sol": {
+      "keccak256": "0x7086244cf010d0b1370c21f963eedf5550dff714e2de6d28b3e37cce9d8a2627",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1a25eb07489b5b046e815f72519ddaca2ce600aa12ae5948c08afd1ddbb92bb8",
+        "dweb:/ipfs/QmVzDQ2h3yF8MGkQsbLQ2xgsLSoDRc8TRA8wmCSAYzMWdZ"
+      ]
+    },
+    "src/libraries/Encoding.sol": {
+      "keccak256": "0x7b1547dc1e1a745856fee295e43fa5d3274466fade0fbdc5f1552ff940fb0406",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5d6cac5410a5aa46cdfd750bb3b503fecfab71ff2c82e6c1cb56c2c6e59effad",
+        "dweb:/ipfs/QmZC2GoE2gAJVdehse6tnSPWcY9Crb82MWnLKQE8A6ByBG"
+      ]
+    },
+    "src/libraries/Features.sol": {
+      "keccak256": "0x1329e05fb417796cfc2501ba5982aa5684c60e3f1b7ecaffdb2e99fbb81049a2",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d5276665c1471233e5f5bde543451d1e8db2c3f762a6caa7c8d8d340dced00ce",
+        "dweb:/ipfs/QmZPYTV7apmyXLrjuosGMvPUzNyrtte37HR1Kmh9Mx2ZHT"
+      ]
+    },
+    "src/libraries/Hashing.sol": {
+      "keccak256": "0x25fe85ae167db35e2c77d808ba3ae11f9cef28f59db571d4821a5dfe27f3a419",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac46ced5195ff66168b870450c3c0e478a82b7a56a37444f4c586fb10cda9ea2",
+        "dweb:/ipfs/QmbbdsMpGURCTGithd9DBdX15xtJzFHX3h8TPufGLWAWxn"
+      ]
+    },
+    "src/libraries/SafeCall.sol": {
+      "keccak256": "0xd3f58c10e2022d00be74c9bfc2f7dc8db70c6b656b02a1cd937cf3f4ba47802a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://95fbca272702b2c32467d499faa23b8ada303dbb1462cbd9c82e87779eb5a28c",
+        "dweb:/ipfs/QmcY9FRFtVHt2bMsmRfJRMYhr9w3WHqiYHbHJHG724z6Ms"
+      ]
+    },
+    "src/libraries/Storage.sol": {
+      "keccak256": "0x7ce27a05552aa69afa6b2ab6684dfe99f27366cf8ef2046baeb1fb62fff0022f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a6a24f3ed56681720707a5ab0372fd67fcb1a4f6fb072c7140cda28bdb70f269",
+        "dweb:/ipfs/QmW9uTpUULV4xmP7A7MoBDeDhVfQgmJG5qVUFGtXxWpWWK"
+      ]
+    },
+    "src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "src/libraries/bridge/LibUDT.sol": {
+      "keccak256": "0x1ccd16620831c21b6c11f5d29d5e53b237f28cb9fd06ac2ec504a0c3d6f5d9df",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://63fe7b9811c47009eb197020517000763b098ff9057f7366de3e487a21ff37dd",
+        "dweb:/ipfs/QmR251VgbMigtZYeX2YPWnQZZstTBrUzB47k98sCm9jw1x"
+      ]
+    },
+    "src/libraries/bridge/Types.sol": {
+      "keccak256": "0xa8a74d3165bd04ce536afe1da0fabbeca057bcae18cafb4ae421e75379c0bd25",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a38872ed42a6bf6f73a5e21660c5c73333f675c4fc58c68d52a95f9c9173f48f",
+        "dweb:/ipfs/QmU5NtmSeH6YvycdYh1Q2SXzwky9PWPGJqiYc1L3tzxgLQ"
+      ]
+    },
+    "src/libraries/rlp/RLPErrors.sol": {
+      "keccak256": "0x2b7fa174e6c62962f7c3ce1960298d325ed0e5ff4ee3fd426848e88b4500eb26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://f5528dd355691e6e2dffa3ecf11388f51e3bd29f27693c5dcd11be182559ba47",
+        "dweb:/ipfs/QmTqZ5ZzBPwLYg3JNZttHZYaXv5zyzQfakSz4B8sYkAz42"
+      ]
+    },
+    "src/libraries/rlp/RLPReader.sol": {
+      "keccak256": "0x14c561274b4cef910a16a646a593946776b85427f6fa4b75d04745e7891f8b21",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://221c9e8e61e1df7d243b2fc9dea9814f6e365be33e7f0ff4a019479cf77d614c",
+        "dweb:/ipfs/QmYdovm4m4XxC4kMTVEF6rcLyWNNXm1hut4PEWTbcAK81S"
+      ]
+    },
+    "src/libraries/rlp/RLPWriter.sol": {
+      "keccak256": "0x60ac401490f321c9c55e996a2c65151cd5e60de5f8f297e7c94d541c29820bb6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://070f5814db07e4a89173d44a36d90e4261ce530f7336034c01635347f2c2d88b",
+        "dweb:/ipfs/QmXqr9yW5Kc8MYgr5wSehU5AiqS9pZ4FKxv7vwiwpZCcyV"
+      ]
+    },
+    "src/libraries/trie/MerkleTrie.sol": {
+      "keccak256": "0x80b48f8d6a88ff26dd81ab028ad82df24a1783ddd81056e610efd4b185213b5d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://702c3a796e67763e98b63cec3dfbb66d2deba6bcaca3e7e3c541be5dae777ecb",
+        "dweb:/ipfs/QmcYReevyWx2WwtptNGVFQGwDeuZyqH9TXxewXKCST8WHo"
+      ]
+    },
+    "src/libraries/trie/SecureMerkleTrie.sol": {
+      "keccak256": "0xab860119aa5d43f2cf6f60776e6ffabe2d84b5e0552bbc07740fac4c8738ec7c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4f28823f351342d5c27004259174df9cd0c4efd2c8cee803a5cc60186c877497",
+        "dweb:/ipfs/QmZQDbBS9Xnz3F3GkWvyu7vnMPq59BRXB8kfxfjZa35ygN"
+      ]
+    },
+    "src/universal/ProxyAdminOwnedBase.sol": {
+      "keccak256": "0x3408bbee5ff0e2d4c5963300100e4e83d2f33bf069f15a2eda1dd8683c8573a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4fc94957a63217f207d3eed0b1c1e8ed7792aa6e7f8c7a4ac1b0b5caa8b8033e",
+        "dweb:/ipfs/QmSSBmvfeKrANfavbWqEswxyP7sW15uVF73xFsPs14wyhV"
+      ]
+    },
+    "src/universal/ReinitializableBase.sol": {
+      "keccak256": "0xe9ac7737a59b3b2cbbd866eeeea3ecd82f318717eef1508fcd0aba53eeab1b5b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://44d504c605d78ce8ab24b70aa76c410e626b7fea47733a00f037defa7125d704",
+        "dweb:/ipfs/QmeHDbWPawsW6fU7sJkuwfup69tXJdGEz9ieNxJ7kP3NWw"
+      ]
+    },
+    "src/vendor/AddressAliasHelper.sol": {
+      "keccak256": "0x6ecb83b4ec80fbe49c22f4f95d90482de64660ef5d422a19f4d4b04df31c1237",
+      "license": "Apache-2.0",
+      "urls": [
+        "bzz-raw://1d0885be6e473962f9a0622176a22300165ac0cc1a1d7f2e22b11c3d656ace88",
+        "dweb:/ipfs/QmPRa3KmRpXW5P9ykveKRDgYN5zYo4cYLAYSnoqHX3KnXR"
+      ]
+    }
+  },
+  "version": 1
+}

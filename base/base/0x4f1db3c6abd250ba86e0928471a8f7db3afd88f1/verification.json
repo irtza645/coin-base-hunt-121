@@ -1,0 +1,75 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1",
+  "label": "GasPriceOracle",
+  "role": "implementation",
+  "parentAddress": "0x420000000000000000000000000000000000000F",
+  "directory": "base/base/0x4f1db3c6abd250ba86e0928471a8f7db3afd88f1",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:54.130734+00:00",
+  "matchId": "50633868",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-09-13T18:07:00Z",
+  "deployment": {
+    "transactionHash": "0x675febfc848d9b30f27dce1aabb6572d1de80c9eaa75773ac2106eeea7ff3aff",
+    "blockNumber": "38950927",
+    "transactionIndex": "3",
+    "deployer": "0x4210000000000000000000000000000000000007"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": true
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+        "@rari-capital/solmate/=lib/solmate/",
+        "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+        "@solady/=lib/solady/src/",
+        "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+        "forge-std/=lib/forge-std/src/",
+        "ds-test/=lib/forge-std/lib/ds-test/src/",
+        "safe-contracts/=lib/safe-contracts/contracts/",
+        "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+        "interfaces/=interfaces/",
+        "@solady-test/=lib/lib-keccak/lib/solady/test/",
+        "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+        "lib-keccak/=lib/lib-keccak/contracts/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+        "solady/=lib/solady/",
+        "solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "GasPriceOracle",
+    "fullyQualifiedName": "src/L2/GasPriceOracle.sol:GasPriceOracle"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 12,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "dc52bc584a9b54d61541ba011d6558e3d515cdc7804a23bb3e789cbccb42d6d8"
+}

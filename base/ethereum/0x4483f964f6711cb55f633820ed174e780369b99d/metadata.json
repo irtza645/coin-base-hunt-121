@@ -1,0 +1,1215 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_disputeGameFinalityDelaySeconds",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "AnchorStateRegistry_InvalidAnchorGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "AnchorStateRegistry_Unauthorized",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ReinitializableBase_ZeroInitVersion",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "contract IFaultDisputeGame",
+            "name": "game",
+            "type": "address"
+          }
+        ],
+        "name": "AnchorUpdated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "contract IDisputeGame",
+            "name": "disputeGame",
+            "type": "address"
+          }
+        ],
+        "name": "DisputeGameBlacklisted",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "GameType",
+            "name": "gameType",
+            "type": "uint32"
+          }
+        ],
+        "name": "RespectedGameTypeSet",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "timestamp",
+            "type": "uint256"
+          }
+        ],
+        "name": "RetirementTimestampSet",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "anchorGame",
+        "outputs": [
+          {
+            "internalType": "contract IFaultDisputeGame",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "name": "anchors",
+        "outputs": [
+          {
+            "internalType": "Hash",
+            "name": "",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_disputeGame",
+            "type": "address"
+          }
+        ],
+        "name": "blacklistDisputeGame",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "disputeGameBlacklist",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "disputeGameFactory",
+        "outputs": [
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "disputeGameFinalityDelaySeconds",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getAnchorRoot",
+        "outputs": [
+          {
+            "internalType": "Hash",
+            "name": "",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getStartingAnchorRoot",
+        "outputs": [
+          {
+            "components": [
+              {
+                "internalType": "Hash",
+                "name": "root",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint256",
+                "name": "l2SequenceNumber",
+                "type": "uint256"
+              }
+            ],
+            "internalType": "struct Proposal",
+            "name": "",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "initVersion",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "_systemConfig",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "_disputeGameFactory",
+            "type": "address"
+          },
+          {
+            "components": [
+              {
+                "internalType": "Hash",
+                "name": "root",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint256",
+                "name": "l2SequenceNumber",
+                "type": "uint256"
+              }
+            ],
+            "internalType": "struct Proposal",
+            "name": "_startingAnchorRoot",
+            "type": "tuple"
+          },
+          {
+            "internalType": "GameType",
+            "name": "_startingRespectedGameType",
+            "type": "uint32"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameBlacklisted",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameClaimValid",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameFinalized",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameProper",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameRegistered",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameResolved",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameRespected",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "isGameRetired",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "paused",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdmin",
+        "outputs": [
+          {
+            "internalType": "contract IProxyAdmin",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdminOwner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "respectedGameType",
+        "outputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "retirementTimestamp",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "contract IDisputeGame",
+            "name": "_game",
+            "type": "address"
+          }
+        ],
+        "name": "setAnchorState",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "GameType",
+            "name": "_gameType",
+            "type": "uint32"
+          }
+        ],
+        "name": "setRespectedGameType",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "superchainConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISuperchainConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "systemConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISystemConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "updateRetirementTimestamp",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "custom:proxied": "true",
+      "events": {
+        "AnchorUpdated(address)": {
+          "params": {
+            "game": "Game that was used as the new anchor game."
+          }
+        },
+        "DisputeGameBlacklisted(address)": {
+          "params": {
+            "disputeGame": "The dispute game that was blacklisted."
+          }
+        },
+        "RespectedGameTypeSet(uint32)": {
+          "params": {
+            "gameType": "The new respected game type."
+          }
+        },
+        "RetirementTimestampSet(uint256)": {
+          "params": {
+            "timestamp": "The new retirement timestamp."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "anchors(uint32)": {
+          "custom:legacy": "@notice Returns the anchor root. Note that this is a legacy deprecated function and will         be removed in a future release. Use getAnchorRoot() instead. Anchor roots are no         longer stored per game type, so this function will return the same root for all         game types."
+        },
+        "blacklistDisputeGame(address)": {
+          "params": {
+            "_disputeGame": "Dispute game to blacklist."
+          }
+        },
+        "constructor": {
+          "params": {
+            "_disputeGameFinalityDelaySeconds": "The dispute game finality delay in seconds."
+          }
+        },
+        "getAnchorRoot()": {
+          "returns": {
+            "_0": "The anchor root."
+          }
+        },
+        "initVersion()": {
+          "returns": {
+            "_0": "The current initialization version."
+          }
+        },
+        "initialize(address,address,(bytes32,uint256),uint32)": {
+          "params": {
+            "_disputeGameFactory": "The address of the DisputeGameFactory contract.",
+            "_startingAnchorRoot": "The starting anchor root.",
+            "_systemConfig": "The address of the SystemConfig contract."
+          }
+        },
+        "isGameBlacklisted(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is blacklisted."
+          }
+        },
+        "isGameClaimValid(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game's root claim is valid."
+          }
+        },
+        "isGameFinalized(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is finalized."
+          }
+        },
+        "isGameProper(address)": {
+          "details": "Note that isGameProper previously checked that the game type was equal to the      respected game type. However, it should be noted that it is possible for a game other      than the respected game type to resolve without being invalidated. Since isGameProper      exists to determine if a game has (or has not) been invalidated, we now allow any game      type to be considered a proper game. We enforce checks on the game type in      isGameClaimValid().",
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is a proper game."
+          }
+        },
+        "isGameRegistered(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is registered."
+          }
+        },
+        "isGameResolved(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is resolved."
+          }
+        },
+        "isGameRespected(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is of a respected game type."
+          }
+        },
+        "isGameRetired(address)": {
+          "params": {
+            "_game": "The game to check."
+          },
+          "returns": {
+            "_0": "Whether the game is retired."
+          }
+        },
+        "setAnchorState(address)": {
+          "params": {
+            "_game": "New candidate anchor game."
+          }
+        },
+        "setRespectedGameType(uint32)": {
+          "params": {
+            "_gameType": "The new respected game type."
+          }
+        },
+        "superchainConfig()": {
+          "returns": {
+            "_0": "ISuperchainConfig The SuperchainConfig contract."
+          }
+        }
+      },
+      "stateVariables": {
+        "version": {
+          "custom:semver": "3.7.0"
+        }
+      },
+      "title": "AnchorStateRegistry",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "AnchorStateRegistry_InvalidAnchorGame()": [
+          {
+            "notice": "Thrown when an invalid anchor game is provided."
+          }
+        ],
+        "AnchorStateRegistry_Unauthorized()": [
+          {
+            "notice": "Thrown when an unauthorized caller attempts to set the anchor state."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdmin()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner or the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotResolvedDelegateProxy()": [
+          {
+            "notice": "Thrown when the current contract is not a ResolvedDelegateProxy."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotSharedProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not the same as the         ProxyAdmin owner of the other Proxy address provided."
+          }
+        ],
+        "ProxyAdminOwnedBase_ProxyAdminNotFound()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not found."
+          }
+        ],
+        "ReinitializableBase_ZeroInitVersion()": [
+          {
+            "notice": "Thrown when the initialization version is zero."
+          }
+        ]
+      },
+      "events": {
+        "AnchorUpdated(address)": {
+          "notice": "Emitted when an anchor state is updated."
+        },
+        "DisputeGameBlacklisted(address)": {
+          "notice": "Emitted when a dispute game is blacklisted."
+        },
+        "RespectedGameTypeSet(uint32)": {
+          "notice": "Emitted when the respected game type is set."
+        },
+        "RetirementTimestampSet(uint256)": {
+          "notice": "Emitted when the retirement timestamp is set."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "anchorGame()": {
+          "notice": "The game whose claim is currently being used as the anchor state."
+        },
+        "blacklistDisputeGame(address)": {
+          "notice": "Allows the Guardian to blacklist a dispute game."
+        },
+        "disputeGameBlacklist(address)": {
+          "notice": "Mapping of blacklisted dispute games."
+        },
+        "disputeGameFactory()": {
+          "notice": "Address of the DisputeGameFactory contract."
+        },
+        "disputeGameFinalityDelaySeconds()": {
+          "notice": "Returns the dispute game finality delay in seconds."
+        },
+        "getAnchorRoot()": {
+          "notice": "Returns the current anchor root."
+        },
+        "getStartingAnchorRoot()": {
+          "notice": "Returns the starting anchor root."
+        },
+        "initVersion()": {
+          "notice": "Getter for the current initialization version."
+        },
+        "initialize(address,address,(bytes32,uint256),uint32)": {
+          "notice": "Initializes the contract."
+        },
+        "isGameBlacklisted(address)": {
+          "notice": "Determines whether a game is blacklisted."
+        },
+        "isGameClaimValid(address)": {
+          "notice": "Returns whether a game's root claim is valid."
+        },
+        "isGameFinalized(address)": {
+          "notice": "Returns whether a game is finalized."
+        },
+        "isGameProper(address)": {
+          "notice": "**READ THIS FUNCTION DOCUMENTATION CAREFULLY.**         Determines whether a game resolved properly and the game was not subject to any         invalidation conditions. The root claim of a proper game IS NOT guaranteed to be         valid. The root claim of a proper game CAN BE incorrect and still be a proper game.         DO NOT USE THIS FUNCTION ALONE TO DETERMINE IF A ROOT CLAIM IS VALID."
+        },
+        "isGameRegistered(address)": {
+          "notice": "Determines whether a game is registered by checking that it was created by the         DisputeGameFactory and that it uses this AnchorStateRegistry."
+        },
+        "isGameResolved(address)": {
+          "notice": "Returns whether a game is resolved."
+        },
+        "isGameRespected(address)": {
+          "notice": "Determines whether a game is of a respected game type."
+        },
+        "isGameRetired(address)": {
+          "notice": "Determines whether a game is retired."
+        },
+        "paused()": {
+          "notice": "Returns whether the contract is paused."
+        },
+        "proxyAdmin()": {
+          "notice": "Getter for the ProxyAdmin contract that owns this Proxy contract."
+        },
+        "proxyAdminOwner()": {
+          "notice": "Getter for the owner of the ProxyAdmin."
+        },
+        "respectedGameType()": {
+          "notice": "The respected game type."
+        },
+        "retirementTimestamp()": {
+          "notice": "The retirement timestamp. All games created before or at this timestamp are         considered retired and are therefore not valid games. Retirement is used as a         blanket invalidation mechanism if games resolve incorrectly."
+        },
+        "setAnchorState(address)": {
+          "notice": "Updates the anchor game."
+        },
+        "setRespectedGameType(uint32)": {
+          "notice": "Allows the Guardian to set the respected game type."
+        },
+        "superchainConfig()": {
+          "notice": "Returns the SuperchainConfig contract."
+        },
+        "systemConfig()": {
+          "notice": "Address of the SystemConfig contract."
+        },
+        "updateRetirementTimestamp()": {
+          "notice": "Allows the Guardian to update the retirement timestamp."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The AnchorStateRegistry is a contract that stores the latest \"anchor\" state for each available         FaultDisputeGame type. The anchor state is the latest state that has been proposed on L1 and was not         challenged within the challenge period. By using stored anchor states, new FaultDisputeGame instances can         be initialized with a more recent starting state which reduces the amount of required offchain computation.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "lib/contracts/src/dispute/AnchorStateRegistry.sol": "AnchorStateRegistry"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "remappings": [
+      ":@base-contracts/=lib/contracts/",
+      ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+      ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+      ":contracts/=lib/contracts/src/",
+      ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      ":interfaces/L1/=lib/contracts/interfaces/L1/",
+      ":interfaces/cannon/=lib/contracts/interfaces/cannon/",
+      ":interfaces/dispute/=lib/contracts/interfaces/dispute/",
+      ":interfaces/legacy/=lib/contracts/interfaces/legacy/",
+      ":interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+      ":interfaces/universal/=lib/contracts/interfaces/universal/",
+      ":kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":lib/op-enclave/=lib/op-enclave/",
+      ":nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+      ":op-enclave/=lib/op-enclave/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+      ":optimism/=lib/op-enclave/contracts/lib/optimism/",
+      ":prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+      ":risc0-ethereum/=lib/risc0-ethereum/",
+      ":safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/src/",
+      ":solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+      ":solmate/=lib/solmate/src/",
+      ":sp1-contracts/=lib/sp1-contracts/contracts/",
+      ":src/L1/=lib/contracts/src/L1/",
+      ":src/cannon/=lib/contracts/src/cannon/",
+      ":src/dispute/=lib/contracts/src/dispute/",
+      ":src/libraries/=lib/contracts/src/libraries/",
+      ":src/multiproof/=lib/contracts/src/multiproof/",
+      ":src/universal/=lib/contracts/src/universal/",
+      ":src/vendor/=lib/contracts/src/vendor/"
+    ]
+  },
+  "sources": {
+    "lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "lib/contracts/interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "lib/contracts/interfaces/cannon/IPreimageOracle.sol": {
+      "keccak256": "0xf7b23e14d2535838d1aec7045a6108ee3cec4466c560b51b6c908d127659d04b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://76df8a9b590954e1545e2982371e0bbfb44eaba6d9594042c9b33c5bcc0fb542",
+        "dweb:/ipfs/QmRSGxLhtE4E5iBz9VTpGwp6Mx8sCoJsLeCpUoZLXn4iZD"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IAnchorStateRegistry.sol": {
+      "keccak256": "0xf4c757b8d5570eca14a4aaa07076fc588543aed664493f8e6a98ca2b7b97251c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://31af29de71ee38109f6209b7a3faa0edcbfe7bda0ca9b4deee40cf5e0dc7106a",
+        "dweb:/ipfs/QmUnK9yybf4c91tU19j3xwNbSGKgdYTumdYzGkNeTxXZ5Q"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IBigStepper.sol": {
+      "keccak256": "0x964484788dd7a743086304e6adbf3ba19b385fa3eb093a3f50e1bf27acd7c9e6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6678bba70ac198c6539a0631ded3cba28660b16d17d2d69e24b00ca4984f3e5a",
+        "dweb:/ipfs/QmVe9uoNULuU2m5hZgHvYSz62Gx6FbakK9VhSKiWZfaynm"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDelayedWETH.sol": {
+      "keccak256": "0x65e07fab7da61403d4515245f91587dae39afc307f8f6228f10f75697c300d94",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://677e1a4925e8d6a58174e9f8e776dda2da2c6f3d2551d5b4211ae63e0023397d",
+        "dweb:/ipfs/QmYFnWzhQYEbquCx317BSqxa6pDX4GhpG7H11MkPAgiFLn"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDisputeGame.sol": {
+      "keccak256": "0xdd98e07b551070bf22d71371da1cbf91031d5b057bec59a7b60e54a45c80adf9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://77faad830f1d7565ea8159ff56f3e91e8107f934bbd01261c815d5e9cf676893",
+        "dweb:/ipfs/QmcGuNfLUovqUfPHKTdjQRXbxEZ6DqFMgEP69mLMojDmRT"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDisputeGameFactory.sol": {
+      "keccak256": "0x25ac49d2ae5983ee1fe24fae0e6e116b3d4204a1de9058e370ad4364b438b8c1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://525de5ce179bc5fb557b78ea40ea46cc2d7b73d4ad2ec1043f7685e17cd5cb49",
+        "dweb:/ipfs/QmQZEMszB4EiB4C1nfopt73zzjwca6aM6zMdWgGgx87vNA"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IFaultDisputeGame.sol": {
+      "keccak256": "0x236f2be56e98c60f28fed0a46899c99be9db19476ee11e70369b017991f36c44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://72220522408a510e1f6eced904f1c5ba44c4074bf7e4e719bf2677cfdb3efbb7",
+        "dweb:/ipfs/QmXFW9XHGdrBvBhZk4iH9FS2KGPShrPKviwuxkPE2BifKJ"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "lib/contracts/interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "lib/contracts/interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/contracts/src/L1/ProxyAdminOwnedBase.sol": {
+      "keccak256": "0x3408bbee5ff0e2d4c5963300100e4e83d2f33bf069f15a2eda1dd8683c8573a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4fc94957a63217f207d3eed0b1c1e8ed7792aa6e7f8c7a4ac1b0b5caa8b8033e",
+        "dweb:/ipfs/QmSSBmvfeKrANfavbWqEswxyP7sW15uVF73xFsPs14wyhV"
+      ]
+    },
+    "lib/contracts/src/cannon/libraries/CannonTypes.sol": {
+      "keccak256": "0xf864c59d000f07348ce96deda4984af3d4837b4d3b888fb9cc87b853a7a1e0b8",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0cb474944f93f64bf007485681b48741d12dbd5438a13d502e94e40bfaf47611",
+        "dweb:/ipfs/QmeuYjM4JzvseLJhQCcw7xUn9y571MvomMAAPLPReH6vYu"
+      ]
+    },
+    "lib/contracts/src/dispute/AnchorStateRegistry.sol": {
+      "keccak256": "0xbcea5f184644713ae38e0af6e4e7baadf614147a32dc4db61feba59f8ea21e00",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://97f9c68dc66f7537fc3c7af2689e88b82df8fd8d1850986a1ddccb6587350dcc",
+        "dweb:/ipfs/QmeSo1atN5AWNuQdE2pHdbgs4vHWiJan384jFoPeBqwESv"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/LibPosition.sol": {
+      "keccak256": "0x878dcaca2d0b2fb6cacdb0154eba3fd3e916402c4dc53176f5494fcdd14b89a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7f8a1544f4c4fb5df3dcf9623699d6c00c7b8d46361e9acf5e6ce38b97dccf2d",
+        "dweb:/ipfs/QmXnoC8MAJGeSEpVs1sF4J62Bzz1smxXkf8cDC8Zqp438w"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/LibUDT.sol": {
+      "keccak256": "0xffb6ae6c96141df34495457f7cae87a97b51dc0e2215063413f335af3c74a257",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://108f4b32d99f5946c38588346fa16d32818d24cd1814c099667fa45a91f605d6",
+        "dweb:/ipfs/QmcWoB2YXSnE3LQ4MgDFSX7cBEN5UXydMFkobnimn2Z4Nu"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/Types.sol": {
+      "keccak256": "0x8440cefdc3a2368a8248ae4e939e0cbd5ae5eafc9e69fc12a3bd70a3b415e978",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a7c272876977a07741d77ba9d9cce518ddcbcd03407c06aaecdef955c42504f4",
+        "dweb:/ipfs/QmTkKa6oUimiVCjShm11u7Bh8GT44i5E8byhtKna2V1D1Z"
+      ]
+    },
+    "lib/contracts/src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "lib/contracts/src/libraries/Storage.sol": {
+      "keccak256": "0x7ce27a05552aa69afa6b2ab6684dfe99f27366cf8ef2046baeb1fb62fff0022f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a6a24f3ed56681720707a5ab0372fd67fcb1a4f6fb072c7140cda28bdb70f269",
+        "dweb:/ipfs/QmW9uTpUULV4xmP7A7MoBDeDhVfQgmJG5qVUFGtXxWpWWK"
+      ]
+    },
+    "lib/contracts/src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "lib/contracts/src/universal/ReinitializableBase.sol": {
+      "keccak256": "0xe9ac7737a59b3b2cbbd866eeeea3ecd82f318717eef1508fcd0aba53eeab1b5b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://44d504c605d78ce8ab24b70aa76c410e626b7fea47733a00f037defa7125d704",
+        "dweb:/ipfs/QmeHDbWPawsW6fU7sJkuwfup69tXJdGEz9ieNxJ7kP3NWw"
+      ]
+    },
+    "lib/lib-keccak/contracts/lib/LibKeccak.sol": {
+      "keccak256": "0xe2786090227866d8d6523a91717554c04e2c9c08b553125b02e9ec1aed8e1571",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b1e0d8ab7eb7c90573c8f75199b1e9d2d7927eeb2dc004271d481ca430f1a8b2",
+        "dweb:/ipfs/QmSUHTAkPbu1uHvXBRzPEh8bLEDea1MNdpWoPrs1q27Tp3"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x3d6069be9b4c01fb81840fb9c2c4dc58dd6a6a4aafaa2c6837de8699574d84c6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://720d6bb56ea0c4ef781c0bd65c5bd0541f5a46100163b2587170f97658d2deed",
+        "dweb:/ipfs/QmTS2biLVPrv8CeeXCaKmkFxonMiRvc1LxiYBRYDAJHQUS"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0x006dd67219697fe68d7fbfdea512e7c4cb64a43565ed86171d67e844982da6fa",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://2455248c8ddd9cc6a7af76a13973cddf222072427e7b0e2a7d1aff345145e931",
+        "dweb:/ipfs/QmfYjnjRbWqYpuxurqveE6HtzsY1Xx323J428AKQgtBJZm"
+      ]
+    }
+  },
+  "version": 1
+}

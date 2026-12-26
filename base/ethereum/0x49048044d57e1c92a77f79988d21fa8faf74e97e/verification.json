@@ -1,0 +1,71 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x49048044D57e1C92A77f79988d21Fa8fAF74E97e",
+  "label": "OptimismPortal",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x49048044d57e1c92a77f79988d21fa8faf74e97e",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x49048044D57e1C92A77f79988d21Fa8fAF74E97e?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:37.066281+00:00",
+  "matchId": "143717",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T10:51:31Z",
+  "deployment": {
+    "transactionHash": "0x57c102f31c77771203f635fe7efc43166305877f89b6075e63a78f19b4f160a7",
+    "blockNumber": "17482143",
+    "transactionIndex": "142",
+    "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@base-contracts/=lib/base-contracts/",
+        ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+        ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+        ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":@rari-capital/solmate/=lib/solmate/",
+        ":base-contracts/=lib/base-contracts/",
+        ":ds-test/=lib/forge-std/lib/ds-test/src/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":optimism/=lib/optimism/",
+        ":safe-contracts/=lib/safe-contracts/contracts/",
+        ":solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70",
+        "name": "OptimismPortal2"
+      }
+    ]
+  },
+  "sourcesArchived": 1,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "ac59459d48d66da3d329b40482d4bedb02cab1e5d82bbab00c2f27408697439d"
+}

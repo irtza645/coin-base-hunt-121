@@ -1,0 +1,66 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0xB85Fe401c98aa0d464c8F6bed4778Ed61f2152B7",
+  "label": "SystemDictator",
+  "role": "implementation",
+  "parentAddress": "0x1fE3fdd1F0193Dd657C0a9AAC37314D6B479E557",
+  "directory": "base/ethereum/0xb85fe401c98aa0d464c8f6bed4778ed61f2152b7",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xB85Fe401c98aa0d464c8F6bed4778Ed61f2152B7?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:17.501315+00:00",
+  "matchId": "314760",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T11:10:11Z",
+  "deployment": {
+    "transactionHash": "0x5a5e128b88405f7a84d932b882d60586b06075f487622395cf6466233a3e6414",
+    "blockNumber": "17482144",
+    "transactionIndex": "123",
+    "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@base-contracts/=lib/base-contracts/",
+        ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+        ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+        ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":@rari-capital/solmate/=lib/solmate/",
+        ":base-contracts/=lib/base-contracts/",
+        ":ds-test/=lib/forge-std/lib/ds-test/src/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":optimism/=lib/optimism/",
+        ":safe-contracts/=lib/safe-contracts/contracts/",
+        ":solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "SystemDictator",
+    "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/deployment/SystemDictator.sol:SystemDictator"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 57,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "d93392ef26e088333ff6e68e8709d0f97aba7a7d861497135057fc8d1a65d8c5"
+}

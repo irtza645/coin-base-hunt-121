@@ -1,0 +1,941 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "contract INitroValidator",
+            "name": "nitroValidator",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "factory",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "AttestationFromFuture",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "AttestationTooOld",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "DisputeGameFactoryNotSet",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ImageHashReadFailed",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidGameType",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidPCR0",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidPublicKey",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NitroValidatorNotSet",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "PCR0NotFound",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "GameType",
+            "name": "gameType",
+            "type": "uint32"
+          }
+        ],
+        "name": "GameTypeUpdated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "previousManager",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "newManager",
+            "type": "address"
+          }
+        ],
+        "name": "ManagementTransferred",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "previousOwner",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "newOwner",
+            "type": "address"
+          }
+        ],
+        "name": "OwnershipTransferred",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "proposer",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "bool",
+            "name": "isValid",
+            "type": "bool"
+          }
+        ],
+        "name": "ProposerSet",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "signer",
+            "type": "address"
+          }
+        ],
+        "name": "SignerDeregistered",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "signer",
+            "type": "address"
+          }
+        ],
+        "name": "SignerRegistered",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "DISPUTE_GAME_FACTORY",
+        "outputs": [
+          {
+            "internalType": "contract IDisputeGameFactory",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "MAX_AGE",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "NITRO_VALIDATOR",
+        "outputs": [
+          {
+            "internalType": "contract INitroValidator",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "signer",
+            "type": "address"
+          }
+        ],
+        "name": "deregisterSigner",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gameType",
+        "outputs": [
+          {
+            "internalType": "GameType",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getExpectedImageHash",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getRegisteredSigners",
+        "outputs": [
+          {
+            "internalType": "address[]",
+            "name": "",
+            "type": "address[]"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "initialOwner",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "initialManager",
+            "type": "address"
+          },
+          {
+            "internalType": "address[]",
+            "name": "initialProposers",
+            "type": "address[]"
+          },
+          {
+            "internalType": "GameType",
+            "name": "gameType_",
+            "type": "uint32"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "isRegisteredSigner",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "isValidProposer",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "signer",
+            "type": "address"
+          }
+        ],
+        "name": "isValidSigner",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "manager",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "owner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "attestationTbs",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "signature",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes",
+            "name": "hints",
+            "type": "bytes"
+          }
+        ],
+        "name": "registerSigner",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "renounceManagement",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "renounceOwnership",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "GameType",
+            "name": "gameType_",
+            "type": "uint32"
+          }
+        ],
+        "name": "setGameType",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "proposer",
+            "type": "address"
+          },
+          {
+            "internalType": "bool",
+            "name": "isValid",
+            "type": "bool"
+          }
+        ],
+        "name": "setProposer",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "name": "signerImageHash",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "newManager",
+            "type": "address"
+          }
+        ],
+        "name": "transferManagement",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "newOwner",
+            "type": "address"
+          }
+        ],
+        "name": "transferOwnership",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "details": "Signers are registered by providing an AWS Nitro attestation and P-384 verification hints.      The attestation's certificate chain must already be cached in the NitroValidator's CertManager.      Registration is PCR0-agnostic: any enclave with a valid attestation can register,      enabling pre-registration before hardforks. PCR0 enforcement happens at proof-submission      time in TEEVerifier, which checks signerImageHash against the AggregateVerifier's      TEE_IMAGE_HASH.",
+      "kind": "dev",
+      "methods": {
+        "deregisterSigner(address)": {
+          "params": {
+            "signer": "The address of the signer to deregister."
+          }
+        },
+        "getExpectedImageHash()": {
+          "returns": {
+            "_0": "The TEE_IMAGE_HASH from the AggregateVerifier registered in the factory."
+          }
+        },
+        "getRegisteredSigners()": {
+          "details": "Reads directly from the on-chain enumerable set — no event scanning required.      The order of addresses in the returned array is not guaranteed.",
+          "returns": {
+            "_0": "An array of all registered signer addresses."
+          }
+        },
+        "initialize(address,address,address[],uint32)": {
+          "params": {
+            "gameType_": "The game type for the AggregateVerifier.",
+            "initialManager": "The initial manager address.",
+            "initialOwner": "The initial owner address.",
+            "initialProposers": "Array of initial proposer addresses (zero addresses are skipped)."
+          }
+        },
+        "isValidSigner(address)": {
+          "details": "Defense-in-depth: checks both that the signer is registered AND that their      registered image hash matches the current AggregateVerifier's TEE_IMAGE_HASH.      This ensures signers automatically become invalid when the AggregateVerifier upgrades.",
+          "params": {
+            "signer": "The address to check."
+          },
+          "returns": {
+            "_0": "True if the signer is registered with the current image hash, false otherwise."
+          }
+        },
+        "manager()": {
+          "details": "Returns the address of the current manager."
+        },
+        "owner()": {
+          "details": "Returns the address of the current owner."
+        },
+        "registerSigner(bytes,bytes,bytes)": {
+          "details": "The NitroValidator must verify an attestation that:      1. Has a valid, pre-cached AWS Nitro certificate chain      2. Is less than MAX_AGE old      Registration is PCR0-agnostic: any enclave with a valid attestation can register.      This enables pre-registration of new-PCR0 enclaves before a hardfork, eliminating      proof-generation delay when the on-chain TEE_IMAGE_HASH rotates. The TEEVerifier      enforces PCR0 correctness at proof-submission time by checking signerImageHash      against the AggregateVerifier's TEE_IMAGE_HASH, so pre-registered enclaves cannot      produce accepted proofs until the hardfork activates.",
+          "params": {
+            "attestationTbs": "The COSE Sign1 to-be-signed bytes.",
+            "hints": "Offchain inverse hints for the attestation signature.",
+            "signature": "The 96-byte P-384 attestation signature."
+          }
+        },
+        "renounceManagement()": {
+          "details": "Leaves the contract without manager. It will not be possible to call `onlyManager` functions anymore. Can only be called by the current owner or manager. NOTE: Renouncing management will leave the contract without an manager, thereby removing any functionality that is only available to the manager."
+        },
+        "renounceOwnership()": {
+          "details": "Leaves the contract without owner. It will not be possible to call `onlyOwner` functions anymore. Can only be called by the current owner. NOTE: Renouncing ownership will leave the contract without an owner, thereby removing any functionality that is only available to the owner."
+        },
+        "setGameType(uint32)": {
+          "details": "Validates that the new game type has an AggregateVerifier with a non-zero TEE_IMAGE_HASH.",
+          "params": {
+            "gameType_": "The new game type ID."
+          }
+        },
+        "setProposer(address,bool)": {
+          "params": {
+            "isValid": "Whether the proposer is valid.",
+            "proposer": "The proposer address."
+          }
+        },
+        "transferManagement(address)": {
+          "details": "Transfers management of the contract to a new account (`newManager`). Can only be called by the current owner or manager."
+        },
+        "transferOwnership(address)": {
+          "details": "Transfers ownership of the contract to a new account (`newOwner`). Can only be called by the current owner."
+        },
+        "version()": {
+          "custom:semver": "0.6.1"
+        }
+      },
+      "stateVariables": {
+        "MS_PER_SECOND": {
+          "details": "AWS Nitro attestation timestamps are in milliseconds since epoch,      but block.timestamp is in seconds."
+        },
+        "_registeredSigners": {
+          "details": "Kept in sync with `isRegisteredSigner`: add on register, remove on deregister.      Enables O(1) on-chain enumeration via `getRegisteredSigners()`."
+        },
+        "gameType": {
+          "details": "Owner-settable to support game type migrations."
+        },
+        "signerImageHash": {
+          "details": "Stored at registration time from the validated attestation document.      TEEVerifier checks this against the AggregateVerifier's TEE_IMAGE_HASH at      proof-submission time, so signers automatically become unusable when the      AggregateVerifier upgrades to a new image hash. isValidSigner also uses      this for off-chain pre-submission checks."
+        }
+      },
+      "title": "TEEProverRegistry",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "AttestationFromFuture()": [
+          {
+            "notice": "Thrown when the attestation document is dated in the future."
+          }
+        ],
+        "AttestationTooOld()": [
+          {
+            "notice": "Thrown when the attestation document is too old."
+          }
+        ],
+        "DisputeGameFactoryNotSet()": [
+          {
+            "notice": "Thrown when the dispute game factory is not configured."
+          }
+        ],
+        "ImageHashReadFailed()": [
+          {
+            "notice": "Thrown when reading TEE_IMAGE_HASH from the AggregateVerifier fails."
+          }
+        ],
+        "InvalidGameType()": [
+          {
+            "notice": "Thrown when setting a game type whose AggregateVerifier has no TEE_IMAGE_HASH."
+          }
+        ],
+        "InvalidPCR0()": [
+          {
+            "notice": "Thrown when PCR0 is not a 48-byte SHA-384 measurement."
+          }
+        ],
+        "InvalidPublicKey()": [
+          {
+            "notice": "Thrown when the attestation's public key is not an uncompressed secp256k1 key."
+          }
+        ],
+        "NitroValidatorNotSet()": [
+          {
+            "notice": "Thrown when the Nitro validator is not configured."
+          }
+        ],
+        "PCR0NotFound()": [
+          {
+            "notice": "Thrown when PCR0 (index 0) is not found in the attestation's PCR list."
+          }
+        ]
+      },
+      "events": {
+        "GameTypeUpdated(uint32)": {
+          "notice": "Emitted when the game type is updated."
+        },
+        "ProposerSet(address,bool)": {
+          "notice": "Emitted when the proposer is set."
+        },
+        "SignerDeregistered(address)": {
+          "notice": "Emitted when a signer is deregistered."
+        },
+        "SignerRegistered(address)": {
+          "notice": "Emitted when a signer is registered."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "DISPUTE_GAME_FACTORY()": {
+          "notice": "The DisputeGameFactory used to look up the current AggregateVerifier and its TEE_IMAGE_HASH."
+        },
+        "MAX_AGE()": {
+          "notice": "Maximum age of an attestation document (60 minutes), in seconds."
+        },
+        "NITRO_VALIDATOR()": {
+          "notice": "The external NitroValidator contract used for hinted attestation validation."
+        },
+        "deregisterSigner(address)": {
+          "notice": "Deregisters a signer."
+        },
+        "gameType()": {
+          "notice": "The game type used to look up the AggregateVerifier in the factory."
+        },
+        "getExpectedImageHash()": {
+          "notice": "Returns the expected TEE image hash from the current AggregateVerifier."
+        },
+        "getRegisteredSigners()": {
+          "notice": "Returns all currently registered signer addresses."
+        },
+        "initialize(address,address,address[],uint32)": {
+          "notice": "Initializes the contract with owner, manager, proposers, and game type."
+        },
+        "isRegisteredSigner(address)": {
+          "notice": "Mapping of whether a signer address is registered."
+        },
+        "isValidProposer(address)": {
+          "notice": "Mapping of whether an address is a valid proposer."
+        },
+        "isValidSigner(address)": {
+          "notice": "Checks if an address is a valid signer."
+        },
+        "registerSigner(bytes,bytes,bytes)": {
+          "notice": "Registers a signer using a hinted AWS Nitro attestation document."
+        },
+        "setGameType(uint32)": {
+          "notice": "Updates the game type used to look up the AggregateVerifier."
+        },
+        "setProposer(address,bool)": {
+          "notice": "Sets the proposer address."
+        },
+        "signerImageHash(address)": {
+          "notice": "Mapping of signer address to the PCR0 image hash from their attestation."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "Manages TEE signer registration via hinted AWS Nitro attestation validation.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/L1/proofs/tee/TEEProverRegistry.sol": "TEEProverRegistry"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":ds-test/=lib/solmate/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      ":forge-std/=lib/nitro-validator/lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      ":nitro-validator/=lib/nitro-validator/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "interfaces/L1/proofs/IAnchorStateRegistry.sol": {
+      "keccak256": "0xc124ff3c9cffd7c51bd2818ced848502853303e6eed22ad11d2d388123a22caf",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d61ad577e445d26ff6686b828f79f52d7dad90bb0cee67a392b47526760e76f7",
+        "dweb:/ipfs/QmW7hkm6X3sC8rS2kyudfkn42dUqyWYeNms75wwwcUDJWT"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGame.sol": {
+      "keccak256": "0xf1fb449c8cf4b631065e6c3c8b5396c5c5f07ca56b21fb69058d06b918285e4a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://08a04e7727f4bb431449fd7e4d3d2af7359ed512ee82797fd2271bac406c8cdc",
+        "dweb:/ipfs/QmSaQVb9RHpZoE4utjYAm7q8Rtf97zBGWNua12Bi1p5LgR"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGameFactory.sol": {
+      "keccak256": "0xb360d68bef2d0cda14ea8312a993cc836b6888c96ae78d112e56c97b7c6a82fd",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://41c717fc3ce7003fc6a6972ff4057832c196a504a71271df48bddf1682e88315",
+        "dweb:/ipfs/QmfJyJMqsQGhWUntEYfSZ1bM2gumv9obbwtQQpWLBVgYNF"
+      ]
+    },
+    "interfaces/L1/proofs/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "interfaces/L1/proofs/tee/INitroValidator.sol": {
+      "keccak256": "0xe108224a99e9113b1bfac9dd6918348a849cfa33a7870f0d50c2a5a705fde861",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c48916aa782a02111a177808b6692e13e7047231c3b044efc5640a1ce26c36d9",
+        "dweb:/ipfs/QmcXMBzTpGCAtoh21XHvTgf3zahgeGFnCgV2M2tzLHoLrn"
+      ]
+    },
+    "interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/nitro-validator/src/CborDecode.sol": {
+      "keccak256": "0x5f8ee503af430ebac374a74909eeea75eb37852f4bdee5381334c3be896b7777",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c28f559f69e0c75ace0076a879faa64e9f770b9f54671013182a6e84c31ce0d1",
+        "dweb:/ipfs/QmNR4Qj61cDWp7BVGu9UnHaph7v91TThzsBBmwTuK6KVnd"
+      ]
+    },
+    "lib/nitro-validator/src/LibBytes.sol": {
+      "keccak256": "0xa24223a47b878958d4371efc46730928522d89a104ee1af9da423b2413f8ed96",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a26c4d16126c13ca696323c5b477042c578f3efba8abc15ffefe0028abc68646",
+        "dweb:/ipfs/QmSB48y9yzivG6RcnKmNsTpR6YThNs2bTaRHht5C2TUELW"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x0203dcadc5737d9ef2c211d6fa15d18ebc3b30dfa51903b64870b01a062b0b4e",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6eb2fd1e9894dbe778f4b8131adecebe570689e63cf892f4e21257bfe1252497",
+        "dweb:/ipfs/QmXgUGNfZvrn6N2miv3nooSs7Jm34A41qz94fu2GtDFcx8"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol": {
+      "keccak256": "0x611aa3f23e59cfdd1863c536776407b3e33d695152a266fa7cfb34440a29a8a3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9b4b2110b7f2b3eb32951bc08046fa90feccffa594e1176cb91cdfb0e94726b4",
+        "dweb:/ipfs/QmSxLwYjicf9zWFuieRc8WQwE4FisA1Um5jp1iSa731TGt"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+      "keccak256": "0x963ea7f0b48b032eef72fe3a7582edf78408d6f834115b9feadd673a4d5bd149",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d6520943ea55fdf5f0bafb39ed909f64de17051bc954ff3e88c9e5621412c79c",
+        "dweb:/ipfs/QmWZ4rAKTQbNG2HxGs46AcTXShsVytKeLs7CUCdCSv5N7a"
+      ]
+    },
+    "src/L1/proofs/tee/TEEProverRegistry.sol": {
+      "keccak256": "0x9d72269cece170e40ac9e49ceec56e1ea8cbcd3f0e0e12b1452d8a32b901e8ab",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://568cce35eae4adc47ef94247104b3a46b503e22577e4263220daafffbfc81f52",
+        "dweb:/ipfs/QmdeDLmB8QBc3cqtLtZmyt7w763NXWPwzbvLG1XA6cz3pV"
+      ]
+    },
+    "src/libraries/bridge/LibUDT.sol": {
+      "keccak256": "0x1ccd16620831c21b6c11f5d29d5e53b237f28cb9fd06ac2ec504a0c3d6f5d9df",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://63fe7b9811c47009eb197020517000763b098ff9057f7366de3e487a21ff37dd",
+        "dweb:/ipfs/QmR251VgbMigtZYeX2YPWnQZZstTBrUzB47k98sCm9jw1x"
+      ]
+    },
+    "src/libraries/bridge/Types.sol": {
+      "keccak256": "0xa8a74d3165bd04ce536afe1da0fabbeca057bcae18cafb4ae421e75379c0bd25",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a38872ed42a6bf6f73a5e21660c5c73333f675c4fc58c68d52a95f9c9173f48f",
+        "dweb:/ipfs/QmU5NtmSeH6YvycdYh1Q2SXzwky9PWPGJqiYc1L3tzxgLQ"
+      ]
+    },
+    "src/universal/OwnableManagedUpgradeable.sol": {
+      "keccak256": "0xea5549111bcce918f8b1c824f53b41b5325fbb1c34e990dd4c6ac200441fd731",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://f1816bd31a3a3db4d689de3e2d3f3015507f2a2f00bf5c7e33fda36b56ec6a71",
+        "dweb:/ipfs/QmRk9ug7auCqAE5Wh8JQQtJZLzm68jHQHYpKMi5cBKWPd5"
+      ]
+    },
+    "src/vendor/EnumerableSetLib.sol": {
+      "keccak256": "0x2e0fd8dd63724fe0d07f1b16e35ba01f6027fdbf520167448c0b1de2b8bc7669",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://e64a6d7a74e06dacdcafac9003159145826915a0e9fa63feb415bcb50abc8b43",
+        "dweb:/ipfs/QmSWcsDApQ8jTYjKwMXc95mRBP1p1TM2TDKP5KmPTqEX82"
+      ]
+    }
+  },
+  "version": 1
+}

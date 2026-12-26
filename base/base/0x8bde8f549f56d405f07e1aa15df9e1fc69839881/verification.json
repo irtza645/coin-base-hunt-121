@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881",
+  "label": "Implementation",
+  "role": "implementation",
+  "parentAddress": "0x4200000000000000000000000000000000000015",
+  "directory": "base/base/0x8bde8f549f56d405f07e1aa15df9e1fc69839881",
+  "sourceProvider": "Tenderly",
+  "sourceUrl": "https://api.tenderly.co/api/v1/public-contracts/8453/0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881",
+  "retrievedAt": "2026-12-26T10:00:34.001775+00:00",
+  "status": "verified_source_archived",
+  "alternativeProviderErrors": {
+    "Blockscout": "HTTP Error 403: Forbidden"
+  },
+  "sourcesArchived": 4,
+  "contractName": "L1Block",
+  "verificationLevel": "provider_published_verified_source",
+  "verifiedAt": "2026-10-27T19:11:24Z",
+  "sourcifyError": "HTTP Error 404: Not Found",
+  "providerPayloadSha256": "8a0a3695ff573d0022a8ea98125f93b3c1fba21759e8dd23e71b35ae5460963d"
+}

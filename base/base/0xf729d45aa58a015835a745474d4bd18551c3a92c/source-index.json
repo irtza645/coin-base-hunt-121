@@ -1,0 +1,37 @@
+[
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "src/L2/L2ToL1MessagePasser.sol",
+    "archivePath": "sources/src/L2/L2ToL1MessagePasser.sol",
+    "sha256": "8833896e407f3653b74d14cdb51fb7e76ac01fbc5abe594ab978dec03b0e9298"
+  },
+  {
+    "compilerPath": "src/libraries/Burn.sol",
+    "archivePath": "sources/src/libraries/Burn.sol",
+    "sha256": "80d2554db986103727f6e7e7337d86310777466b5830139743c2f484d18d0f06"
+  },
+  {
+    "compilerPath": "src/libraries/Encoding.sol",
+    "archivePath": "sources/src/libraries/Encoding.sol",
+    "sha256": "d0dc53ef106a651024a1c143f3061ab20f3f6a35cb9567d4705e25bf49476a71"
+  },
+  {
+    "compilerPath": "src/libraries/Hashing.sol",
+    "archivePath": "sources/src/libraries/Hashing.sol",
+    "sha256": "35966dc33b1199b69260a3aaef1e910dc40aa2c147f98f4d3cc19fb2efff4518"
+  },
+  {
+    "compilerPath": "src/libraries/Types.sol",
+    "archivePath": "sources/src/libraries/Types.sol",
+    "sha256": "100f2f7f3183837fe114f26b24c41fc8c50786d274699bd1330796fc97e93bd9"
+  },
+  {
+    "compilerPath": "src/libraries/rlp/RLPWriter.sol",
+    "archivePath": "sources/src/libraries/rlp/RLPWriter.sol",
+    "sha256": "a4abc51a710512f27b742fcd04c7a3a7f6e5d2ab1774bb92fd936710b808d6e4"
+  }
+]

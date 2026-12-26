@@ -1,0 +1,117 @@
+[
+  {
+    "compilerPath": "src/L1/proofs/AggregateVerifier.sol",
+    "archivePath": "sources/src/L1/proofs/AggregateVerifier.sol",
+    "sha256": "112dfd5b03438d00939e6a2b527b25bbf16b0e6d8c31e43d0ecfdde412dcdea8"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/Errors.sol",
+    "archivePath": "sources/src/libraries/bridge/Errors.sol",
+    "sha256": "50dd8bd22038e4f0433e9bd3da4c7431449be580f2020da5c2cd46b99e574eeb"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDelayedWETH.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDelayedWETH.sol",
+    "sha256": "b0d17a71051ae4fa78af62ac2ba9a7a5df2146e618b5498ad0a34e42654648ed"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGame.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGame.sol",
+    "sha256": "c75ac70c4f2505db3088927cf64d364fa9de35e226c164200ebd52d888d5f779"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "sha256": "a7df3aec1a640ff77187d8459b678e98c82322280dfd5fddb3ab75333ce06d29"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "sha256": "b6ebe71d5b8bd27fc64b3487bef4893c2cf396b6eca6f40c383c5b7b64416095"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/Types.sol",
+    "archivePath": "sources/src/libraries/bridge/Types.sol",
+    "sha256": "4eb797c1d00d7422809ff0c1805c9fa8a4482090e58fa7d877880fe3117614e2"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/LibUDT.sol",
+    "archivePath": "sources/src/libraries/bridge/LibUDT.sol",
+    "sha256": "85ceabfb7af9f5b920e76fe4cb8428785791718c3951b9c471b8c4c62c07e526"
+  },
+  {
+    "compilerPath": "lib/solady/src/utils/Clone.sol",
+    "archivePath": "sources/lib/solady/src/utils/Clone.sol",
+    "sha256": "518991ca4484b76a6c1e3f47aa94f20a9f04236b167342063c69096258524df4"
+  },
+  {
+    "compilerPath": "lib/solady/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/lib/solady/src/utils/FixedPointMathLib.sol",
+    "sha256": "fe3528f9a729a532b5043f9e615f65a3bcb2979abee832de1ccdb2c2990b6a49"
+  },
+  {
+    "compilerPath": "lib/solady/src/utils/ReentrancyGuard.sol",
+    "archivePath": "sources/lib/solady/src/utils/ReentrancyGuard.sol",
+    "sha256": "d08822a73e1e84e802f0875700f54814ced7699b6690690f719678faa584becc"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IVerifier.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IVerifier.sol",
+    "sha256": "58db3dc2093b0ad1e2359429cbc2da6605c362e804b7524bb557f7d942579534"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "interfaces/L1/IProtocolVersions.sol",
+    "archivePath": "sources/interfaces/L1/IProtocolVersions.sol",
+    "sha256": "9c36f833f0ba01ca1537d911a263d14e912078159c02db4ad3831fadb016636c"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IInitializable.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IInitializable.sol",
+    "sha256": "0d19fb1d995fc4f9b12991b2faff33be330a5b2b014c4b208e9a9a6bc81bbbbc"
+  },
+  {
+    "compilerPath": "interfaces/universal/IReinitializableBase.sol",
+    "archivePath": "sources/interfaces/universal/IReinitializableBase.sol",
+    "sha256": "f0cba9cf3d6a10047dc99daeeb8da902d29cb74d44e89dd1b573c9d4e42c4094"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

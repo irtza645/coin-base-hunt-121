@@ -1,0 +1,27 @@
+[
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "src/vendor/eas/Common.sol",
+    "archivePath": "sources/src/vendor/eas/Common.sol",
+    "sha256": "c4ad3ed5478245faa22faa8aba9b2787067a7ad13f28f9d1faee6ea8837f68b1"
+  },
+  {
+    "compilerPath": "src/vendor/eas/ISchemaRegistry.sol",
+    "archivePath": "sources/src/vendor/eas/ISchemaRegistry.sol",
+    "sha256": "86659ff356ed7fb98eb6be2fd6da59d4ab53cd12050945679ca6a45b19d0cd73"
+  },
+  {
+    "compilerPath": "src/vendor/eas/SchemaRegistry.sol",
+    "archivePath": "sources/src/vendor/eas/SchemaRegistry.sol",
+    "sha256": "10d97780e9a46ece7550c22675ecca3bf7a6cabd888b9e37e58bd91445165c07"
+  },
+  {
+    "compilerPath": "src/vendor/eas/resolver/ISchemaResolver.sol",
+    "archivePath": "sources/src/vendor/eas/resolver/ISchemaResolver.sol",
+    "sha256": "59d47ef7ada67b67240bde20f896fecb8a44b432773e1efe1fac5051bb619f12"
+  }
+]

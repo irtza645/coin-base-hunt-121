@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x113B0749737B06D94267fe59e935D38e13849deF",
+  "label": "Implementation",
+  "role": "implementation",
+  "parentAddress": "0x4200000000000000000000000000000000000019",
+  "directory": "base/base/0x113b0749737b06d94267fe59e935d38e13849def",
+  "sourceProvider": "Tenderly",
+  "sourceUrl": "https://api.tenderly.co/api/v1/public-contracts/8453/0x113B0749737B06D94267fe59e935D38e13849deF",
+  "retrievedAt": "2026-12-26T10:00:40.818874+00:00",
+  "status": "verified_source_archived",
+  "alternativeProviderErrors": {
+    "Blockscout": "HTTP Error 403: Forbidden"
+  },
+  "sourcesArchived": 15,
+  "contractName": "BaseFeeVault",
+  "verificationLevel": "provider_published_verified_source",
+  "verifiedAt": "2026-10-27T19:37:43Z",
+  "sourcifyError": "HTTP Error 404: Not Found",
+  "providerPayloadSha256": "7aaa7ab8716546c1c6f2db02faf368341409b22b63db6f2d55e02973d43a8e0c"
+}

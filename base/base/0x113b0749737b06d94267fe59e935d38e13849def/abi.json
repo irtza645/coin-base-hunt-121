@@ -1,0 +1,519 @@
+[
+  {
+    "type": "constructor",
+    "name": "",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": null,
+    "outputs": null
+  },
+  {
+    "type": "function",
+    "name": "withdraw",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "value_",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setRecipient",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "_newRecipient",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "proxyAdmin",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "version",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "string"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "MIN_WITHDRAWAL_AMOUNT",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setMinWithdrawalAmount",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "_newMinWithdrawalAmount",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "proxyAdminOwner",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "WITHDRAWAL_NETWORK",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "RECIPIENT",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setWithdrawalNetwork",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "_newWithdrawalNetwork",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "initialize",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "_recipient",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      },
+      {
+        "name": "_minWithdrawalAmount",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_withdrawalNetwork",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "minWithdrawalAmount",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "recipient",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "withdrawalNetwork",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "totalProcessed",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "event",
+    "name": "Initialized",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": [
+      {
+        "name": "version",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": null
+  },
+  {
+    "type": "event",
+    "name": "MinWithdrawalAmountUpdated",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": [
+      {
+        "name": "oldWithdrawalAmount",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "newWithdrawalAmount",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": null
+  },
+  {
+    "type": "event",
+    "name": "RecipientUpdated",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": [
+      {
+        "name": "oldRecipient",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      },
+      {
+        "name": "newRecipient",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ],
+    "outputs": null
+  },
+  {
+    "type": "event",
+    "name": "Withdrawal",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": [
+      {
+        "name": "value",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "to",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      },
+      {
+        "name": "from",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      },
+      {
+        "name": "withdrawalNetwork",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": null
+  },
+  {
+    "type": "event",
+    "name": "WithdrawalNetworkUpdated",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": [
+      {
+        "name": "oldWithdrawalNetwork",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "newWithdrawalNetwork",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": null
+  }
+]

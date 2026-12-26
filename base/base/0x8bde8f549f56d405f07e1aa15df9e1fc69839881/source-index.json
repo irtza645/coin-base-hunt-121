@@ -1,0 +1,22 @@
+[
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/L2/L1Block.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/L2/L1Block.sol",
+    "sha256": "42ef255f0f45cb8f0d662419bc667d2676d796d4b8297bbdf9d751fffc38ef11"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Constants.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  }
+]

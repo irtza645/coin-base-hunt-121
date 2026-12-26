@@ -1,0 +1,177 @@
+[
+  {
+    "type": "constructor",
+    "inputs": [
+      {
+        "name": "teeProverRegistry",
+        "type": "address",
+        "internalType": "contract TEEProverRegistry"
+      },
+      {
+        "name": "anchorStateRegistry",
+        "type": "address",
+        "internalType": "contract IAnchorStateRegistry"
+      }
+    ],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "ImageIdMismatch",
+    "type": "error",
+    "inputs": [
+      {
+        "name": "signerImageHash",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      },
+      {
+        "name": "claimedImageId",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      }
+    ]
+  },
+  {
+    "name": "InvalidProofFormat",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "InvalidProposer",
+    "type": "error",
+    "inputs": [
+      {
+        "name": "proposer",
+        "type": "address",
+        "internalType": "address"
+      }
+    ]
+  },
+  {
+    "name": "InvalidSignature",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "InvalidSigner",
+    "type": "error",
+    "inputs": [
+      {
+        "name": "signer",
+        "type": "address",
+        "internalType": "address"
+      }
+    ]
+  },
+  {
+    "name": "NotProperGame",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "Nullified",
+    "type": "error",
+    "inputs": []
+  },
+  {
+    "name": "VerifierNullified",
+    "type": "event",
+    "inputs": [
+      {
+        "name": "game",
+        "type": "address",
+        "indexed": false,
+        "internalType": "contract IDisputeGame"
+      }
+    ],
+    "anonymous": false
+  },
+  {
+    "name": "ANCHOR_STATE_REGISTRY",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract IAnchorStateRegistry"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "TEE_PROVER_REGISTRY",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "address",
+        "internalType": "contract TEEProverRegistry"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "nullified",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "nullify",
+    "type": "function",
+    "inputs": [],
+    "outputs": [],
+    "stateMutability": "nonpayable"
+  },
+  {
+    "name": "verify",
+    "type": "function",
+    "inputs": [
+      {
+        "name": "proofBytes",
+        "type": "bytes",
+        "internalType": "bytes"
+      },
+      {
+        "name": "imageId",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      },
+      {
+        "name": "journal",
+        "type": "bytes32",
+        "internalType": "bytes32"
+      }
+    ],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bool",
+        "internalType": "bool"
+      }
+    ],
+    "stateMutability": "view"
+  },
+  {
+    "name": "version",
+    "type": "function",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "internalType": "string"
+      }
+    ],
+    "stateMutability": "pure"
+  }
+]

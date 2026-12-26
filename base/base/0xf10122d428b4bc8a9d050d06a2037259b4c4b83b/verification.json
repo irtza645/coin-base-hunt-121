@@ -1,0 +1,69 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0xF10122D428B4bc8A9d050D06a2037259b4c4B83B",
+  "label": "OptimismMintableERC20Factory",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0xf10122d428b4bc8a9d050d06a2037259b4c4b83b",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xF10122D428B4bc8A9d050D06a2037259b4c4B83B?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:13.401687+00:00",
+  "matchId": "1447249",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2026-06-24T02:58:43Z",
+  "deployment": {
+    "transactionHash": "0xd267280e459e3323d71da55c3f98543c5bc0c4a568de7e7233a7b709310797b8",
+    "blockNumber": "13847200",
+    "transactionIndex": "61",
+    "deployer": "0xfd896Bf5Eba7E1B9843B91ef6182DE16B547273B"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@base-contracts/=lib/base-contracts/",
+        ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+        ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":@rari-capital/solmate/=lib/solmate/",
+        ":base-contracts/=lib/base-contracts/src/",
+        ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+        ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+        ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":openzeppelin/=lib/openzeppelin-contracts/contracts/",
+        ":optimism/=lib/optimism/packages/contracts-bedrock/src/",
+        ":solady/=lib/solady/src/",
+        ":solmate/=lib/solmate/src/",
+        ":src/universal/=lib/optimism/packages/contracts-bedrock/src/universal/"
+      ]
+    },
+    "name": "ERC20Factory",
+    "fullyQualifiedName": "src/ERC20Factory.sol:ERC20Factory"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 12,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "a1c1404622dcedcad9066ee83a1a038ba8c2764c2c1a6de5de8fbe1076e3e183"
+}

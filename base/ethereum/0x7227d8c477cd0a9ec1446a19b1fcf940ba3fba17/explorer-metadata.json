@@ -1,0 +1,13 @@
+{
+  "ContractName": "CertManager",
+  "CompilerVersion": "v0.8.26+commit.8a97fa7a",
+  "OptimizationUsed": "1",
+  "Runs": "10000",
+  "ConstructorArguments": "0x000000000000000000000000e0aa6868e14300355001130c6dc29f2f4467d86c0000000000000000000000009855054731540a48b28990b63dcf4f33d8ae46a1000000000000000000000000d87488dbb5b6f47cc6c15dd95bb60c83d3031b04",
+  "EVMVersion": "cancun",
+  "Library": "",
+  "LicenseType": "",
+  "Proxy": "0",
+  "Implementation": "",
+  "SwarmSource": ""
+}

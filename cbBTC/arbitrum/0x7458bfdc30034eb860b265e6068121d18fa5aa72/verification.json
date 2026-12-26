@@ -1,0 +1,60 @@
+{
+  "product": "cbBTC",
+  "network": "arbitrum",
+  "chainId": 42161,
+  "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+  "label": "FiatTokenV2_1",
+  "role": "implementation",
+  "parentAddress": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+  "directory": "cbBTC/arbitrum/0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/42161/0x7458bfDC30034EB860B265E6068121D18Fa5Aa72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:21.463714+00:00",
+  "matchId": "32430001",
+  "match": "exact_match",
+  "creationMatch": null,
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2026-06-18T08:28:04Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.6.12+commit.27d51765",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs",
+        "useLiteralContent": false
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 200,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": [
+        "@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+        "@openzeppelin/=lib/openzeppelin-contracts/",
+        "@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+        "openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+        "stablecoin-evm/=lib/stablecoin-evm/"
+      ]
+    },
+    "name": "FiatTokenV2_1",
+    "fullyQualifiedName": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol:FiatTokenV2_1"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 19,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "51a7f33e717adf0b96545b7a5cd2b7821d131160f2467b5326f036542b80e3d8"
+}

@@ -1,0 +1,74 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x909f6cf47ed12f010A796527f562bFc26C7F4E72",
+  "label": "AnchorStateRegistryProxy",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x909f6cf47ed12f010a796527f562bfc26c7f4e72",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x909f6cf47ed12f010A796527f562bFc26C7F4E72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:26.127022+00:00",
+  "matchId": "46828344",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-08-26T13:15:46Z",
+  "deployment": {
+    "transactionHash": "0x98ef4f3ecc10996b184385bd4ca5b877dce0a3b527d88f4ee0cfe296cf004a38",
+    "blockNumber": "23527741",
+    "transactionIndex": "299",
+    "deployer": "0x1841CB3C2ce6870D0417844C817849da64E6e937"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "none"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@cwia/=lib/clones-with-immutable-args/src/",
+        ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+        ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+        ":@rari-capital/solmate/=lib/solmate/",
+        ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+        ":@solady/=lib/lib-keccak/lib/solady/src/",
+        ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+        ":ds-test/=lib/forge-std/lib/ds-test/src/",
+        ":forge-std/=lib/forge-std/src/",
+        ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+        ":lib-keccak/=lib/lib-keccak/contracts/",
+        ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        ":safe-contracts/=lib/safe-contracts/contracts/",
+        ":solady/=lib/solady/src/",
+        ":solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "Proxy",
+    "fullyQualifiedName": "src/universal/Proxy.sol:Proxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "EIP1967Proxy",
+    "implementations": [
+      {
+        "address": "0x4483F964F6711Cb55f633820ED174E780369b99D",
+        "name": "AnchorStateRegistry"
+      }
+    ]
+  },
+  "sourcesArchived": 16,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "7bf5e4d4c05fa1d0f11385b702a62327222cac45656bc19e932066bf545cd2f4"
+}

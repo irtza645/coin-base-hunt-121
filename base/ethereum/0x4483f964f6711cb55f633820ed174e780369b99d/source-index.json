@@ -1,0 +1,152 @@
+[
+  {
+    "compilerPath": "lib/contracts/src/dispute/AnchorStateRegistry.sol",
+    "archivePath": "sources/lib/contracts/src/dispute/AnchorStateRegistry.sol",
+    "sha256": "4dfc2da18ea876eb02868d5174bbc5627a808509fdcb621860918bbb37b288b7"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "6166f84ded782b5c1f471fc4aed9ee3d1fb74f55ec79e920f50510392e235eaa"
+  },
+  {
+    "compilerPath": "lib/contracts/src/L1/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/lib/contracts/src/L1/ProxyAdminOwnedBase.sol",
+    "sha256": "1cd103e70adfe34b05eafedfa2f8669f98f9cb109cccaea5ed0161f2445de24f"
+  },
+  {
+    "compilerPath": "lib/contracts/src/universal/ReinitializableBase.sol",
+    "archivePath": "sources/lib/contracts/src/universal/ReinitializableBase.sol",
+    "sha256": "0bf64aa25763b7de2f3f2c5cae042f95c8ce5105502d44ef97b797bb75db105a"
+  },
+  {
+    "compilerPath": "lib/contracts/src/dispute/lib/Types.sol",
+    "archivePath": "sources/lib/contracts/src/dispute/lib/Types.sol",
+    "sha256": "c15bdf2133117a71014bde41a413d2dd3f0cc8a6eb0494cb19cf798cb17c59c3"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IFaultDisputeGame.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IFaultDisputeGame.sol",
+    "sha256": "c320bd156519d10aabb8d48d48cf2d80f443d7ae223c3d1f44785f1735bbca7a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IDisputeGame.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IDisputeGame.sol",
+    "sha256": "ef126a26009a1ba1623cbbae36d451667cef0d1ab7eb91410c84802639a43899"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IDisputeGameFactory.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IDisputeGameFactory.sol",
+    "sha256": "1b962f945573eab58937468884a44e92a9569b06304f8e7c7868d94d753a6734"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Storage.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Constants.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "lib/contracts/src/dispute/lib/LibUDT.sol",
+    "archivePath": "sources/lib/contracts/src/dispute/lib/LibUDT.sol",
+    "sha256": "f9909d7d4c5232c815b830931514dad3324a92eea6187ae3d6a71690448fd42a"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IDelayedWETH.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IDelayedWETH.sol",
+    "sha256": "b0d17a71051ae4fa78af62ac2ba9a7a5df2146e618b5498ad0a34e42654648ed"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IAnchorStateRegistry.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IAnchorStateRegistry.sol",
+    "sha256": "d843e4bae9a8abada7632d1c7627418675b51bdc3aa6ed3c71eb8c33a27b47ab"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IBigStepper.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IBigStepper.sol",
+    "sha256": "557266ed135551c49d69934ad4d345d1bafff301a3df86f48b6dff1853b040a0"
+  },
+  {
+    "compilerPath": "lib/contracts/src/libraries/Types.sol",
+    "archivePath": "sources/lib/contracts/src/libraries/Types.sol",
+    "sha256": "100f2f7f3183837fe114f26b24c41fc8c50786d274699bd1330796fc97e93bd9"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/dispute/IInitializable.sol",
+    "archivePath": "sources/lib/contracts/interfaces/dispute/IInitializable.sol",
+    "sha256": "0d19fb1d995fc4f9b12991b2faff33be330a5b2b014c4b208e9a9a6bc81bbbbc"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/IReinitializableBase.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/IReinitializableBase.sol",
+    "sha256": "f0cba9cf3d6a10047dc99daeeb8da902d29cb74d44e89dd1b573c9d4e42c4094"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/lib/contracts/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  },
+  {
+    "compilerPath": "lib/contracts/src/dispute/lib/LibPosition.sol",
+    "archivePath": "sources/lib/contracts/src/dispute/lib/LibPosition.sol",
+    "sha256": "fe437460abc8140e574b8f9501147da143ff18c7f10ed75122b8bc9ceee31dd0"
+  },
+  {
+    "compilerPath": "lib/contracts/interfaces/cannon/IPreimageOracle.sol",
+    "archivePath": "sources/lib/contracts/interfaces/cannon/IPreimageOracle.sol",
+    "sha256": "43250cec7f47e97be91b2aec8bb9053e5af4c33dfdf621e4e3abb8c2e5523a28"
+  },
+  {
+    "compilerPath": "lib/lib-keccak/contracts/lib/LibKeccak.sol",
+    "archivePath": "sources/lib/lib-keccak/contracts/lib/LibKeccak.sol",
+    "sha256": "78e5431946434b86376244fa4abaccaf93cb477b891a4cf9511f5887674e8cf2"
+  },
+  {
+    "compilerPath": "lib/contracts/src/cannon/libraries/CannonTypes.sol",
+    "archivePath": "sources/lib/contracts/src/cannon/libraries/CannonTypes.sol",
+    "sha256": "f253d1b19016099b73522a473e4804d0ef0ad8babc706d61b13ca4d78a2057b9"
+  }
+]

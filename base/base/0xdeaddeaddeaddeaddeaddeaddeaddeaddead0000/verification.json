@@ -1,0 +1,19 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000",
+  "label": "LegacyERC20ETH",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/base/0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:20.865833+00:00",
+  "status": "source_unavailable",
+  "error": "HTTP Error 404: Not Found",
+  "alternativeProviderErrors": {
+    "Blockscout": "HTTP Error 403: Forbidden",
+    "Tenderly": "HTTP Error 404: Not Found"
+  }
+}

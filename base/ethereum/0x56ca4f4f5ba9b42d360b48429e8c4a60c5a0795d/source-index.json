@@ -1,0 +1,137 @@
+[
+  {
+    "compilerPath": "src/L1/SystemConfig.sol",
+    "archivePath": "sources/src/L1/SystemConfig.sol",
+    "sha256": "f2f31c851134cedf0f18ff3f3062865bae067deae3c1fc1978e49dfa8d18a168"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+    "sha256": "da66c17044345dc892d85bd7ddc9745d25df0b3dacfba8f84eb87c60d6e40fe3"
+  },
+  {
+    "compilerPath": "src/universal/ReinitializableBase.sol",
+    "archivePath": "sources/src/universal/ReinitializableBase.sol",
+    "sha256": "0bf64aa25763b7de2f3f2c5cae042f95c8ce5105502d44ef97b797bb75db105a"
+  },
+  {
+    "compilerPath": "src/universal/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/src/universal/ProxyAdminOwnedBase.sol",
+    "sha256": "1cd103e70adfe34b05eafedfa2f8669f98f9cb109cccaea5ed0161f2445de24f"
+  },
+  {
+    "compilerPath": "src/libraries/Storage.sol",
+    "archivePath": "sources/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "src/libraries/Features.sol",
+    "archivePath": "sources/src/libraries/Features.sol",
+    "sha256": "b0774e1ea9c237d1319a34a10e2583b4ad51e937abd91be8856b84c7f1c1484d"
+  },
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "interfaces/L1/IOptimismPortal2.sol",
+    "archivePath": "sources/interfaces/L1/IOptimismPortal2.sol",
+    "sha256": "47f69ad7f180be0aa8acb6d2bcedaa5e040154a481184901130e61ec27730d28"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "src/libraries/Types.sol",
+    "archivePath": "sources/src/libraries/Types.sol",
+    "sha256": "100f2f7f3183837fe114f26b24c41fc8c50786d274699bd1330796fc97e93bd9"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/LibUDT.sol",
+    "archivePath": "sources/src/libraries/bridge/LibUDT.sol",
+    "sha256": "85ceabfb7af9f5b920e76fe4cb8428785791718c3951b9c471b8c4c62c07e526"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGame.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGame.sol",
+    "sha256": "c75ac70c4f2505db3088927cf64d364fa9de35e226c164200ebd52d888d5f779"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IDisputeGameFactory.sol",
+    "sha256": "a7df3aec1a640ff77187d8459b678e98c82322280dfd5fddb3ab75333ce06d29"
+  },
+  {
+    "compilerPath": "interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IAnchorStateRegistry.sol",
+    "sha256": "b6ebe71d5b8bd27fc64b3487bef4893c2cf396b6eca6f40c383c5b7b64416095"
+  },
+  {
+    "compilerPath": "interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca"
+  },
+  {
+    "compilerPath": "interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  },
+  {
+    "compilerPath": "interfaces/L1/proofs/IInitializable.sol",
+    "archivePath": "sources/interfaces/L1/proofs/IInitializable.sol",
+    "sha256": "0d19fb1d995fc4f9b12991b2faff33be330a5b2b014c4b208e9a9a6bc81bbbbc"
+  },
+  {
+    "compilerPath": "src/libraries/bridge/Types.sol",
+    "archivePath": "sources/src/libraries/bridge/Types.sol",
+    "sha256": "4eb797c1d00d7422809ff0c1805c9fa8a4482090e58fa7d877880fe3117614e2"
+  },
+  {
+    "compilerPath": "interfaces/universal/IReinitializableBase.sol",
+    "archivePath": "sources/interfaces/universal/IReinitializableBase.sol",
+    "sha256": "f0cba9cf3d6a10047dc99daeeb8da902d29cb74d44e89dd1b573c9d4e42c4094"
+  }
+]

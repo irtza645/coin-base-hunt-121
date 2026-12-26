@@ -1,0 +1,63 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x1d8728CabC8BC022005dd08D02a749B8a32Af440",
+  "label": "TEEProverRegistry",
+  "role": "implementation",
+  "parentAddress": "0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA",
+  "directory": "base/ethereum/0x1d8728cabc8bc022005dd08d02a749b8a32af440",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1d8728CabC8BC022005dd08D02a749B8a32Af440?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:17.506807+00:00",
+  "matchId": "52090618",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-09-25T02:30:04Z",
+  "deployment": {
+    "transactionHash": "0xd063cb43ea0f95b3af10a585bb9169a82e3654ed7df6acf74a733460d41923b3",
+    "blockNumber": "26048287",
+    "transactionIndex": "101",
+    "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "ds-test/=lib/solmate/lib/ds-test/src/",
+        "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+        "forge-std/=lib/nitro-validator/lib/forge-std/src/",
+        "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+        "nitro-validator/=lib/nitro-validator/",
+        "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+        "solady/=lib/solady/",
+        "solmate/=lib/solmate/src/"
+      ]
+    },
+    "name": "TEEProverRegistry",
+    "fullyQualifiedName": "src/L1/proofs/tee/TEEProverRegistry.sol:TEEProverRegistry"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 24,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "88f854ffad55fdbfdfc5ae18e5a18cdc474522851204fcca8edf8ef4163406ef"
+}

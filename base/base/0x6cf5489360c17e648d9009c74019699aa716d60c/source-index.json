@@ -1,0 +1,102 @@
+[
+  {
+    "compilerPath": "../../lib/contracts/src/L2/L2ERC721Bridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/L2/L2ERC721Bridge.sol",
+    "sha256": "4ccd49b74c3e7af210d6e5b6076322c47dc442b0df34f45056069d1ce7c62916"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/universal/ERC721Bridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/universal/ERC721Bridge.sol",
+    "sha256": "fce4f750a79ee52efad78ecfdf13131c44e04fac32ac87f4bcc70c6d25fd4cb4"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "sha256": "267e8d6a7788d50fbb80a5f7f048f365b9d71772ea5e7d6eeb2b09aa6ae62ea5"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Predeploys.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Predeploys.sol",
+    "sha256": "d6fb0933b8303359217889325fb706505235c2d1208882546e8d1d86eaf4f847"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/IL1ERC721Bridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/IL1ERC721Bridge.sol",
+    "sha256": "8b072cdb27cf1bfc96b4013064c52571cc534e07f9262f236bd61a4c4b37169b"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L2/IOptimismMintableERC721.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L2/IOptimismMintableERC721.sol",
+    "sha256": "09dad54560d0d754594cb0baf8ef145a59ddec98d5baf6d955180a8ec58785a8"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ICrossDomainMessenger.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ICrossDomainMessenger.sol",
+    "sha256": "638e336709abf0f7c360bc9f5cc790afe1f862926f88489d0001c1d4d9dc24ad"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/EOA.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/EOA.sol",
+    "sha256": "61bbd7e688abb4894cbe2ff99ae972e17eb9f29ae023f9ee30559236db5be842"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IERC721Bridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IERC721Bridge.sol",
+    "sha256": "ccbb9a58da396e98d671b51ad0d207710b4202187f4b3a155fc1b1425458f145"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/ISystemConfig.sol",
+    "sha256": "f21d53dafef823cfbadd1d7f698b242f0e4c9b7fab5148e09ab6a598062d3ce1"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/ISuperchainConfig.sol",
+    "sha256": "a81ad852812975d9280ed54df535ddd3b0862e00b4a53e6db0cc8a8e8fb7b541"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol",
+    "sha256": "3d862e717aca83b47daf8f75c4fe60ae3bb47e7e4ded595460a678a05419406e"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

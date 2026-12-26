@@ -1,0 +1,56 @@
+{
+  "product": "cbETH",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+  "label": "cbETH",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "cbETH/ethereum/0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xBe9895146f7AF43049ca1c1AE358B0541Ea49704?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:50.685474+00:00",
+  "matchId": "316890",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T11:10:22Z",
+  "deployment": {
+    "transactionHash": "0xca367fd4a96737c90cf119dd898038d403637b9bbd47256d4ed37d266078f52d",
+    "blockNumber": "14133762",
+    "transactionIndex": "267",
+    "deployer": "0xdf95DC8971217ce0b345B31D8A4B9Cc13D6825c9"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.6.12+commit.27d51765",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 1000000,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": []
+    },
+    "name": "FiatTokenProxy",
+    "fullyQualifiedName": "centre-tokens/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "ZeppelinOSProxy",
+    "implementations": [
+      {
+        "address": "0x31724cA0C982A31fbb5C57f4217AB585271fc9a5",
+        "name": "StakedTokenV1"
+      }
+    ]
+  },
+  "sourcesArchived": 5,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "d8b2acd40edc397c10c03b290e47d5f47ba66eb4406a4d79f7087c2ff97c5e46"
+}

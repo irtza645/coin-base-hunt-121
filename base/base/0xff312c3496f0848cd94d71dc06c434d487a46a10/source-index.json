@@ -1,0 +1,132 @@
+[
+  {
+    "compilerPath": "../../lib/contracts/src/L2/L2StandardBridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/L2/L2StandardBridge.sol",
+    "sha256": "7c24b9e515c85a801305e7be8c6284bdb4b16c3e65bbcd265eec8fbe1f076ef9"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/universal/StandardBridge.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/universal/StandardBridge.sol",
+    "sha256": "9c1d5c06822547ebfa31e48683dac9db20cb62f5f6c31a2f71ad36e0746e274e"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Predeploys.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Predeploys.sol",
+    "sha256": "d6fb0933b8303359217889325fb706505235c2d1208882546e8d1d86eaf4f847"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ICrossDomainMessenger.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ICrossDomainMessenger.sol",
+    "sha256": "638e336709abf0f7c360bc9f5cc790afe1f862926f88489d0001c1d4d9dc24ad"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/universal/OptimismMintableERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/universal/OptimismMintableERC20.sol",
+    "sha256": "62a943236533894bdf8eb914ed9725802570039ee438f1ce2e82cdf0ab54c88f"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "sha256": "267e8d6a7788d50fbb80a5f7f048f365b9d71772ea5e7d6eeb2b09aa6ae62ea5"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+    "sha256": "fa36a21bd954262006d806b988e4495562e7b50420775e2aa0deecb596fd1902"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/SafeCall.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/SafeCall.sol",
+    "sha256": "2a7723445a2bddc259f5d27f4227bf31500335ef351d6433a209e91b402c6982"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/EOA.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/EOA.sol",
+    "sha256": "61bbd7e688abb4894cbe2ff99ae972e17eb9f29ae023f9ee30559236db5be842"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IOptimismMintableERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IOptimismMintableERC20.sol",
+    "sha256": "30175250c0591d9584924e1dcfb2b7b5f1eab15d46fbe0cdf11973b7c7171e0a"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/legacy/ILegacyMintableERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/legacy/ILegacyMintableERC20.sol",
+    "sha256": "4c8af626d2f3aff35907c22fe1c3bd67090141757dfd19f98644091087fca9b3"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "sha256": "5031430cc2613c32736d598037d3075985a2a09e61592a013dbd09a5bc2041b8"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-ERC20Permit.sol",
+    "sha256": "d070a08919d4a38aa08043c687d1fe1522098b212d2e185aedf2f37275b64087"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Preinstalls.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Preinstalls.sol",
+    "sha256": "832c8a40b76fe8135a1d5b0fcce0b066c848877a4aa22af6d69fb687b4990a22"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "sha256": "3e7aa0e0f69eec8f097ad664d525e7b3f0a3fda8dcdd97de5433ddb131db86ef"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol",
+    "sha256": "fc0e6c5d7184bd03b8deae6ca9a48a1eaaecf9f5e4703611aabfb63401e6d43f"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+    "sha256": "4e45d53327d561848fbcf381262ec5c0ac91b2f1f06432210bf76db55279d945"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/Counters.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/Counters.sol",
+    "sha256": "2fdcb1343e5621385b62e57b5c7775607c272122b6f2dc77da8f84828aa40cd0"
+  },
+  {
+    "compilerPath": "../../lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "sha256": "34127ad0054df5963b0fd694c1b313d17e9114a2f426b85526d6d976210298ab"
+  }
+]

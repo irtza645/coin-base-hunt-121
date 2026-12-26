@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x7227d8C477CD0A9EC1446A19b1FCf940Ba3Fba17",
+  "label": "CertManager",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x7227d8c477cd0a9ec1446a19b1fcf940ba3fba17",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x7227d8C477CD0A9EC1446A19b1FCf940Ba3Fba17",
+  "retrievedAt": "2026-12-26T09:58:34.302788+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 6,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "b1ac1ba44b38acb7fb154ceb7306fb027d853b7de8af842de9e3f14373d0e289",
+  "proxyResolution": {
+    "isProxy": false,
+    "implementations": []
+  },
+  "contractName": "CertManager",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

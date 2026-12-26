@@ -1,0 +1,61 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x5005aBa3DFf7C940fcc1e48DccCAD611a80eEB85",
+  "label": "RiscZeroSetVerifier",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x5005aba3dff7c940fcc1e48dcccad611a80eeb85",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x5005aBa3DFf7C940fcc1e48DccCAD611a80eEB85?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:40.607309+00:00",
+  "matchId": "46827728",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-08-26T12:31:34Z",
+  "deployment": {
+    "transactionHash": "0x1af653607002b991bd14c82ba363f7b8ae295f75dd27aaa5008aa8a31723548f",
+    "blockNumber": "23277627",
+    "transactionIndex": "130",
+    "deployer": "0xC450a7c66f97202605c1B46ED0735DbE49c8F4fB"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.26+commit.8a97fa7a",
+    "compilerSettings": {
+      "viaIR": true,
+      "metadata": {
+        "appendCBOR": true,
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 10000,
+        "enabled": true
+      },
+      "evmVersion": "cancun",
+      "remappings": [
+        "forge-std/=../lib/forge-std/src/",
+        "openzeppelin/=../lib/openzeppelin-contracts/",
+        "@openzeppelin/contracts/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/contracts/",
+        "ds-test/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+        "erc4626-tests/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/erc4626-tests/",
+        "halmos-cheatcodes/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+        "openzeppelin-contracts/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/contracts/"
+      ]
+    },
+    "name": "RiscZeroSetVerifier",
+    "fullyQualifiedName": "src/RiscZeroSetVerifier.sol:RiscZeroSetVerifier"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 6,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "9d9aa8acf0359cd36a1ee542dfa9a369339267da09a3eb718c280e139c190be8"
+}

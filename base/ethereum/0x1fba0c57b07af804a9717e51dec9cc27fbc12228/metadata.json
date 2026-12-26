@@ -1,0 +1,652 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [
+          {
+            "internalType": "contract TEEProverRegistry",
+            "name": "teeProverRegistry",
+            "type": "address"
+          },
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "anchorStateRegistry",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "signerImageHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "claimedImageId",
+            "type": "bytes32"
+          }
+        ],
+        "name": "ImageIdMismatch",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidProofFormat",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "proposer",
+            "type": "address"
+          }
+        ],
+        "name": "InvalidProposer",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidSignature",
+        "type": "error"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "signer",
+            "type": "address"
+          }
+        ],
+        "name": "InvalidSigner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NotProperGame",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "Nullified",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "contract IDisputeGame",
+            "name": "game",
+            "type": "address"
+          }
+        ],
+        "name": "VerifierNullified",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "ANCHOR_STATE_REGISTRY",
+        "outputs": [
+          {
+            "internalType": "contract IAnchorStateRegistry",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "TEE_PROVER_REGISTRY",
+        "outputs": [
+          {
+            "internalType": "contract TEEProverRegistry",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "nullified",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "nullify",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes",
+            "name": "proofBytes",
+            "type": "bytes"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "imageId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "journal",
+            "type": "bytes32"
+          }
+        ],
+        "name": "verify",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "details": "This contract is designed to be used as the TEE_VERIFIER in the AggregateVerifier.      It verifies that proofs are signed by enclave addresses registered in TEEProverRegistry      via AWS Nitro attestation. PCR0 (enclave image hash) enforcement is handled by      AggregateVerifier, which bakes TEE_IMAGE_HASH into the journal that the enclave signs.      The contract is intentionally stateless - all state related to output proposals and      L1 origin verification is managed by the calling contract (e.g., AggregateVerifier).",
+      "kind": "dev",
+      "methods": {
+        "constructor": {
+          "params": {
+            "teeProverRegistry": "The TEEProverRegistry contract address."
+          }
+        },
+        "nullify()": {
+          "details": "Should only occur if a soundness issue is found.Should only be callable by a registered, respected, not blacklisted, not retired dispute game."
+        },
+        "verify(bytes,bytes32,bytes32)": {
+          "params": {
+            "imageId": "The claimed TEE image hash (from the calling AggregateVerifier's TEE_IMAGE_HASH).        Validated against the signer's registered image hash to prevent cross-game-type attacks.",
+            "journal": "The keccak256 hash of the proof's public inputs.",
+            "proofBytes": "The proof: proposer(20) + signature(65) = 85 bytes."
+          },
+          "returns": {
+            "_0": "valid Whether the proof is valid."
+          }
+        },
+        "version()": {
+          "custom:semver": "0.2.0"
+        }
+      },
+      "stateVariables": {
+        "TEE_PROVER_REGISTRY": {
+          "details": "Signers are registered via AWS Nitro attestation in TEEProverRegistry."
+        }
+      },
+      "title": "TEEVerifier",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "ImageIdMismatch(bytes32,bytes32)": [
+          {
+            "notice": "Thrown when the signer's registered image hash does not match the claimed imageId."
+          }
+        ],
+        "InvalidProofFormat()": [
+          {
+            "notice": "Thrown when the proof format is invalid."
+          }
+        ],
+        "InvalidProposer(address)": [
+          {
+            "notice": "Thrown when the proposer is not a valid registered proposer."
+          }
+        ],
+        "InvalidSignature()": [
+          {
+            "notice": "Thrown when the signature format is invalid."
+          }
+        ],
+        "InvalidSigner(address)": [
+          {
+            "notice": "Thrown when the recovered signer is not a valid registered signer."
+          }
+        ],
+        "NotProperGame()": [
+          {
+            "notice": "Thrown when the caller trying to nullify is not a proper dispute game."
+          }
+        ],
+        "Nullified()": [
+          {
+            "notice": "Thrown when the verifier has been nullified."
+          }
+        ]
+      },
+      "events": {
+        "VerifierNullified(address)": {
+          "notice": "Emitted when the verifier is nullified."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "ANCHOR_STATE_REGISTRY()": {
+          "notice": "The anchor state registry."
+        },
+        "TEE_PROVER_REGISTRY()": {
+          "notice": "The TEEProverRegistry contract that manages valid TEE signers."
+        },
+        "constructor": {
+          "notice": "Constructs the TEEVerifier contract."
+        },
+        "nullified()": {
+          "notice": "Whether this verifier has been nullified."
+        },
+        "nullify()": {
+          "notice": "Nullifies the verifier to prevent further proof verification."
+        },
+        "verify(bytes,bytes32,bytes32)": {
+          "notice": "Verifies a TEE proof for a state transition."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "Stateless TEE proof verifier that validates signatures against registered signers.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "lib/contracts/src/multiproof/tee/TEEVerifier.sol": "TEEVerifier"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "ipfs"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 200
+    },
+    "remappings": [
+      ":@base-contracts/=lib/contracts/",
+      ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+      ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+      ":contracts/=lib/contracts/src/",
+      ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+      ":interfaces/L1/=lib/contracts/interfaces/L1/",
+      ":interfaces/cannon/=lib/contracts/interfaces/cannon/",
+      ":interfaces/dispute/=lib/contracts/interfaces/dispute/",
+      ":interfaces/legacy/=lib/contracts/interfaces/legacy/",
+      ":interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+      ":interfaces/universal/=lib/contracts/interfaces/universal/",
+      ":kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":lib/op-enclave/=lib/op-enclave/",
+      ":nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+      ":op-enclave/=lib/op-enclave/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+      ":optimism/=lib/op-enclave/contracts/lib/optimism/",
+      ":prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+      ":risc0-ethereum/=lib/risc0-ethereum/",
+      ":safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/src/",
+      ":solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+      ":solmate/=lib/solmate/src/",
+      ":sp1-contracts/=lib/sp1-contracts/contracts/",
+      ":src/L1/=lib/contracts/src/L1/",
+      ":src/cannon/=lib/contracts/src/cannon/",
+      ":src/dispute/=lib/contracts/src/dispute/",
+      ":src/libraries/=lib/contracts/src/libraries/",
+      ":src/multiproof/=lib/contracts/src/multiproof/",
+      ":src/universal/=lib/contracts/src/universal/",
+      ":src/vendor/=lib/contracts/src/vendor/"
+    ]
+  },
+  "sources": {
+    "lib/contracts/interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "lib/contracts/interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "lib/contracts/interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "lib/contracts/interfaces/cannon/IPreimageOracle.sol": {
+      "keccak256": "0xf7b23e14d2535838d1aec7045a6108ee3cec4466c560b51b6c908d127659d04b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://76df8a9b590954e1545e2982371e0bbfb44eaba6d9594042c9b33c5bcc0fb542",
+        "dweb:/ipfs/QmRSGxLhtE4E5iBz9VTpGwp6Mx8sCoJsLeCpUoZLXn4iZD"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IAnchorStateRegistry.sol": {
+      "keccak256": "0xf4c757b8d5570eca14a4aaa07076fc588543aed664493f8e6a98ca2b7b97251c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://31af29de71ee38109f6209b7a3faa0edcbfe7bda0ca9b4deee40cf5e0dc7106a",
+        "dweb:/ipfs/QmUnK9yybf4c91tU19j3xwNbSGKgdYTumdYzGkNeTxXZ5Q"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IBigStepper.sol": {
+      "keccak256": "0x964484788dd7a743086304e6adbf3ba19b385fa3eb093a3f50e1bf27acd7c9e6",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6678bba70ac198c6539a0631ded3cba28660b16d17d2d69e24b00ca4984f3e5a",
+        "dweb:/ipfs/QmVe9uoNULuU2m5hZgHvYSz62Gx6FbakK9VhSKiWZfaynm"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDelayedWETH.sol": {
+      "keccak256": "0x65e07fab7da61403d4515245f91587dae39afc307f8f6228f10f75697c300d94",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://677e1a4925e8d6a58174e9f8e776dda2da2c6f3d2551d5b4211ae63e0023397d",
+        "dweb:/ipfs/QmYFnWzhQYEbquCx317BSqxa6pDX4GhpG7H11MkPAgiFLn"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDisputeGame.sol": {
+      "keccak256": "0xdd98e07b551070bf22d71371da1cbf91031d5b057bec59a7b60e54a45c80adf9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://77faad830f1d7565ea8159ff56f3e91e8107f934bbd01261c815d5e9cf676893",
+        "dweb:/ipfs/QmcGuNfLUovqUfPHKTdjQRXbxEZ6DqFMgEP69mLMojDmRT"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IDisputeGameFactory.sol": {
+      "keccak256": "0x25ac49d2ae5983ee1fe24fae0e6e116b3d4204a1de9058e370ad4364b438b8c1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://525de5ce179bc5fb557b78ea40ea46cc2d7b73d4ad2ec1043f7685e17cd5cb49",
+        "dweb:/ipfs/QmQZEMszB4EiB4C1nfopt73zzjwca6aM6zMdWgGgx87vNA"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IFaultDisputeGame.sol": {
+      "keccak256": "0x236f2be56e98c60f28fed0a46899c99be9db19476ee11e70369b017991f36c44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://72220522408a510e1f6eced904f1c5ba44c4074bf7e4e719bf2677cfdb3efbb7",
+        "dweb:/ipfs/QmXFW9XHGdrBvBhZk4iH9FS2KGPShrPKviwuxkPE2BifKJ"
+      ]
+    },
+    "lib/contracts/interfaces/dispute/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "lib/contracts/interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "lib/contracts/interfaces/multiproof/IVerifier.sol": {
+      "keccak256": "0xa8f60c109ee72bfdbc30e3c4695ac9e0e985ebe58a0159bc4826196d5a8b7067",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a79bd84cbec374b39344baa56a65734d59c1d2e0c4aa3cf6252b3f5c627394a5",
+        "dweb:/ipfs/QmfGnw53fx5ddRjSeoEPKkiaVP5TH85EppXF8NxJ7uS6ox"
+      ]
+    },
+    "lib/contracts/interfaces/multiproof/tee/INitroEnclaveVerifier.sol": {
+      "keccak256": "0x84f622a94f5487860a940d8843e3ffa1f121e5941737d2ca4de58925b92b3478",
+      "license": "Apache2.0",
+      "urls": [
+        "bzz-raw://2fb1d49bf0c36821b0527dcb376852c97ad7d1a140553f238dec0a00465d0377",
+        "dweb:/ipfs/QmRMwYhRqXZC4kDeGsdEnTAtHN2cHPSQET2WjSg3BFaiH6"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "lib/contracts/interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "lib/contracts/interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/contracts/src/cannon/libraries/CannonTypes.sol": {
+      "keccak256": "0xf864c59d000f07348ce96deda4984af3d4837b4d3b888fb9cc87b853a7a1e0b8",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0cb474944f93f64bf007485681b48741d12dbd5438a13d502e94e40bfaf47611",
+        "dweb:/ipfs/QmeuYjM4JzvseLJhQCcw7xUn9y571MvomMAAPLPReH6vYu"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/LibPosition.sol": {
+      "keccak256": "0x878dcaca2d0b2fb6cacdb0154eba3fd3e916402c4dc53176f5494fcdd14b89a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7f8a1544f4c4fb5df3dcf9623699d6c00c7b8d46361e9acf5e6ce38b97dccf2d",
+        "dweb:/ipfs/QmXnoC8MAJGeSEpVs1sF4J62Bzz1smxXkf8cDC8Zqp438w"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/LibUDT.sol": {
+      "keccak256": "0xffb6ae6c96141df34495457f7cae87a97b51dc0e2215063413f335af3c74a257",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://108f4b32d99f5946c38588346fa16d32818d24cd1814c099667fa45a91f605d6",
+        "dweb:/ipfs/QmcWoB2YXSnE3LQ4MgDFSX7cBEN5UXydMFkobnimn2Z4Nu"
+      ]
+    },
+    "lib/contracts/src/dispute/lib/Types.sol": {
+      "keccak256": "0x8440cefdc3a2368a8248ae4e939e0cbd5ae5eafc9e69fc12a3bd70a3b415e978",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a7c272876977a07741d77ba9d9cce518ddcbcd03407c06aaecdef955c42504f4",
+        "dweb:/ipfs/QmTkKa6oUimiVCjShm11u7Bh8GT44i5E8byhtKna2V1D1Z"
+      ]
+    },
+    "lib/contracts/src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "lib/contracts/src/multiproof/Verifier.sol": {
+      "keccak256": "0x029cc47eee78f418117066736c39d8a42d377f147a67c7f24313de82c219cfb1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://970e021f6350dd2af2eabf29475b6a3b46e983906083eb9a4d3c8124b5d1ee13",
+        "dweb:/ipfs/QmdtenixbLFnf8JJw4ir5oWJpZyktHx9ajummgU7dTWMne"
+      ]
+    },
+    "lib/contracts/src/multiproof/tee/TEEProverRegistry.sol": {
+      "keccak256": "0xee26c85354fa0e2aae6c5b06d1a2b049eb89871b1b34e395a9c7fad7c31aae9b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://86b19cb36dcaf54b438bc7e8f0ccecd2d2668939873fc996ecce7a9a2447e8c3",
+        "dweb:/ipfs/QmTBKZecWbQMs5QKAzJsniwqnGx4tbvtz9h1aFk3ZFiQVE"
+      ]
+    },
+    "lib/contracts/src/multiproof/tee/TEEVerifier.sol": {
+      "keccak256": "0x5d59124999166ffb3b9463673ea0b5cd5f52b7ff44df1fc8fb60ceccab080efa",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b946ae51eaa9f6e455b97dc348454932fba4e1d144a6ef9505201682494aed47",
+        "dweb:/ipfs/QmSffyj1D2LAjaqvfURV9ffFUJ3Xo3SZsMaKm79czQGr2R"
+      ]
+    },
+    "lib/lib-keccak/contracts/lib/LibKeccak.sol": {
+      "keccak256": "0xe2786090227866d8d6523a91717554c04e2c9c08b553125b02e9ec1aed8e1571",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b1e0d8ab7eb7c90573c8f75199b1e9d2d7927eeb2dc004271d481ca430f1a8b2",
+        "dweb:/ipfs/QmSUHTAkPbu1uHvXBRzPEh8bLEDea1MNdpWoPrs1q27Tp3"
+      ]
+    },
+    "lib/op-enclave/contracts/src/OwnableManagedUpgradeable.sol": {
+      "keccak256": "0x4434e19ba41ac1e20cbe14d4a8a506ed2766da63fe9bad7d24ecd73edc1de1d4",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5b8b452aff2a132c3a89e6bdd650ade4686cc2a0571784ebf4f455a98d50454c",
+        "dweb:/ipfs/QmVsBas6eHX2NJyzXoxLTWaVxNhfJy5o5LQ3kBaanLBZKu"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x0203dcadc5737d9ef2c211d6fa15d18ebc3b30dfa51903b64870b01a062b0b4e",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6eb2fd1e9894dbe778f4b8131adecebe570689e63cf892f4e21257bfe1252497",
+        "dweb:/ipfs/QmXgUGNfZvrn6N2miv3nooSs7Jm34A41qz94fu2GtDFcx8"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol": {
+      "keccak256": "0x611aa3f23e59cfdd1863c536776407b3e33d695152a266fa7cfb34440a29a8a3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9b4b2110b7f2b3eb32951bc08046fa90feccffa594e1176cb91cdfb0e94726b4",
+        "dweb:/ipfs/QmSxLwYjicf9zWFuieRc8WQwE4FisA1Um5jp1iSa731TGt"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+      "keccak256": "0x963ea7f0b48b032eef72fe3a7582edf78408d6f834115b9feadd673a4d5bd149",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d6520943ea55fdf5f0bafb39ed909f64de17051bc954ff3e88c9e5621412c79c",
+        "dweb:/ipfs/QmWZ4rAKTQbNG2HxGs46AcTXShsVytKeLs7CUCdCSv5N7a"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Strings.sol": {
+      "keccak256": "0x3088eb2868e8d13d89d16670b5f8612c4ab9ff8956272837d8e90106c59c14a0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b81d9ff6559ea5c47fc573e17ece6d9ba5d6839e213e6ebc3b4c5c8fe4199d7f",
+        "dweb:/ipfs/QmPCW1bFisUzJkyjroY3yipwfism9RRCigCcK1hbXtVM8n"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": {
+      "keccak256": "0x809bc3edb4bcbef8263fa616c1b60ee0004b50a8a1bfa164d8f57fd31f520c58",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://8b93a1e39a4a19eba1600b92c96f435442db88cac91e315c8291547a2a7bcfe2",
+        "dweb:/ipfs/QmTm34KVe6uZBZwq8dZDNWwPcm24qBJdxqL3rPxBJ4LrMv"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/Math.sol": {
+      "keccak256": "0xe4455ac1eb7fc497bb7402579e7b4d64d928b846fce7d2b6fde06d366f21c2b3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://cc8841b3cd48ad125e2f46323c8bad3aa0e88e399ec62acb9e57efa7e7c8058c",
+        "dweb:/ipfs/QmSqE4mXHA2BXW58deDbXE8MTcsL5JSKNDbm23sVQxRLPS"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol": {
+      "keccak256": "0xf92515413956f529d95977adc9b0567d583c6203fc31ab1c23824c35187e3ddc",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c50fcc459e49a9858b6d8ad5f911295cb7c9ab57567845a250bf0153f84a95c7",
+        "dweb:/ipfs/QmcEW85JRzvDkQggxiBBLVAasXWdkhEysqypj9EaB6H2g6"
+      ]
+    },
+    "lib/solady-v0.0.245/src/utils/EnumerableSetLib.sol": {
+      "keccak256": "0x968b00b6b5e1c06ff5d0a089d485b0fed204104c1581b9c2a33339c9f50fceda",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://55f60dca165bef6c9048b28256c8d3b7a4ad8196d75faefb22093a1da0aebd9e",
+        "dweb:/ipfs/Qmc7Ed9nQpWbVQ6EjXcZJCBg8Q5DsMA8AR4nDgaRcTGbeU"
+      ]
+    }
+  },
+  "version": 1
+}

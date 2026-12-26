@@ -1,0 +1,64 @@
+{
+  "product": "cbBTC",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+  "label": "cbBTC",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "cbBTC/base/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:48.418672+00:00",
+  "matchId": "5325773",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2025-04-10T07:54:37Z",
+  "deployment": {
+    "transactionHash": "0xea266eb1cec7aa4962d6168041d7180b89b77ac407a167ab03fc2bb8a29a26af",
+    "blockNumber": "18688094",
+    "transactionIndex": "2",
+    "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.6.12+commit.27d51765",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 200,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": [
+        ":@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+        ":@openzeppelin/=lib/openzeppelin-contracts/",
+        ":@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+        ":forge-std/=lib/forge-std/src/",
+        ":openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+        ":openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+        ":stablecoin-evm/=lib/stablecoin-evm/"
+      ]
+    },
+    "name": "FiatTokenProxy",
+    "fullyQualifiedName": "lib/stablecoin-evm/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+  },
+  "proxyResolution": {
+    "isProxy": true,
+    "proxyType": "ZeppelinOSProxy",
+    "implementations": [
+      {
+        "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+        "name": "FiatTokenV2_1"
+      }
+    ]
+  },
+  "sourcesArchived": 5,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "696d6b38c77746b00164052f67bb7d72d56c0953e55c1c9d774b0c94506a308d"
+}

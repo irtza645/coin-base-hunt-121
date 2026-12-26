@@ -1,0 +1,60 @@
+{
+  "product": "cbBTC",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+  "label": "FiatTokenV2_1",
+  "role": "implementation",
+  "parentAddress": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+  "directory": "cbBTC/base/0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x7458bfDC30034EB860B265E6068121D18Fa5Aa72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:18.522131+00:00",
+  "matchId": "35809953",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2026-06-25T01:39:23Z",
+  "deployment": {
+    "transactionHash": "0xaaff2c8387c7b832d8f211ab1a9babc0cfed5bb2cf806229ffc97f5f4449c350",
+    "blockNumber": "18687707",
+    "transactionIndex": "1",
+    "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.6.12+commit.27d51765",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs",
+        "useLiteralContent": false
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 200,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": [
+        "@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+        "@openzeppelin/=lib/openzeppelin-contracts/",
+        "@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+        "forge-std/=lib/forge-std/src/",
+        "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+        "openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+        "stablecoin-evm/=lib/stablecoin-evm/"
+      ]
+    },
+    "name": "FiatTokenV2_1",
+    "fullyQualifiedName": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol:FiatTokenV2_1"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 19,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "0fcdcb8c377882e3a273f302f7b4438f5972bfadfa35076264ca3c7c4759c852"
+}

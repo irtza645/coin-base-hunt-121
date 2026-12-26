@@ -1,0 +1,384 @@
+[
+  {
+    "inputs": [
+      {
+        "internalType": "contract ICertManager",
+        "name": "_certManager",
+        "type": "address"
+      },
+      {
+        "internalType": "contract IP384Verifier",
+        "name": "_p384Verifier",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "constructor"
+  },
+  {
+    "inputs": [],
+    "name": "ATTESTATION_DIGEST",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "ATTESTATION_TBS_PREFIX",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "CABUNDLE_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "CERTIFICATE_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "DIGEST_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "MAX_CABUNDLE_CERTS",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "MAX_PCRS",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "MODULE_ID_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "NONCE_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "PCRS_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "PUBLIC_KEY_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "TIMESTAMP_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "USER_DATA_KEY",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "certManager",
+    "outputs": [
+      {
+        "internalType": "contract ICertManager",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes",
+        "name": "attestation",
+        "type": "bytes"
+      }
+    ],
+    "name": "decodeAttestationTbs",
+    "outputs": [
+      {
+        "internalType": "bytes",
+        "name": "attestationTbs",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "p384Verifier",
+    "outputs": [
+      {
+        "internalType": "contract IP384Verifier",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes",
+        "name": "",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "",
+        "type": "bytes"
+      }
+    ],
+    "name": "validateAttestation",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "CborElement",
+            "name": "moduleID",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint64",
+            "name": "timestamp",
+            "type": "uint64"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "digest",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement[]",
+            "name": "pcrs",
+            "type": "uint256[]"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "cert",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement[]",
+            "name": "cabundle",
+            "type": "uint256[]"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "publicKey",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "userData",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "nonce",
+            "type": "uint256"
+          }
+        ],
+        "internalType": "struct NitroValidator.Ptrs",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes",
+        "name": "attestationTbs",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "signature",
+        "type": "bytes"
+      },
+      {
+        "internalType": "bytes",
+        "name": "attestationSigHints",
+        "type": "bytes"
+      }
+    ],
+    "name": "validateAttestationWithHints",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "CborElement",
+            "name": "moduleID",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint64",
+            "name": "timestamp",
+            "type": "uint64"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "digest",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement[]",
+            "name": "pcrs",
+            "type": "uint256[]"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "cert",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement[]",
+            "name": "cabundle",
+            "type": "uint256[]"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "publicKey",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "userData",
+            "type": "uint256"
+          },
+          {
+            "internalType": "CborElement",
+            "name": "nonce",
+            "type": "uint256"
+          }
+        ],
+        "internalType": "struct NitroValidator.Ptrs",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-26",
+  "program": "https://cantina.xyz/bounties/55316f42-3c5e-4746-9bd0-0f18dcbc344b?assetGroup=0&overviewTab=1",
+  "baseReference": "https://docs.base.org/specifications/reference/base-contracts",
+  "baseDocumentationSha256": "5183ae6216cfb8369e42b318c2b8080c4d2ebfffec9a5ec856cb5b00dd9710f1",
+  "tokenReferences": [
+    "https://www.coinbase.com/cbbtc",
+    "https://www.coinbase.com/price/coinbase-wrapped-staked-eth"
+  ],
+  "scope": "Tier 0: Base L1/L2 mainnet, cbBTC on Base/Ethereum/Arbitrum/Solana, cbETH on Ethereum."
+}

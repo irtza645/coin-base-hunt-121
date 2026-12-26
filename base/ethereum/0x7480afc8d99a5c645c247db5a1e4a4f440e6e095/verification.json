@@ -1,0 +1,27 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x7480Afc8D99a5c645c247dB5A1e4a4f440e6e095",
+  "label": "ProtocolVersionsProxy",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0x7480afc8d99a5c645c247db5a1e4a4f440e6e095",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x7480Afc8D99a5c645c247dB5A1e4a4f440e6e095",
+  "retrievedAt": "2026-12-26T09:58:37.538985+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 10,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "a7aa0bed947647cf6981c6bc4bb15fd11b30e1b639b0919ff8c28af3ed7874e3",
+  "proxyResolution": {
+    "isProxy": true,
+    "implementations": [
+      {
+        "address": "0xE01aF68e2cb6c4335b17279393E0D60f6F0406f2"
+      }
+    ]
+  },
+  "contractName": "Proxy",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

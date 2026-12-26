@@ -1,0 +1,1541 @@
+{
+  "compiler": {
+    "version": "0.8.19+commit.7dd6d404"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "AccessDenied",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "AlreadyRevoked",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "AlreadyRevokedOffchain",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "AlreadyTimestamped",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "DeadlineExpired",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InsufficientValue",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidAttestation",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidAttestations",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidExpirationTime",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidLength",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidNonce",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidOffset",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidRegistry",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidRevocation",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidRevocations",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidSchema",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidSignature",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "InvalidVerifier",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "Irrevocable",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NotFound",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NotPayable",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "WrongSchema",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "recipient",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "attester",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "schemaUID",
+            "type": "bytes32"
+          }
+        ],
+        "name": "Attested",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "oldNonce",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "newNonce",
+            "type": "uint256"
+          }
+        ],
+        "name": "NonceIncreased",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "recipient",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "attester",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "schemaUID",
+            "type": "bytes32"
+          }
+        ],
+        "name": "Revoked",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "revoker",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "uint64",
+            "name": "timestamp",
+            "type": "uint64"
+          }
+        ],
+        "name": "RevokedOffchain",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "uint64",
+            "name": "timestamp",
+            "type": "uint64"
+          }
+        ],
+        "name": "Timestamped",
+        "type": "event"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "recipient",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint64",
+                    "name": "expirationTime",
+                    "type": "uint64"
+                  },
+                  {
+                    "internalType": "bool",
+                    "name": "revocable",
+                    "type": "bool"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "refUID",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes",
+                    "name": "data",
+                    "type": "bytes"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct AttestationRequestData",
+                "name": "data",
+                "type": "tuple"
+              }
+            ],
+            "internalType": "struct AttestationRequest",
+            "name": "request",
+            "type": "tuple"
+          }
+        ],
+        "name": "attest",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "recipient",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint64",
+                    "name": "expirationTime",
+                    "type": "uint64"
+                  },
+                  {
+                    "internalType": "bool",
+                    "name": "revocable",
+                    "type": "bool"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "refUID",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes",
+                    "name": "data",
+                    "type": "bytes"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct AttestationRequestData",
+                "name": "data",
+                "type": "tuple"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "uint8",
+                    "name": "v",
+                    "type": "uint8"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "r",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "s",
+                    "type": "bytes32"
+                  }
+                ],
+                "internalType": "struct Signature",
+                "name": "signature",
+                "type": "tuple"
+              },
+              {
+                "internalType": "address",
+                "name": "attester",
+                "type": "address"
+              },
+              {
+                "internalType": "uint64",
+                "name": "deadline",
+                "type": "uint64"
+              }
+            ],
+            "internalType": "struct DelegatedAttestationRequest",
+            "name": "delegatedRequest",
+            "type": "tuple"
+          }
+        ],
+        "name": "attestByDelegation",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getAttestTypeHash",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          }
+        ],
+        "name": "getAttestation",
+        "outputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "uid",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint64",
+                "name": "time",
+                "type": "uint64"
+              },
+              {
+                "internalType": "uint64",
+                "name": "expirationTime",
+                "type": "uint64"
+              },
+              {
+                "internalType": "uint64",
+                "name": "revocationTime",
+                "type": "uint64"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "refUID",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "address",
+                "name": "recipient",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "attester",
+                "type": "address"
+              },
+              {
+                "internalType": "bool",
+                "name": "revocable",
+                "type": "bool"
+              },
+              {
+                "internalType": "bytes",
+                "name": "data",
+                "type": "bytes"
+              }
+            ],
+            "internalType": "struct Attestation",
+            "name": "",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getDomainSeparator",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getName",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "account",
+            "type": "address"
+          }
+        ],
+        "name": "getNonce",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "revoker",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          }
+        ],
+        "name": "getRevokeOffchain",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getRevokeTypeHash",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getSchemaRegistry",
+        "outputs": [
+          {
+            "internalType": "contract ISchemaRegistry",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          }
+        ],
+        "name": "getTimestamp",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "newNonce",
+            "type": "uint256"
+          }
+        ],
+        "name": "increaseNonce",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          }
+        ],
+        "name": "isAttestationValid",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "recipient",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint64",
+                    "name": "expirationTime",
+                    "type": "uint64"
+                  },
+                  {
+                    "internalType": "bool",
+                    "name": "revocable",
+                    "type": "bool"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "refUID",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes",
+                    "name": "data",
+                    "type": "bytes"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct AttestationRequestData[]",
+                "name": "data",
+                "type": "tuple[]"
+              }
+            ],
+            "internalType": "struct MultiAttestationRequest[]",
+            "name": "multiRequests",
+            "type": "tuple[]"
+          }
+        ],
+        "name": "multiAttest",
+        "outputs": [
+          {
+            "internalType": "bytes32[]",
+            "name": "",
+            "type": "bytes32[]"
+          }
+        ],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "recipient",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint64",
+                    "name": "expirationTime",
+                    "type": "uint64"
+                  },
+                  {
+                    "internalType": "bool",
+                    "name": "revocable",
+                    "type": "bool"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "refUID",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes",
+                    "name": "data",
+                    "type": "bytes"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct AttestationRequestData[]",
+                "name": "data",
+                "type": "tuple[]"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "uint8",
+                    "name": "v",
+                    "type": "uint8"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "r",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "s",
+                    "type": "bytes32"
+                  }
+                ],
+                "internalType": "struct Signature[]",
+                "name": "signatures",
+                "type": "tuple[]"
+              },
+              {
+                "internalType": "address",
+                "name": "attester",
+                "type": "address"
+              },
+              {
+                "internalType": "uint64",
+                "name": "deadline",
+                "type": "uint64"
+              }
+            ],
+            "internalType": "struct MultiDelegatedAttestationRequest[]",
+            "name": "multiDelegatedRequests",
+            "type": "tuple[]"
+          }
+        ],
+        "name": "multiAttestByDelegation",
+        "outputs": [
+          {
+            "internalType": "bytes32[]",
+            "name": "",
+            "type": "bytes32[]"
+          }
+        ],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "bytes32",
+                    "name": "uid",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct RevocationRequestData[]",
+                "name": "data",
+                "type": "tuple[]"
+              }
+            ],
+            "internalType": "struct MultiRevocationRequest[]",
+            "name": "multiRequests",
+            "type": "tuple[]"
+          }
+        ],
+        "name": "multiRevoke",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "bytes32",
+                    "name": "uid",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct RevocationRequestData[]",
+                "name": "data",
+                "type": "tuple[]"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "uint8",
+                    "name": "v",
+                    "type": "uint8"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "r",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "s",
+                    "type": "bytes32"
+                  }
+                ],
+                "internalType": "struct Signature[]",
+                "name": "signatures",
+                "type": "tuple[]"
+              },
+              {
+                "internalType": "address",
+                "name": "revoker",
+                "type": "address"
+              },
+              {
+                "internalType": "uint64",
+                "name": "deadline",
+                "type": "uint64"
+              }
+            ],
+            "internalType": "struct MultiDelegatedRevocationRequest[]",
+            "name": "multiDelegatedRequests",
+            "type": "tuple[]"
+          }
+        ],
+        "name": "multiRevokeByDelegation",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32[]",
+            "name": "data",
+            "type": "bytes32[]"
+          }
+        ],
+        "name": "multiRevokeOffchain",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32[]",
+            "name": "data",
+            "type": "bytes32[]"
+          }
+        ],
+        "name": "multiTimestamp",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "bytes32",
+                    "name": "uid",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct RevocationRequestData",
+                "name": "data",
+                "type": "tuple"
+              }
+            ],
+            "internalType": "struct RevocationRequest",
+            "name": "request",
+            "type": "tuple"
+          }
+        ],
+        "name": "revoke",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "schema",
+                "type": "bytes32"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "bytes32",
+                    "name": "uid",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "uint256",
+                    "name": "value",
+                    "type": "uint256"
+                  }
+                ],
+                "internalType": "struct RevocationRequestData",
+                "name": "data",
+                "type": "tuple"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "uint8",
+                    "name": "v",
+                    "type": "uint8"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "r",
+                    "type": "bytes32"
+                  },
+                  {
+                    "internalType": "bytes32",
+                    "name": "s",
+                    "type": "bytes32"
+                  }
+                ],
+                "internalType": "struct Signature",
+                "name": "signature",
+                "type": "tuple"
+              },
+              {
+                "internalType": "address",
+                "name": "revoker",
+                "type": "address"
+              },
+              {
+                "internalType": "uint64",
+                "name": "deadline",
+                "type": "uint64"
+              }
+            ],
+            "internalType": "struct DelegatedRevocationRequest",
+            "name": "delegatedRequest",
+            "type": "tuple"
+          }
+        ],
+        "name": "revokeByDelegation",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          }
+        ],
+        "name": "revokeOffchain",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "data",
+            "type": "bytes32"
+          }
+        ],
+        "name": "timestamp",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "custom:predeploy": "0x4200000000000000000000000000000000000021",
+      "custom:proxied": "true",
+      "events": {
+        "Attested(address,address,bytes32,bytes32)": {
+          "details": "Emitted when an attestation has been made.",
+          "params": {
+            "attester": "The attesting account.",
+            "recipient": "The recipient of the attestation.",
+            "schemaUID": "The UID of the schema.",
+            "uid": "The UID the revoked attestation."
+          }
+        },
+        "NonceIncreased(uint256,uint256)": {
+          "details": "Emitted when users invalidate nonces by increasing their nonces to (higher) new values.",
+          "params": {
+            "newNonce": "The new value.",
+            "oldNonce": "The previous nonce."
+          }
+        },
+        "Revoked(address,address,bytes32,bytes32)": {
+          "details": "Emitted when an attestation has been revoked.",
+          "params": {
+            "attester": "The attesting account.",
+            "recipient": "The recipient of the attestation.",
+            "schemaUID": "The UID of the schema.",
+            "uid": "The UID the revoked attestation."
+          }
+        },
+        "RevokedOffchain(address,bytes32,uint64)": {
+          "details": "Emitted when a data has been revoked.",
+          "params": {
+            "data": "The data.",
+            "revoker": "The address of the revoker.",
+            "timestamp": "The timestamp."
+          }
+        },
+        "Timestamped(bytes32,uint64)": {
+          "details": "Emitted when a data has been timestamped.",
+          "params": {
+            "data": "The data.",
+            "timestamp": "The timestamp."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "attest((bytes32,(address,uint64,bool,bytes32,bytes,uint256)))": {
+          "params": {
+            "request": "The arguments of the attestation request."
+          },
+          "returns": {
+            "_0": "The UID of the new attestation."
+          }
+        },
+        "attestByDelegation((bytes32,(address,uint64,bool,bytes32,bytes,uint256),(uint8,bytes32,bytes32),address,uint64))": {
+          "params": {
+            "delegatedRequest": "The arguments of the delegated attestation request."
+          },
+          "returns": {
+            "_0": "The UID of the new attestation."
+          }
+        },
+        "constructor": {
+          "details": "Creates a new EAS instance."
+        },
+        "getAttestTypeHash()": {
+          "returns": {
+            "_0": "The EIP712 type hash for the attest function."
+          }
+        },
+        "getAttestation(bytes32)": {
+          "params": {
+            "uid": "The UID of the attestation to retrieve."
+          },
+          "returns": {
+            "_0": "The attestation data members."
+          }
+        },
+        "getDomainSeparator()": {
+          "returns": {
+            "_0": "The domain separator used in the encoding of the signatures for attest, and revoke."
+          }
+        },
+        "getName()": {
+          "returns": {
+            "_0": "The EIP712 name."
+          }
+        },
+        "getNonce(address)": {
+          "params": {
+            "account": "The requested account."
+          },
+          "returns": {
+            "_0": "The current nonce."
+          }
+        },
+        "getRevokeOffchain(address,bytes32)": {
+          "params": {
+            "data": "The data to query."
+          },
+          "returns": {
+            "_0": "The timestamp the data was timestamped with."
+          }
+        },
+        "getRevokeTypeHash()": {
+          "returns": {
+            "_0": "The EIP712 type hash for the revoke function."
+          }
+        },
+        "getSchemaRegistry()": {
+          "returns": {
+            "_0": "The address of the global schema registry."
+          }
+        },
+        "getTimestamp(bytes32)": {
+          "params": {
+            "data": "The data to query."
+          },
+          "returns": {
+            "_0": "The timestamp the data was timestamped with."
+          }
+        },
+        "increaseNonce(uint256)": {
+          "params": {
+            "newNonce": "The (higher) new value."
+          }
+        },
+        "isAttestationValid(bytes32)": {
+          "params": {
+            "uid": "The UID of the attestation to retrieve."
+          },
+          "returns": {
+            "_0": "Whether an attestation exists."
+          }
+        },
+        "multiAttest((bytes32,(address,uint64,bool,bytes32,bytes,uint256)[])[])": {
+          "params": {
+            "multiRequests": "The arguments of the multi attestation requests. The requests should be grouped by distinct        schema ids to benefit from the best batching optimization."
+          },
+          "returns": {
+            "_0": "The UIDs of the new attestations."
+          }
+        },
+        "multiAttestByDelegation((bytes32,(address,uint64,bool,bytes32,bytes,uint256)[],(uint8,bytes32,bytes32)[],address,uint64)[])": {
+          "params": {
+            "multiDelegatedRequests": "The arguments of the delegated multi attestation requests. The requests should be        grouped by distinct schema ids to benefit from the best batching optimization."
+          },
+          "returns": {
+            "_0": "The UIDs of the new attestations."
+          }
+        },
+        "multiRevoke((bytes32,(bytes32,uint256)[])[])": {
+          "params": {
+            "multiRequests": "The arguments of the multi revocation requests. The requests should be grouped by distinct        schema ids to benefit from the best batching optimization."
+          }
+        },
+        "multiRevokeByDelegation((bytes32,(bytes32,uint256)[],(uint8,bytes32,bytes32)[],address,uint64)[])": {
+          "params": {
+            "multiDelegatedRequests": "The arguments of the delegated multi revocation attestation requests. The requests should be        grouped by distinct schema ids to benefit from the best batching optimization."
+          }
+        },
+        "multiRevokeOffchain(bytes32[])": {
+          "params": {
+            "data": "The data to timestamp."
+          },
+          "returns": {
+            "_0": "The timestamp the data was revoked with."
+          }
+        },
+        "multiTimestamp(bytes32[])": {
+          "params": {
+            "data": "The data to timestamp."
+          },
+          "returns": {
+            "_0": "The timestamp the data was timestamped with."
+          }
+        },
+        "revoke((bytes32,(bytes32,uint256)))": {
+          "params": {
+            "request": "The arguments of the revocation request."
+          }
+        },
+        "revokeByDelegation((bytes32,(bytes32,uint256),(uint8,bytes32,bytes32),address,uint64))": {
+          "params": {
+            "delegatedRequest": "The arguments of the delegated revocation request."
+          }
+        },
+        "revokeOffchain(bytes32)": {
+          "params": {
+            "data": "The data to timestamp."
+          },
+          "returns": {
+            "_0": "The timestamp the data was revoked with."
+          }
+        },
+        "timestamp(bytes32)": {
+          "params": {
+            "data": "The data to timestamp."
+          },
+          "returns": {
+            "_0": "The timestamp the data was timestamped with."
+          }
+        }
+      },
+      "stateVariables": {
+        "version": {
+          "custom:semver": "1.4.1-beta.3"
+        }
+      },
+      "title": "EAS",
+      "version": 1
+    },
+    "userdoc": {
+      "kind": "user",
+      "methods": {
+        "attest((bytes32,(address,uint64,bool,bytes32,bytes,uint256)))": {
+          "notice": "Attests to a specific schema.      Example:      attest({         schema: \"0facc36681cbe2456019c1b0d1e7bedd6d1d40f6f324bf3dd3a4cef2999200a0\",         data: {             recipient: \"0xdEADBeAFdeAdbEafdeadbeafDeAdbEAFdeadbeaf\",             expirationTime: 0,             revocable: true,             refUID: \"0x0000000000000000000000000000000000000000000000000000000000000000\",             data: \"0xF00D\",             value: 0         }      })"
+        },
+        "attestByDelegation((bytes32,(address,uint64,bool,bytes32,bytes,uint256),(uint8,bytes32,bytes32),address,uint64))": {
+          "notice": "Attests to a specific schema via the provided EIP712 signature.         Example:         attestByDelegation({             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: {                 recipient: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266',                 expirationTime: 1673891048,                 revocable: true,                 refUID: '0x0000000000000000000000000000000000000000000000000000000000000000',                 data: '0x1234',                 value: 0             },             signature: {                 v: 28,                 r: '0x148c...b25b',                 s: '0x5a72...be22'             },             attester: '0xc5E8740aD971409492b1A63Db8d83025e0Fc427e',             deadline: 1673891048         })"
+        },
+        "getAttestTypeHash()": {
+          "notice": "Returns the EIP712 type hash for the attest function."
+        },
+        "getAttestation(bytes32)": {
+          "notice": "Returns an existing attestation by UID."
+        },
+        "getDomainSeparator()": {
+          "notice": "Returns the domain separator used in the encoding of the signatures for attest, and revoke."
+        },
+        "getName()": {
+          "notice": "Returns the EIP712 name."
+        },
+        "getNonce(address)": {
+          "notice": "Returns the current nonce per-account."
+        },
+        "getRevokeOffchain(address,bytes32)": {
+          "notice": "Returns the timestamp that the specified data was timestamped with."
+        },
+        "getRevokeTypeHash()": {
+          "notice": "Returns the EIP712 type hash for the revoke function."
+        },
+        "getSchemaRegistry()": {
+          "notice": "Returns the address of the global schema registry."
+        },
+        "getTimestamp(bytes32)": {
+          "notice": "Returns the timestamp that the specified data was timestamped with."
+        },
+        "increaseNonce(uint256)": {
+          "notice": "Provides users an option to invalidate nonces by increasing their nonces to (higher) new values."
+        },
+        "isAttestationValid(bytes32)": {
+          "notice": "Checks whether an attestation exists."
+        },
+        "multiAttest((bytes32,(address,uint64,bool,bytes32,bytes,uint256)[])[])": {
+          "notice": "Attests to multiple schemas.         Example:         multiAttest([{             schema: '0x33e9094830a5cba5554d1954310e4fbed2ef5f859ec1404619adea4207f391fd',             data: [{                 recipient: '0xdEADBeAFdeAdbEafdeadbeafDeAdbEAFdeadbeaf',                 expirationTime: 1673891048,                 revocable: true,                 refUID: '0x0000000000000000000000000000000000000000000000000000000000000000',                 data: '0x1234',                 value: 1000             },             {                 recipient: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266',                 expirationTime: 0,                 revocable: false,                 refUID: '0x480df4a039efc31b11bfdf491b383ca138b6bde160988222a2a3509c02cee174',                 data: '0x00',                 value: 0             }],         },         {             schema: '0x5ac273ce41e3c8bfa383efe7c03e54c5f0bff29c9f11ef6ffa930fc84ca32425',             data: [{                 recipient: '0xdEADBeAFdeAdbEafdeadbeafDeAdbEAFdeadbeaf',                 expirationTime: 0,                 revocable: true,                 refUID: '0x75bf2ed8dca25a8190c50c52db136664de25b2449535839008ccfdab469b214f',                 data: '0x12345678',                 value: 0             },         }])"
+        },
+        "multiAttestByDelegation((bytes32,(address,uint64,bool,bytes32,bytes,uint256)[],(uint8,bytes32,bytes32)[],address,uint64)[])": {
+          "notice": "Attests to multiple schemas using via provided EIP712 signatures.         Example:         multiAttestByDelegation([{             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: [{                 recipient: '0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266',                 expirationTime: 1673891048,                 revocable: true,                 refUID: '0x0000000000000000000000000000000000000000000000000000000000000000',                 data: '0x1234',                 value: 0             },             {                 recipient: '0xdEADBeAFdeAdbEafdeadbeafDeAdbEAFdeadbeaf',                 expirationTime: 0,                 revocable: false,                 refUID: '0x0000000000000000000000000000000000000000000000000000000000000000',                 data: '0x00',                 value: 0             }],             signatures: [{                 v: 28,                 r: '0x148c...b25b',                 s: '0x5a72...be22'             },             {                 v: 28,                 r: '0x487s...67bb',                 s: '0x12ad...2366'             }],             attester: '0x1D86495b2A7B524D747d2839b3C645Bed32e8CF4',             deadline: 1673891048         }])"
+        },
+        "multiRevoke((bytes32,(bytes32,uint256)[])[])": {
+          "notice": "Revokes existing attestations to multiple schemas.         Example:         multiRevoke([{             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: [{                 uid: '0x211296a1ca0d7f9f2cfebf0daaa575bea9b20e968d81aef4e743d699c6ac4b25',                 value: 1000             },             {                 uid: '0xe160ac1bd3606a287b4d53d5d1d6da5895f65b4b4bab6d93aaf5046e48167ade',                 value: 0             }],         },         {             schema: '0x5ac273ce41e3c8bfa383efe7c03e54c5f0bff29c9f11ef6ffa930fc84ca32425',             data: [{                 uid: '0x053d42abce1fd7c8fcddfae21845ad34dae287b2c326220b03ba241bc5a8f019',                 value: 0             },         }])"
+        },
+        "multiRevokeByDelegation((bytes32,(bytes32,uint256)[],(uint8,bytes32,bytes32)[],address,uint64)[])": {
+          "notice": "Revokes existing attestations to multiple schemas via provided EIP712 signatures.         Example:         multiRevokeByDelegation([{             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: [{                 uid: '0x211296a1ca0d7f9f2cfebf0daaa575bea9b20e968d81aef4e743d699c6ac4b25',                 value: 1000             },             {                 uid: '0xe160ac1bd3606a287b4d53d5d1d6da5895f65b4b4bab6d93aaf5046e48167ade',                 value: 0             }],             signatures: [{                 v: 28,                 r: '0x148c...b25b',                 s: '0x5a72...be22'             },             {                 v: 28,                 r: '0x487s...67bb',                 s: '0x12ad...2366'             }],             revoker: '0x244934dd3e31bE2c81f84ECf0b3E6329F5381992',             deadline: 1673891048         }])"
+        },
+        "multiRevokeOffchain(bytes32[])": {
+          "notice": "Revokes the specified multiple bytes32 data."
+        },
+        "multiTimestamp(bytes32[])": {
+          "notice": "Timestamps the specified multiple bytes32 data."
+        },
+        "revoke((bytes32,(bytes32,uint256)))": {
+          "notice": "Revokes an existing attestation to a specific schema.         Example:         revoke({             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: {                 uid: '0x101032e487642ee04ee17049f99a70590c735b8614079fc9275f9dd57c00966d',                 value: 0             }         })"
+        },
+        "revokeByDelegation((bytes32,(bytes32,uint256),(uint8,bytes32,bytes32),address,uint64))": {
+          "notice": "Revokes an existing attestation to a specific schema via the provided EIP712 signature.         Example:         revokeByDelegation({             schema: '0x8e72f5bc0a8d4be6aa98360baa889040c50a0e51f32dbf0baa5199bd93472ebc',             data: {                 uid: '0xcbbc12102578c642a0f7b34fe7111e41afa25683b6cd7b5a14caf90fa14d24ba',                 value: 0             },             signature: {                 v: 27,                 r: '0xb593...7142',                 s: '0x0f5b...2cce'             },             revoker: '0x244934dd3e31bE2c81f84ECf0b3E6329F5381992',             deadline: 1673891048         })"
+        },
+        "revokeOffchain(bytes32)": {
+          "notice": "Revokes the specified bytes32 data."
+        },
+        "timestamp(bytes32)": {
+          "notice": "Timestamps the specified bytes32 data."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The Ethereum Attestation Service protocol.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/vendor/eas/EAS.sol": "EAS"
+    },
+    "evmVersion": "paris",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":ds-test/=lib/forge-std/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":interfaces/=interfaces/",
+      ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":safe-contracts/=lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol": {
+      "keccak256": "0x0705a4b1b86d7b0bd8432118f226ba139c44b9dcaba0a6eafba2dd7d0639c544",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://c45b821ef9e882e57c256697a152e108f0f2ad6997609af8904cae99c9bd422e",
+        "dweb:/ipfs/QmRKCJW6jjzR5UYZcLpGnhEJ75UVbH6EHkEa49sWx2SKng"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Address.sol": {
+      "keccak256": "0xd6153ce99bcdcce22b124f755e72553295be6abcd63804cfdffceb188b8bef10",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://35c47bece3c03caaa07fab37dd2bb3413bfbca20db7bd9895024390e0a469487",
+        "dweb:/ipfs/QmPGWT2x3QHcKxqe6gRmAkdakhbaRgx3DLzcakHz5M4eXG"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/Strings.sol": {
+      "keccak256": "0xaf159a8b1923ad2a26d516089bceca9bdeaeacd04be50983ea00ba63070f08a3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6f2cf1c531122bc7ca96b8c8db6a60deae60441e5223065e792553d4849b5638",
+        "dweb:/ipfs/QmPBdJmBBABMDCfyDjCbdxgiqRavgiSL88SYPGibgbPas9"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol": {
+      "keccak256": "0xdb7f5c28fc61cda0bd8ab60ce288e206b791643bcd3ba464a70cbec18895a2f5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://bf52bdf22a33263f5ca6227a35faeac3b81e7d2c692fbcc6a079d488710c5900",
+        "dweb:/ipfs/QmcmsjkP4yq3UhiJbvyzwufaY2EKh1zhHaRK8ATag2cpD2"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/SignatureChecker.sol": {
+      "keccak256": "0xbb5c92a62f2a917ec08667ebc024d5f4172ae3594cd5f4eaa997485ed0440d81",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://392c009a19ece7831c9851d8f47fa8a1ee7ae81eeff01040a976cc110b0b9a3b",
+        "dweb:/ipfs/QmbtmS8RRPVNghAu9qWieesPkyrabQSypVpgbyhfzzubCe"
+      ]
+    },
+    "lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol": {
+      "keccak256": "0x6688fad58b9ec0286d40fa957152e575d5d8bd4c3aa80985efdb11b44f776ae7",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://8bc00ab7f133cdaafd212a5cc6a16c8d37319721105d130c8e5af0c4e8f170ba",
+        "dweb:/ipfs/QmVmf6LVMfFiEkvKYLzSv3bGHzymEW93AcUuFrNUdY3NtT"
+      ]
+    },
+    "src/libraries/Predeploys.sol": {
+      "keccak256": "0x56230fd94eb420b10f4f2101d87e54cfd239f2bc6722c46ce422bf985873571b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://179a7d5741ca1045c579cf618f5e473bac0a2caee17c5bf7dc3f8fe639749322",
+        "dweb:/ipfs/Qmb9XkjwmnvKzCuvNXQCcuTSbGPKhYiS4S69nfuTkNZogi"
+      ]
+    },
+    "src/vendor/eas/Common.sol": {
+      "keccak256": "0xf9ddc182aaf50d620d3cbca8037ee32ae5062bfc495524f91b677668176f9309",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ef8a29db6fb14f26b81e3ccc33f96ee25395383da00933af8799342260e76efe",
+        "dweb:/ipfs/QmQc3WmVZhpoRcNsFMD5Jcw2vR4HidX4NQhMCtAvmNLMJd"
+      ]
+    },
+    "src/vendor/eas/EAS.sol": {
+      "keccak256": "0xd98172f5d21400846eb7f4c040a45560432768c14376019f729ae5faf3b4d7e5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://72ae01c67a5b08ef142fcb2c127d1e5b2c98c4919a6c6131ee718af41c7deed0",
+        "dweb:/ipfs/QmPtCMTkCtqcmUe1skb2vzeMSGRf4MBR7pthhmV3Y4zp7Q"
+      ]
+    },
+    "src/vendor/eas/IEAS.sol": {
+      "keccak256": "0xf2edc5488080eb496bf8ee2054a0f2859dd1bd282a01b851e7be32fa65d25954",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7c1e1e78fbc56ff26854321b1383d32cf15b317541cbebb64382012dfcf6ff50",
+        "dweb:/ipfs/QmNzQJZjZtUtJDcienoLUUpTJ1qmbFMqEpXETjr89MG3A7"
+      ]
+    },
+    "src/vendor/eas/ISchemaRegistry.sol": {
+      "keccak256": "0xfd0c16fb328e1fa5efb1736772377f6637525543b6d29d96acd783f96d332534",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1efbdee491bb7b8fd54a1c42cfa285de4402fd619217e492b122c35a14c9010f",
+        "dweb:/ipfs/QmR78fXKAkiqqdPFkTWzoCPYnNnGxDjwQaWu4dzAMe8sr7"
+      ]
+    },
+    "src/vendor/eas/eip1271/EIP1271Verifier.sol": {
+      "keccak256": "0xbd615bb6d128fcd205040b3c8e92c5b1b46811d10029e93e7d94787efe705a58",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7a7f58790487ad518f4cbb326e7dc7a98ae3d1c41137fdc04bb2523db493e57b",
+        "dweb:/ipfs/QmNZ42yeaaZiFDF9Ew3Gz3z5KEiHdfVWVb3Ag6EzePbkLA"
+      ]
+    },
+    "src/vendor/eas/resolver/ISchemaResolver.sol": {
+      "keccak256": "0x31f86e08f17e9c222cc60da8356a45f5ed2f4550e843c93e729b072dfc6e9298",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://92fbc8547ac301d58444bec5c449e726ef1325d5699951cea731277dca6bd0d2",
+        "dweb:/ipfs/QmReDNNT5oTRFNrmDbjd5Ce6Q8bN3cjTP3jPStocNNX8b8"
+      ]
+    }
+  },
+  "version": 1
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "compilerPath": "interfaces/universal/ISemver.sol",
+    "archivePath": "sources/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol",
+    "sha256": "c981ecaf1c2ec77e3e47f146306d7e99c669b5e733b0adcfd3436c7f6a7a46b6"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "sha256": "34127ad0054df5963b0fd694c1b313d17e9114a2f426b85526d6d976210298ab"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol",
+    "sha256": "4e45d53327d561848fbcf381262ec5c0ac91b2f1f06432210bf76db55279d945"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/cryptography/SignatureChecker.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/cryptography/SignatureChecker.sol",
+    "sha256": "2461b0029beef34869008c38082cfcd96217e703f5b71f7d509d06f12211ec50"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/cryptography/draft-EIP712.sol",
+    "sha256": "fc0e6c5d7184bd03b8deae6ca9a48a1eaaecf9f5e4703611aabfb63401e6d43f"
+  },
+  {
+    "compilerPath": "src/libraries/Predeploys.sol",
+    "archivePath": "sources/src/libraries/Predeploys.sol",
+    "sha256": "c7d95519c77ca057b595b79828037fae82f4d16c3e5200e48192e183c84dbed9"
+  },
+  {
+    "compilerPath": "src/vendor/eas/Common.sol",
+    "archivePath": "sources/src/vendor/eas/Common.sol",
+    "sha256": "c4ad3ed5478245faa22faa8aba9b2787067a7ad13f28f9d1faee6ea8837f68b1"
+  },
+  {
+    "compilerPath": "src/vendor/eas/EAS.sol",
+    "archivePath": "sources/src/vendor/eas/EAS.sol",
+    "sha256": "f8b18aee18ff4f5ba87b98fd17c10a2de0013284232f30d3530d77b82f04400b"
+  },
+  {
+    "compilerPath": "src/vendor/eas/IEAS.sol",
+    "archivePath": "sources/src/vendor/eas/IEAS.sol",
+    "sha256": "73d43d1cdbfa5a22e265f3c3209dab56eb5ecb2bf0ac0b4096e0d2f9f2451c6d"
+  },
+  {
+    "compilerPath": "src/vendor/eas/ISchemaRegistry.sol",
+    "archivePath": "sources/src/vendor/eas/ISchemaRegistry.sol",
+    "sha256": "86659ff356ed7fb98eb6be2fd6da59d4ab53cd12050945679ca6a45b19d0cd73"
+  },
+  {
+    "compilerPath": "src/vendor/eas/eip1271/EIP1271Verifier.sol",
+    "archivePath": "sources/src/vendor/eas/eip1271/EIP1271Verifier.sol",
+    "sha256": "a37bf1c27ccb5520494681e5323f59b9b14d907a65b30317311f77c0c20e2ba0"
+  },
+  {
+    "compilerPath": "src/vendor/eas/resolver/ISchemaResolver.sol",
+    "archivePath": "sources/src/vendor/eas/resolver/ISchemaResolver.sol",
+    "sha256": "59d47ef7ada67b67240bde20f896fecb8a44b432773e1efe1fac5051bb619f12"
+  },
+  {
+    "compilerPath": "lib/forge-std/src/Vm.sol",
+    "archivePath": "sources/lib/forge-std/src/Vm.sol",
+    "sha256": "f88ff92aecb55986328e1e4158dc5971258c9b95f2244b0fef8e08f1655af085"
+  },
+  {
+    "compilerPath": "lib/solady/src/utils/LibString.sol",
+    "archivePath": "sources/lib/solady/src/utils/LibString.sol",
+    "sha256": "47f8bb0b463c076f33eeb55e6eaf31800a2aad7515296732a15f712b9da8523d"
+  },
+  {
+    "compilerPath": "scripts/libraries/Config.sol",
+    "archivePath": "sources/scripts/libraries/Config.sol",
+    "sha256": "1c01e8f943a35a6473fa8bda4fe77de888985041fede6adedab8874b4c7f1ff4"
+  },
+  {
+    "compilerPath": "src/libraries/DevFeatures.sol",
+    "archivePath": "sources/src/libraries/DevFeatures.sol",
+    "sha256": "88fb939fdca8c7487a6029ea5c7630848b26d3422549365b5b13fcdc0dbe7c29"
+  }
+]

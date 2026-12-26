@@ -1,0 +1,51 @@
+{
+  "product": "cbETH",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x31724cA0C982A31fbb5C57f4217AB585271fc9a5",
+  "label": "StakedTokenV1",
+  "role": "implementation",
+  "parentAddress": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+  "directory": "cbETH/ethereum/0x31724ca0c982a31fbb5c57f4217ab585271fc9a5",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x31724cA0C982A31fbb5C57f4217AB585271fc9a5?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:21.742123+00:00",
+  "matchId": "1954209",
+  "match": "exact_match",
+  "creationMatch": "exact_match",
+  "runtimeMatch": "exact_match",
+  "verifiedAt": "2024-08-08T14:14:56Z",
+  "deployment": {
+    "transactionHash": "0x1f079188ab16cf6c3b46705899ad3c4d3628d94c46fbb15e1f5959f6e0f79c1e",
+    "blockNumber": "14133733",
+    "transactionIndex": "127",
+    "deployer": "0xbf6877B0Cc4136Bc4BB0fCDb689e78720b2428A7"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.6.12+commit.27d51765",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "ipfs"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 1000000,
+        "enabled": true
+      },
+      "evmVersion": "istanbul",
+      "remappings": []
+    },
+    "name": "StakedTokenV1",
+    "fullyQualifiedName": "contracts/wrapped-tokens/staking/StakedTokenV1.sol:StakedTokenV1"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 20,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "94e24ebd54d39b971c7bc742b40b6946a44342ca90e226cd6ee853abf748f58a"
+}

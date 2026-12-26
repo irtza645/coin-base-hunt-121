@@ -1,0 +1,279 @@
+{
+  "compiler": {
+    "version": "0.8.19+commit.7dd6d404"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "name": "AlreadyExists",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "registerer",
+            "type": "address"
+          },
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "uid",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "contract ISchemaResolver",
+                "name": "resolver",
+                "type": "address"
+              },
+              {
+                "internalType": "bool",
+                "name": "revocable",
+                "type": "bool"
+              },
+              {
+                "internalType": "string",
+                "name": "schema",
+                "type": "string"
+              }
+            ],
+            "indexed": false,
+            "internalType": "struct SchemaRecord",
+            "name": "schema",
+            "type": "tuple"
+          }
+        ],
+        "name": "Registered",
+        "type": "event"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "uid",
+            "type": "bytes32"
+          }
+        ],
+        "name": "getSchema",
+        "outputs": [
+          {
+            "components": [
+              {
+                "internalType": "bytes32",
+                "name": "uid",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "contract ISchemaResolver",
+                "name": "resolver",
+                "type": "address"
+              },
+              {
+                "internalType": "bool",
+                "name": "revocable",
+                "type": "bool"
+              },
+              {
+                "internalType": "string",
+                "name": "schema",
+                "type": "string"
+              }
+            ],
+            "internalType": "struct SchemaRecord",
+            "name": "",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "string",
+            "name": "schema",
+            "type": "string"
+          },
+          {
+            "internalType": "contract ISchemaResolver",
+            "name": "resolver",
+            "type": "address"
+          },
+          {
+            "internalType": "bool",
+            "name": "revocable",
+            "type": "bool"
+          }
+        ],
+        "name": "register",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "custom:predeploy": "0x4200000000000000000000000000000000000020",
+      "custom:proxied": "true",
+      "events": {
+        "Registered(bytes32,address,(bytes32,address,bool,string))": {
+          "details": "Emitted when a new schema has been registered",
+          "params": {
+            "registerer": "The address of the account used to register the schema.",
+            "schema": "The schema data.",
+            "uid": "The schema UID."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "getSchema(bytes32)": {
+          "details": "Returns an existing schema by UID",
+          "params": {
+            "uid": "The UID of the schema to retrieve."
+          },
+          "returns": {
+            "_0": "The schema data members."
+          }
+        },
+        "register(string,address,bool)": {
+          "details": "Submits and reserves a new schema",
+          "params": {
+            "resolver": "An optional schema resolver.",
+            "revocable": "Whether the schema allows revocations explicitly.",
+            "schema": "The schema data schema."
+          },
+          "returns": {
+            "_0": "The UID of the new schema."
+          }
+        }
+      },
+      "stateVariables": {
+        "version": {
+          "custom:semver": "1.3.1-beta.2"
+        }
+      },
+      "title": "SchemaRegistry",
+      "version": 1
+    },
+    "userdoc": {
+      "kind": "user",
+      "methods": {
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The global attestation schemas for the Ethereum Attestation Service protocol.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/vendor/eas/SchemaRegistry.sol": "SchemaRegistry"
+    },
+    "evmVersion": "paris",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":ds-test/=lib/forge-std/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":interfaces/=interfaces/",
+      ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":safe-contracts/=lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "src/vendor/eas/Common.sol": {
+      "keccak256": "0xf9ddc182aaf50d620d3cbca8037ee32ae5062bfc495524f91b677668176f9309",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ef8a29db6fb14f26b81e3ccc33f96ee25395383da00933af8799342260e76efe",
+        "dweb:/ipfs/QmQc3WmVZhpoRcNsFMD5Jcw2vR4HidX4NQhMCtAvmNLMJd"
+      ]
+    },
+    "src/vendor/eas/ISchemaRegistry.sol": {
+      "keccak256": "0xfd0c16fb328e1fa5efb1736772377f6637525543b6d29d96acd783f96d332534",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1efbdee491bb7b8fd54a1c42cfa285de4402fd619217e492b122c35a14c9010f",
+        "dweb:/ipfs/QmR78fXKAkiqqdPFkTWzoCPYnNnGxDjwQaWu4dzAMe8sr7"
+      ]
+    },
+    "src/vendor/eas/SchemaRegistry.sol": {
+      "keccak256": "0x17b07bd184d593fbcde4ff917d08c45bf08ba8bd5afcb1ba4c687aaf3b694492",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5f28349e7d250a54b40386f7d08aa8f27587551bdc5bacc565cad48529de3a0f",
+        "dweb:/ipfs/QmQaQaDiENkpnfgPe8PFfnDW6Rr63XPJaAkdMumAX4A6Rw"
+      ]
+    },
+    "src/vendor/eas/resolver/ISchemaResolver.sol": {
+      "keccak256": "0x31f86e08f17e9c222cc60da8356a45f5ed2f4550e843c93e729b072dfc6e9298",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://92fbc8547ac301d58444bec5c449e726ef1325d5699951cea731277dca6bd0d2",
+        "dweb:/ipfs/QmReDNNT5oTRFNrmDbjd5Ce6Q8bN3cjTP3jPStocNNX8b8"
+      ]
+    }
+  },
+  "version": 1
+}

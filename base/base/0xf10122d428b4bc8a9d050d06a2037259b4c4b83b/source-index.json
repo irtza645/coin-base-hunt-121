@@ -1,0 +1,62 @@
+[
+  {
+    "compilerPath": "src/ERC20Factory.sol",
+    "archivePath": "sources/src/ERC20Factory.sol",
+    "sha256": "172d7ae175c9172162600f8ce6202ea02adaae3ffadd5dbe4a62fd81961e00aa"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "8b85a2463eda119c2f42c34fa3d942b61aee65df381f48ed436fe8edb3a7d602"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "sha256": "d20d52b4be98738b8aa52b5bb0f88943f62128969b33d654fbca731539a7fe0a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "sha256": "7ebde70853ccafcf1876900dad458f46eb9444d591d39bfc58e952e2582f5587"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/src/universal/ISemver.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/src/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "6166f84ded782b5c1f471fc4aed9ee3d1fb74f55ec79e920f50510392e235eaa"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20.sol",
+    "sha256": "eeeae2a9c106fa7ac9dada7a6bbfef22c04885dede4ff5161b45d9c7564845e6"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/src/universal/IOptimismMintableERC20.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/src/universal/IOptimismMintableERC20.sol",
+    "sha256": "281f91a398d0dca8c79411465e5649d9aff663cf093b057d534d702cf476fe0c"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20Factory.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/src/universal/OptimismMintableERC20Factory.sol",
+    "sha256": "d1068a9ef26b804a0dd043a31974d81bf4f8c3ab184fe110c6845593d2b38d22"
+  }
+]

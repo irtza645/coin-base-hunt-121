@@ -1,0 +1,52 @@
+[
+  {
+    "compilerPath": "src/universal/Proxy.sol",
+    "archivePath": "sources/src/universal/Proxy.sol",
+    "sha256": "693e110607d73098066eba54bf806b198c8be458ba1e5a69a2c3e677edc6776f"
+  },
+  {
+    "compilerPath": "src/libraries/Constants.sol",
+    "archivePath": "sources/src/libraries/Constants.sol",
+    "sha256": "ae1d87b687c6877f2bc27a38d08b99543ee7fffc3a052b88f53588f98ad9734c"
+  },
+  {
+    "compilerPath": "src/L1/ResourceMetering.sol",
+    "archivePath": "sources/src/L1/ResourceMetering.sol",
+    "sha256": "c8882dea8ac708add2bb52a75f8a293b3cbeb8e638572a0a279f238f21c21be3"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4"
+  },
+  {
+    "compilerPath": "src/libraries/Burn.sol",
+    "archivePath": "sources/src/libraries/Burn.sol",
+    "sha256": "80d2554db986103727f6e7e7337d86310777466b5830139743c2f484d18d0f06"
+  },
+  {
+    "compilerPath": "src/libraries/Arithmetic.sol",
+    "archivePath": "sources/src/libraries/Arithmetic.sol",
+    "sha256": "830759d96a3cef4c1d66f051e5189a3c9e3d9ea60e85512195279613185b3021"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4"
+  },
+  {
+    "compilerPath": "lib/solmate/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/lib/solmate/src/utils/FixedPointMathLib.sol",
+    "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb"
+  }
+]

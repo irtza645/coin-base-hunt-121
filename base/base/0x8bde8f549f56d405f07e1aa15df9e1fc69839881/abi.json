@@ -1,0 +1,567 @@
+[
+  {
+    "type": "constructor",
+    "name": "",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "",
+    "inputs": null,
+    "outputs": null
+  },
+  {
+    "type": "function",
+    "name": "gasPayingTokenSymbol",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "symbol_",
+        "type": "string",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "string"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "baseFeeScalar",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setL1BlockValuesIsthmus",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "setL1BlockValuesJovian",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "timestamp",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "operatorFeeScalar",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "gasPayingToken",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "pure",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "addr_",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      },
+      {
+        "name": "decimals_",
+        "type": "uint8",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "operatorFeeConstant",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setL1BlockValues",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [
+      {
+        "name": "_number",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_timestamp",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_basefee",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_hash",
+        "type": "bytes32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "bytes"
+        }
+      },
+      {
+        "name": "_sequenceNumber",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_batcherHash",
+        "type": "bytes32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "bytes"
+        }
+      },
+      {
+        "name": "_l1FeeOverhead",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      },
+      {
+        "name": "_l1FeeScalar",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "hash",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "bytes"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "number",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "isCustomGasToken",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "is_",
+        "type": "bool",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "bool"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "batcherHash",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "bytes32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "bytes"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "gasPayingTokenName",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "name_",
+        "type": "string",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "string"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "l1FeeOverhead",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "l1FeeScalar",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "version",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "pure",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "string",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "string"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "DEPOSITOR_ACCOUNT",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "pure",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "addr_",
+        "type": "address",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "address"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "daFootprintGasScalar",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint16",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "basefee",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "sequenceNumber",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint64",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "blobBaseFeeScalar",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint32",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  },
+  {
+    "type": "function",
+    "name": "setL1BlockValuesEcotone",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "nonpayable",
+    "inputs": [],
+    "outputs": []
+  },
+  {
+    "type": "function",
+    "name": "blobBaseFee",
+    "constant": false,
+    "anonymous": false,
+    "stateMutability": "view",
+    "inputs": [],
+    "outputs": [
+      {
+        "name": "",
+        "type": "uint256",
+        "storage_location": "default",
+        "offset": 0,
+        "index": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "indexed": false,
+        "simple_type": {
+          "type": "uint"
+        }
+      }
+    ]
+  }
+]

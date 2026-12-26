@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0x74f1aC50EB0BE98853805D381C884f5f9abDEcf9",
+  "label": "Implementation",
+  "role": "implementation",
+  "parentAddress": "0x608d94945A64503E642E6370Ec598e519a2C1E53",
+  "directory": "base/ethereum/0x74f1ac50eb0be98853805d381c884f5f9abdecf9",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x74f1aC50EB0BE98853805D381C884f5f9abDEcf9",
+  "retrievedAt": "2026-12-26T09:58:41.008513+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 25,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "7ab926b08a266be7f22a280d4e5825c82737252e5b346d1d94159900d99917ec",
+  "proxyResolution": {
+    "isProxy": false,
+    "implementations": []
+  },
+  "contractName": "L1ERC721Bridge",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

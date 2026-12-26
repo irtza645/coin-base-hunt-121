@@ -1,0 +1,61 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0xC0d3C0D3c0d3C0d3c0d3c0D3C0D3C0d3C0D30018",
+  "label": "ProxyAdmin",
+  "role": "implementation",
+  "parentAddress": "0x4200000000000000000000000000000000000018",
+  "directory": "base/base/0xc0d3c0d3c0d3c0d3c0d3c0d3c0d3c0d3c0d30018",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xC0d3C0D3c0d3C0d3c0d3c0D3C0D3C0d3C0D30018?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:57:01.871858+00:00",
+  "matchId": "3820712",
+  "match": "match",
+  "creationMatch": null,
+  "runtimeMatch": "match",
+  "verifiedAt": "2024-08-08T22:21:28Z",
+  "deployment": {
+    "transactionHash": null,
+    "blockNumber": null,
+    "transactionIndex": null,
+    "deployer": null
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "metadata": {
+        "bytecodeHash": "none"
+      },
+      "libraries": {},
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        ":@cwia/=node_modules/clones-with-immutable-args/src/",
+        ":@openzeppelin/=node_modules/@openzeppelin/",
+        ":@openzeppelin/contracts-upgradeable/=node_modules/@openzeppelin/contracts-upgradeable/",
+        ":@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+        ":@rari-capital/=node_modules/@rari-capital/",
+        ":@rari-capital/solmate/=node_modules/@rari-capital/solmate/",
+        ":clones-with-immutable-args/=node_modules/clones-with-immutable-args/",
+        ":ds-test/=node_modules/ds-test/src/",
+        ":forge-std/=node_modules/forge-std/src/"
+      ]
+    },
+    "name": "ProxyAdmin",
+    "fullyQualifiedName": "contracts/universal/ProxyAdmin.sol:ProxyAdmin"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 120,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "324d7c7d9f7c6e446e7a341298aa3c29f215025f544b0452c033c3f12f0fc673"
+}

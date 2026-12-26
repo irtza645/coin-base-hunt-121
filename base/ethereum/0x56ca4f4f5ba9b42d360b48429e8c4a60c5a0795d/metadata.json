@@ -1,0 +1,1758 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "stateMutability": "nonpayable",
+        "type": "constructor"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ReinitializableBase_ZeroInitVersion",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "SystemConfig_InvalidFeatureState",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "uint256",
+            "name": "version",
+            "type": "uint256"
+          },
+          {
+            "indexed": true,
+            "internalType": "enum SystemConfig.UpdateType",
+            "name": "updateType",
+            "type": "uint8"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "data",
+            "type": "bytes"
+          }
+        ],
+        "name": "ConfigUpdate",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "bytes32",
+            "name": "feature",
+            "type": "bytes32"
+          },
+          {
+            "indexed": true,
+            "internalType": "bool",
+            "name": "enabled",
+            "type": "bool"
+          }
+        ],
+        "name": "FeatureSet",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint8",
+            "name": "version",
+            "type": "uint8"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "previousOwner",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "newOwner",
+            "type": "address"
+          }
+        ],
+        "name": "OwnershipTransferred",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "BATCH_INBOX_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "DELAYED_WETH_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L1_CROSS_DOMAIN_MESSENGER_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L1_ERC_721_BRIDGE_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "L1_STANDARD_BRIDGE_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "OPTIMISM_MINTABLE_ERC20_FACTORY_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "OPTIMISM_PORTAL_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "START_BLOCK_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "UNSAFE_BLOCK_SIGNER_SLOT",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "VERSION",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "basefeeScalar",
+        "outputs": [
+          {
+            "internalType": "uint32",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "batchInbox",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "batcherHash",
+        "outputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "blobbasefeeScalar",
+        "outputs": [
+          {
+            "internalType": "uint32",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "daFootprintGasScalar",
+        "outputs": [
+          {
+            "internalType": "uint16",
+            "name": "",
+            "type": "uint16"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "delayedWETH",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "disputeGameFactory",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "eip1559Denominator",
+        "outputs": [
+          {
+            "internalType": "uint32",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "eip1559Elasticity",
+        "outputs": [
+          {
+            "internalType": "uint32",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "gasLimit",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "getAddresses",
+        "outputs": [
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "l1CrossDomainMessenger",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "l1ERC721Bridge",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "l1StandardBridge",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "optimismPortal",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "optimismMintableERC20Factory",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "delayedWETH",
+                "type": "address"
+              }
+            ],
+            "internalType": "struct SystemConfig.Addresses",
+            "name": "",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "guardian",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "initVersion",
+        "outputs": [
+          {
+            "internalType": "uint8",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_owner",
+            "type": "address"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_basefeeScalar",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_blobbasefeeScalar",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "_batcherHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint64",
+            "name": "_gasLimit",
+            "type": "uint64"
+          },
+          {
+            "internalType": "address",
+            "name": "_unsafeBlockSigner",
+            "type": "address"
+          },
+          {
+            "components": [
+              {
+                "internalType": "uint32",
+                "name": "maxResourceLimit",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint8",
+                "name": "elasticityMultiplier",
+                "type": "uint8"
+              },
+              {
+                "internalType": "uint8",
+                "name": "baseFeeMaxChangeDenominator",
+                "type": "uint8"
+              },
+              {
+                "internalType": "uint32",
+                "name": "minimumBaseFee",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint32",
+                "name": "systemTxMaxGas",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint128",
+                "name": "maximumBaseFee",
+                "type": "uint128"
+              }
+            ],
+            "internalType": "struct IResourceMetering.ResourceConfig",
+            "name": "_config",
+            "type": "tuple"
+          },
+          {
+            "internalType": "address",
+            "name": "_batchInbox",
+            "type": "address"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "l1CrossDomainMessenger",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "l1ERC721Bridge",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "l1StandardBridge",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "optimismPortal",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "optimismMintableERC20Factory",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "delayedWETH",
+                "type": "address"
+              }
+            ],
+            "internalType": "struct SystemConfig.Addresses",
+            "name": "_addresses",
+            "type": "tuple"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_l2ChainId",
+            "type": "uint256"
+          },
+          {
+            "internalType": "contract ISuperchainConfig",
+            "name": "_superchainConfig",
+            "type": "address"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "isCustomGasToken",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "name": "isFeatureEnabled",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1CrossDomainMessenger",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1ERC721Bridge",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1StandardBridge",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l2ChainId",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "maximumGasLimit",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "minBaseFee",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "minimumGasLimit",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "operatorFeeConstant",
+        "outputs": [
+          {
+            "internalType": "uint64",
+            "name": "",
+            "type": "uint64"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "operatorFeeScalar",
+        "outputs": [
+          {
+            "internalType": "uint32",
+            "name": "",
+            "type": "uint32"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "optimismMintableERC20Factory",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "optimismPortal",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "overhead",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "owner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "paused",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdmin",
+        "outputs": [
+          {
+            "internalType": "contract IProxyAdmin",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdminOwner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "renounceOwnership",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "resourceConfig",
+        "outputs": [
+          {
+            "components": [
+              {
+                "internalType": "uint32",
+                "name": "maxResourceLimit",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint8",
+                "name": "elasticityMultiplier",
+                "type": "uint8"
+              },
+              {
+                "internalType": "uint8",
+                "name": "baseFeeMaxChangeDenominator",
+                "type": "uint8"
+              },
+              {
+                "internalType": "uint32",
+                "name": "minimumBaseFee",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint32",
+                "name": "systemTxMaxGas",
+                "type": "uint32"
+              },
+              {
+                "internalType": "uint128",
+                "name": "maximumBaseFee",
+                "type": "uint128"
+              }
+            ],
+            "internalType": "struct IResourceMetering.ResourceConfig",
+            "name": "",
+            "type": "tuple"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "scalar",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_batcher",
+            "type": "address"
+          }
+        ],
+        "name": "setBatcherHash",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "_batcherHash",
+            "type": "bytes32"
+          }
+        ],
+        "name": "setBatcherHash",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint16",
+            "name": "_daFootprintGasScalar",
+            "type": "uint16"
+          }
+        ],
+        "name": "setDAFootprintGasScalar",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint32",
+            "name": "_denominator",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_elasticity",
+            "type": "uint32"
+          }
+        ],
+        "name": "setEIP1559Params",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "_feature",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bool",
+            "name": "_enabled",
+            "type": "bool"
+          }
+        ],
+        "name": "setFeature",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_overhead",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_scalar",
+            "type": "uint256"
+          }
+        ],
+        "name": "setGasConfig",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint32",
+            "name": "_basefeeScalar",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "_blobbasefeeScalar",
+            "type": "uint32"
+          }
+        ],
+        "name": "setGasConfigEcotone",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint64",
+            "name": "_gasLimit",
+            "type": "uint64"
+          }
+        ],
+        "name": "setGasLimit",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint64",
+            "name": "_minBaseFee",
+            "type": "uint64"
+          }
+        ],
+        "name": "setMinBaseFee",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint32",
+            "name": "_operatorFeeScalar",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint64",
+            "name": "_operatorFeeConstant",
+            "type": "uint64"
+          }
+        ],
+        "name": "setOperatorFeeScalars",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_unsafeBlockSigner",
+            "type": "address"
+          }
+        ],
+        "name": "setUnsafeBlockSigner",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "startBlock",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "startBlock_",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "superchainConfig",
+        "outputs": [
+          {
+            "internalType": "contract ISuperchainConfig",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "newOwner",
+            "type": "address"
+          }
+        ],
+        "name": "transferOwnership",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "unsafeBlockSigner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "addr_",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      }
+    ],
+    "devdoc": {
+      "custom:proxied": "true",
+      "events": {
+        "ConfigUpdate(uint256,uint8,bytes)": {
+          "params": {
+            "data": "Encoded update data.",
+            "updateType": "Type of update.",
+            "version": "SystemConfig version."
+          }
+        },
+        "FeatureSet(bytes32,bool)": {
+          "params": {
+            "enabled": "Whether the feature is enabled.",
+            "feature": "Feature that was set."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "constructor": {
+          "details": "START_BLOCK_SLOT is set to type(uint256).max here so that it will be a dead value         in the singleton."
+        },
+        "guardian()": {
+          "returns": {
+            "_0": "address The guardian address."
+          }
+        },
+        "initVersion()": {
+          "returns": {
+            "_0": "The current initialization version."
+          }
+        },
+        "initialize(address,uint32,uint32,bytes32,uint64,address,(uint32,uint8,uint8,uint32,uint32,uint128),address,(address,address,address,address,address,address),uint256,address)": {
+          "params": {
+            "_addresses": "Set of L1 contract addresses. These should be the proxies.",
+            "_basefeeScalar": "Initial basefee scalar value.",
+            "_batchInbox": "Batch inbox address. An identifier for the op-node to find                           canonical data.",
+            "_batcherHash": "Initial batcher hash.",
+            "_blobbasefeeScalar": "Initial blobbasefee scalar value.",
+            "_config": "Initial ResourceConfig.",
+            "_gasLimit": "Initial gas limit.",
+            "_l2ChainId": "The L2 chain ID that this SystemConfig configures.",
+            "_owner": "Initial owner of the contract.",
+            "_superchainConfig": "The SuperchainConfig contract address.",
+            "_unsafeBlockSigner": "Initial unsafe block signer address."
+          }
+        },
+        "isCustomGasToken()": {
+          "custom:legacy": "@notice Returns whether the custom gas token feature is enabled.",
+          "returns": {
+            "_0": "bool True if the custom gas token feature is enabled, false otherwise."
+          }
+        },
+        "maximumGasLimit()": {
+          "returns": {
+            "_0": "uint64 Maximum gas limit."
+          }
+        },
+        "minimumGasLimit()": {
+          "returns": {
+            "_0": "uint64 Minimum gas limit."
+          }
+        },
+        "owner()": {
+          "details": "Returns the address of the current owner."
+        },
+        "paused()": {
+          "returns": {
+            "_0": "bool True if the system is paused, false otherwise."
+          }
+        },
+        "renounceOwnership()": {
+          "details": "Leaves the contract without owner. It will not be possible to call `onlyOwner` functions anymore. Can only be called by the current owner. NOTE: Renouncing ownership will leave the contract without an owner, thereby removing any functionality that is only available to the owner."
+        },
+        "resourceConfig()": {
+          "returns": {
+            "_0": "ResourceConfig"
+          }
+        },
+        "setBatcherHash(address)": {
+          "params": {
+            "_batcher": "New batcher address."
+          }
+        },
+        "setBatcherHash(bytes32)": {
+          "params": {
+            "_batcherHash": "New batcher hash."
+          }
+        },
+        "setDAFootprintGasScalar(uint16)": {
+          "params": {
+            "_daFootprintGasScalar": "New DA footprint gas scalar."
+          }
+        },
+        "setEIP1559Params(uint32,uint32)": {
+          "params": {
+            "_denominator": "EIP-1559 base fee max change denominator.",
+            "_elasticity": "EIP-1559 elasticity multiplier."
+          }
+        },
+        "setFeature(bytes32,bool)": {
+          "params": {
+            "_enabled": "Whether the feature should be enabled or disabled.",
+            "_feature": "Feature to set."
+          }
+        },
+        "setGasConfig(uint256,uint256)": {
+          "params": {
+            "_overhead": "New overhead value.",
+            "_scalar": "New scalar value."
+          }
+        },
+        "setGasConfigEcotone(uint32,uint32)": {
+          "params": {
+            "_basefeeScalar": "New basefeeScalar value.",
+            "_blobbasefeeScalar": "New blobbasefeeScalar value."
+          }
+        },
+        "setGasLimit(uint64)": {
+          "params": {
+            "_gasLimit": "New gas limit."
+          }
+        },
+        "setMinBaseFee(uint64)": {
+          "params": {
+            "_minBaseFee": "New minimum base fee."
+          }
+        },
+        "setOperatorFeeScalars(uint32,uint64)": {
+          "params": {
+            "_operatorFeeConstant": "New operator fee constant.",
+            "_operatorFeeScalar": "New operator fee scalar."
+          }
+        },
+        "setUnsafeBlockSigner(address)": {
+          "params": {
+            "_unsafeBlockSigner": "New unsafe block signer address."
+          }
+        },
+        "transferOwnership(address)": {
+          "details": "Transfers ownership of the contract to a new account (`newOwner`). Can only be called by the current owner."
+        },
+        "unsafeBlockSigner()": {
+          "returns": {
+            "addr_": "Address of the unsafe block signer."
+          }
+        },
+        "version()": {
+          "custom:semver": "3.14.0"
+        }
+      },
+      "stateVariables": {
+        "UNSAFE_BLOCK_SIGNER_SLOT": {
+          "details": "NOTE: this value will be migrated to another storage slot in a future version.         User input should not be placed in storage in this contract until this migration         happens. It is unlikely that keccak second preimage resistance will be broken,         but it is better to be safe than sorry."
+        }
+      },
+      "title": "SystemConfig",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "ProxyAdminOwnedBase_NotProxyAdmin()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner or the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotResolvedDelegateProxy()": [
+          {
+            "notice": "Thrown when the current contract is not a ResolvedDelegateProxy."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotSharedProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not the same as the         ProxyAdmin owner of the other Proxy address provided."
+          }
+        ],
+        "ProxyAdminOwnedBase_ProxyAdminNotFound()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not found."
+          }
+        ],
+        "ReinitializableBase_ZeroInitVersion()": [
+          {
+            "notice": "Thrown when the initialization version is zero."
+          }
+        ],
+        "SystemConfig_InvalidFeatureState()": [
+          {
+            "notice": "Thrown when attempting to enable/disable a feature when already enabled/disabled,         respectively."
+          }
+        ]
+      },
+      "events": {
+        "ConfigUpdate(uint256,uint8,bytes)": {
+          "notice": "Emitted when configuration is updated."
+        },
+        "FeatureSet(bytes32,bool)": {
+          "notice": "Emitted when a feature is set."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "BATCH_INBOX_SLOT()": {
+          "notice": "Storage slot that the batch inbox address is stored at."
+        },
+        "DELAYED_WETH_SLOT()": {
+          "notice": "Storage slot that the DelayedWETH address is stored at."
+        },
+        "L1_CROSS_DOMAIN_MESSENGER_SLOT()": {
+          "notice": "Storage slot that the L1CrossDomainMessenger address is stored at."
+        },
+        "L1_ERC_721_BRIDGE_SLOT()": {
+          "notice": "Storage slot that the L1ERC721Bridge address is stored at."
+        },
+        "L1_STANDARD_BRIDGE_SLOT()": {
+          "notice": "Storage slot that the L1StandardBridge address is stored at."
+        },
+        "OPTIMISM_MINTABLE_ERC20_FACTORY_SLOT()": {
+          "notice": "Storage slot that the OptimismMintableERC20Factory address is stored at."
+        },
+        "OPTIMISM_PORTAL_SLOT()": {
+          "notice": "Storage slot that the OptimismPortal address is stored at."
+        },
+        "START_BLOCK_SLOT()": {
+          "notice": "Storage slot for block at which the op-node can start searching for logs from."
+        },
+        "UNSAFE_BLOCK_SIGNER_SLOT()": {
+          "notice": "Storage slot that the unsafe block signer is stored at.         Storing it at this deterministic storage slot allows for decoupling the storage         layout from the way that `solc` lays out storage. The `op-node` uses a storage         proof to fetch this value."
+        },
+        "VERSION()": {
+          "notice": "Version identifier, used for upgrades."
+        },
+        "basefeeScalar()": {
+          "notice": "Basefee scalar value. Part of the L2 fee calculation since the Ecotone network upgrade."
+        },
+        "batchInbox()": {
+          "notice": "Getter for the BatchInbox address."
+        },
+        "batcherHash()": {
+          "notice": "Identifier for the batcher.         For version 1 of this configuration, this is represented as an address left-padded         with zeros to 32 bytes."
+        },
+        "blobbasefeeScalar()": {
+          "notice": "Blobbasefee scalar value. Part of the L2 fee calculation since the Ecotone network upgrade."
+        },
+        "constructor": {
+          "notice": "Constructs the SystemConfig contract."
+        },
+        "delayedWETH()": {
+          "notice": "Getter for the DelayedWETH address."
+        },
+        "disputeGameFactory()": {
+          "notice": "Getter for the DisputeGameFactory address."
+        },
+        "eip1559Denominator()": {
+          "notice": "The EIP-1559 base fee max change denominator."
+        },
+        "eip1559Elasticity()": {
+          "notice": "The EIP-1559 elasticity multiplier."
+        },
+        "gasLimit()": {
+          "notice": "L2 block gas limit."
+        },
+        "getAddresses()": {
+          "notice": "Consolidated getter for the Addresses struct."
+        },
+        "guardian()": {
+          "notice": "Returns the guardian address of the SuperchainConfig."
+        },
+        "initVersion()": {
+          "notice": "Getter for the current initialization version."
+        },
+        "initialize(address,uint32,uint32,bytes32,uint64,address,(uint32,uint8,uint8,uint32,uint32,uint128),address,(address,address,address,address,address,address),uint256,address)": {
+          "notice": "Initializer.         The resource config must be set before the require check."
+        },
+        "isFeatureEnabled(bytes32)": {
+          "notice": "Bytes32 feature flag name to boolean enabled value."
+        },
+        "l1CrossDomainMessenger()": {
+          "notice": "Getter for the L1CrossDomainMessenger address."
+        },
+        "l1ERC721Bridge()": {
+          "notice": "Getter for the L1ERC721Bridge address."
+        },
+        "l1StandardBridge()": {
+          "notice": "Getter for the L1StandardBridge address."
+        },
+        "l2ChainId()": {
+          "notice": "The L2 chain ID that this SystemConfig configures."
+        },
+        "maximumGasLimit()": {
+          "notice": "Returns the maximum L2 gas limit that can be safely set for the system to         operate. This bound is used to prevent the gas limit from being set too high         and causing the system to be unable to process and/or prove L2 blocks."
+        },
+        "minBaseFee()": {
+          "notice": "The minimum base fee, in wei."
+        },
+        "minimumGasLimit()": {
+          "notice": "Returns the minimum L2 gas limit that can be safely set for the system to         operate. The L2 gas limit must be larger than or equal to the amount of         gas that is allocated for deposits per block plus the amount of gas that         is allocated for the system transaction.         This function is used to determine if changes to parameters are safe."
+        },
+        "operatorFeeConstant()": {
+          "notice": "The operator fee constant."
+        },
+        "operatorFeeScalar()": {
+          "notice": "The operator fee scalar."
+        },
+        "optimismMintableERC20Factory()": {
+          "notice": "Getter for the OptimismMintableERC20Factory address."
+        },
+        "optimismPortal()": {
+          "notice": "Getter for the OptimismPortal address."
+        },
+        "overhead()": {
+          "notice": "Fixed L2 gas overhead. Used as part of the L2 fee calculation.         Deprecated since the Ecotone network upgrade"
+        },
+        "paused()": {
+          "notice": "Returns the current pause state for this network."
+        },
+        "proxyAdmin()": {
+          "notice": "Getter for the ProxyAdmin contract that owns this Proxy contract."
+        },
+        "proxyAdminOwner()": {
+          "notice": "Getter for the owner of the ProxyAdmin."
+        },
+        "resourceConfig()": {
+          "notice": "A getter for the resource config.         Ensures that the struct is returned instead of a tuple."
+        },
+        "scalar()": {
+          "notice": "Dynamic L2 gas overhead. Used as part of the L2 fee calculation.         The most significant byte is used to determine the version since the         Ecotone network upgrade."
+        },
+        "setBatcherHash(address)": {
+          "notice": "Updates the batcher hash by formatting a provided batcher address."
+        },
+        "setBatcherHash(bytes32)": {
+          "notice": "Updates the batcher hash. Can only be called by the owner."
+        },
+        "setDAFootprintGasScalar(uint16)": {
+          "notice": "Updates the DA footprint gas scalar. Can only be called by the owner."
+        },
+        "setEIP1559Params(uint32,uint32)": {
+          "notice": "Updates the EIP-1559 parameters of the chain. Can only be called by the owner."
+        },
+        "setFeature(bytes32,bool)": {
+          "notice": "Sets a feature flag enabled or disabled. Can only be called by the ProxyAdmin or         its owner."
+        },
+        "setGasConfig(uint256,uint256)": {
+          "notice": "Updates gas config. Can only be called by the owner.         Deprecated in favor of setGasConfigEcotone since the Ecotone upgrade."
+        },
+        "setGasConfigEcotone(uint32,uint32)": {
+          "notice": "Updates gas config as of the Ecotone upgrade. Can only be called by the owner."
+        },
+        "setGasLimit(uint64)": {
+          "notice": "Updates the L2 gas limit. Can only be called by the owner."
+        },
+        "setMinBaseFee(uint64)": {
+          "notice": "Updates the minimum base fee. Can only be called by the owner.         Setting this value to 0 is equivalent to disabling the min base fee feature"
+        },
+        "setOperatorFeeScalars(uint32,uint64)": {
+          "notice": "Updates the operator fee parameters. Can only be called by the owner."
+        },
+        "setUnsafeBlockSigner(address)": {
+          "notice": "Updates the unsafe block signer address. Can only be called by the owner."
+        },
+        "startBlock()": {
+          "notice": "Getter for the StartBlock number."
+        },
+        "superchainConfig()": {
+          "notice": "The SuperchainConfig contract that manages the pause state."
+        },
+        "unsafeBlockSigner()": {
+          "notice": "High level getter for the unsafe block signer address.         Unsafe blocks can be propagated across the p2p network if they are signed by the         key corresponding to this address."
+        },
+        "version()": {
+          "notice": "Semantic version."
+        }
+      },
+      "notice": "The SystemConfig contract is used to manage configuration of an Optimism network.         All configuration is stored on L1 and picked up by L2 as part of the derviation of         the L2 chain.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/L1/SystemConfig.sol": "SystemConfig"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 5000
+    },
+    "remappings": [
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":ds-test/=lib/solmate/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      ":forge-std/=lib/openzeppelin-contracts-upgradeable/lib/forge-std/src/",
+      ":halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/L1/IOptimismPortal2.sol": {
+      "keccak256": "0x856f45f2e6849ba942cb22f5d37ad056fc61ff59d8f5fb1199c78163661b0534",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://59d11769b74f8294d1aeaa4370100fab7640e44bd7701654d22415c100e291e4",
+        "dweb:/ipfs/QmeFRWm5VXZsv7XLRNEerZeZm5oEm6ACRoyWb34yaCSboX"
+      ]
+    },
+    "interfaces/L1/IProxyAdminOwnedBase.sol": {
+      "keccak256": "0xed33f4507d93e11e9dd62c74b1fb36efb1388986eaa08f1846bbcd86f4a6b73c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://51ed94b3b3d9fef9f71f0b5859ece50dd0b36b07f07045397f750a60d7e0dfb2",
+        "dweb:/ipfs/QmeGE9BNfqfz63sJCF1eik4CcC47qoRKrSQGu9oUTuXbYT"
+      ]
+    },
+    "interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "interfaces/L1/ISuperchainConfig.sol": {
+      "keccak256": "0x7e6c1d472defaa1ce5fedd8fd9f64feeae5060d5331002b25ec51f0b80c17e35",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://321ec47714977f13ddff1f4a666431fb40033e7f2ed478c6bfbc0da56aabfefc",
+        "dweb:/ipfs/QmdsGFGJLPwf7p1FWRGctD1nshX7y1G9Vc84C3C9ZBxJ1p"
+      ]
+    },
+    "interfaces/L1/ISystemConfig.sol": {
+      "keccak256": "0xbd6400acb4a7119efb46a1c3cc4ada1d36d8e99553732546e2eb479afc029315",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84687ee3383cebd611a3554d123bd8ced425f69dbdedc888109d64c529860c6c",
+        "dweb:/ipfs/QmPFB3iykV4pKqmxYf8GrDXQWkMMyjWjpVNSm96A2UnuAD"
+      ]
+    },
+    "interfaces/L1/proofs/IAnchorStateRegistry.sol": {
+      "keccak256": "0xc124ff3c9cffd7c51bd2818ced848502853303e6eed22ad11d2d388123a22caf",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d61ad577e445d26ff6686b828f79f52d7dad90bb0cee67a392b47526760e76f7",
+        "dweb:/ipfs/QmW7hkm6X3sC8rS2kyudfkn42dUqyWYeNms75wwwcUDJWT"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGame.sol": {
+      "keccak256": "0xf1fb449c8cf4b631065e6c3c8b5396c5c5f07ca56b21fb69058d06b918285e4a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://08a04e7727f4bb431449fd7e4d3d2af7359ed512ee82797fd2271bac406c8cdc",
+        "dweb:/ipfs/QmSaQVb9RHpZoE4utjYAm7q8Rtf97zBGWNua12Bi1p5LgR"
+      ]
+    },
+    "interfaces/L1/proofs/IDisputeGameFactory.sol": {
+      "keccak256": "0xb360d68bef2d0cda14ea8312a993cc836b6888c96ae78d112e56c97b7c6a82fd",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://41c717fc3ce7003fc6a6972ff4057832c196a504a71271df48bddf1682e88315",
+        "dweb:/ipfs/QmfJyJMqsQGhWUntEYfSZ1bM2gumv9obbwtQQpWLBVgYNF"
+      ]
+    },
+    "interfaces/L1/proofs/IInitializable.sol": {
+      "keccak256": "0xcee7e1b0462038c8fb99d8a4924ec9e22549110de0365ce46ea00078253e413b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dc5d32e5065060bfad4066ed2e11f7544c3de1df0f3538c077057a09a6a349d3",
+        "dweb:/ipfs/QmSM8XDRw8KDHnAs3ZQYtuZcV65WauAGMaFCad4nfDP6Ga"
+      ]
+    },
+    "interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "interfaces/universal/IReinitializableBase.sol": {
+      "keccak256": "0xccba2953ea1064bdc13e4425f1869b997737679485ecb80356d3aa93a063621d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac64306368c9a25cfcbcb982f9413ec7a53427840e7dd956350d9b948f68ca1b",
+        "dweb:/ipfs/QmWgxssCQhFC8gL74usmDmnZDoAS6t3HhgacEGjA65sg9t"
+      ]
+    },
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol": {
+      "keccak256": "0x247c62047745915c0af6b955470a72d1696ebad4352d7d3011aef1a2463cd888",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d7fc8396619de513c96b6e00301b88dd790e83542aab918425633a5f7297a15a",
+        "dweb:/ipfs/QmXbP4kiZyp7guuS7xe8KaybnwkRPGrBc2Kbi3vhcTfpxb"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol": {
+      "keccak256": "0x0203dcadc5737d9ef2c211d6fa15d18ebc3b30dfa51903b64870b01a062b0b4e",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://6eb2fd1e9894dbe778f4b8131adecebe570689e63cf892f4e21257bfe1252497",
+        "dweb:/ipfs/QmXgUGNfZvrn6N2miv3nooSs7Jm34A41qz94fu2GtDFcx8"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol": {
+      "keccak256": "0x611aa3f23e59cfdd1863c536776407b3e33d695152a266fa7cfb34440a29a8a3",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9b4b2110b7f2b3eb32951bc08046fa90feccffa594e1176cb91cdfb0e94726b4",
+        "dweb:/ipfs/QmSxLwYjicf9zWFuieRc8WQwE4FisA1Um5jp1iSa731TGt"
+      ]
+    },
+    "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol": {
+      "keccak256": "0x963ea7f0b48b032eef72fe3a7582edf78408d6f834115b9feadd673a4d5bd149",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d6520943ea55fdf5f0bafb39ed909f64de17051bc954ff3e88c9e5621412c79c",
+        "dweb:/ipfs/QmWZ4rAKTQbNG2HxGs46AcTXShsVytKeLs7CUCdCSv5N7a"
+      ]
+    },
+    "src/L1/SystemConfig.sol": {
+      "keccak256": "0x328bd5ffea7732d0a211afa0028ce77d4a4f26cdeaa3db13334c6fbb3c652cf1",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://84a5fa73196d12a3cafce8dd842bb0af81a68075a1b878546c94e563f510a95b",
+        "dweb:/ipfs/QmVVWPtpdSEkaU3drhV2kWuej2sgacMcZt9zkih6SBihEY"
+      ]
+    },
+    "src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "src/libraries/Features.sol": {
+      "keccak256": "0x1329e05fb417796cfc2501ba5982aa5684c60e3f1b7ecaffdb2e99fbb81049a2",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d5276665c1471233e5f5bde543451d1e8db2c3f762a6caa7c8d8d340dced00ce",
+        "dweb:/ipfs/QmZPYTV7apmyXLrjuosGMvPUzNyrtte37HR1Kmh9Mx2ZHT"
+      ]
+    },
+    "src/libraries/Storage.sol": {
+      "keccak256": "0x7ce27a05552aa69afa6b2ab6684dfe99f27366cf8ef2046baeb1fb62fff0022f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a6a24f3ed56681720707a5ab0372fd67fcb1a4f6fb072c7140cda28bdb70f269",
+        "dweb:/ipfs/QmW9uTpUULV4xmP7A7MoBDeDhVfQgmJG5qVUFGtXxWpWWK"
+      ]
+    },
+    "src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "src/libraries/bridge/LibUDT.sol": {
+      "keccak256": "0x1ccd16620831c21b6c11f5d29d5e53b237f28cb9fd06ac2ec504a0c3d6f5d9df",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://63fe7b9811c47009eb197020517000763b098ff9057f7366de3e487a21ff37dd",
+        "dweb:/ipfs/QmR251VgbMigtZYeX2YPWnQZZstTBrUzB47k98sCm9jw1x"
+      ]
+    },
+    "src/libraries/bridge/Types.sol": {
+      "keccak256": "0xa8a74d3165bd04ce536afe1da0fabbeca057bcae18cafb4ae421e75379c0bd25",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a38872ed42a6bf6f73a5e21660c5c73333f675c4fc58c68d52a95f9c9173f48f",
+        "dweb:/ipfs/QmU5NtmSeH6YvycdYh1Q2SXzwky9PWPGJqiYc1L3tzxgLQ"
+      ]
+    },
+    "src/universal/ProxyAdminOwnedBase.sol": {
+      "keccak256": "0x3408bbee5ff0e2d4c5963300100e4e83d2f33bf069f15a2eda1dd8683c8573a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4fc94957a63217f207d3eed0b1c1e8ed7792aa6e7f8c7a4ac1b0b5caa8b8033e",
+        "dweb:/ipfs/QmSSBmvfeKrANfavbWqEswxyP7sW15uVF73xFsPs14wyhV"
+      ]
+    },
+    "src/universal/ReinitializableBase.sol": {
+      "keccak256": "0xe9ac7737a59b3b2cbbd866eeeea3ecd82f318717eef1508fcd0aba53eeab1b5b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://44d504c605d78ce8ab24b70aa76c410e626b7fea47733a00f037defa7125d704",
+        "dweb:/ipfs/QmeHDbWPawsW6fU7sJkuwfup69tXJdGEz9ieNxJ7kP3NWw"
+      ]
+    }
+  },
+  "version": 1
+}

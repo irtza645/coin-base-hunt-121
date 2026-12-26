@@ -1,0 +1,4214 @@
+{
+  "program": "https://cantina.xyz/bounties/55316f42-3c5e-4746-9bd0-0f18dcbc344b?assetGroup=0&overviewTab=1",
+  "scopeTier": 0,
+  "collectedAt": "2026-12-26T10:00:40.822274+00:00",
+  "contracts": [
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000006",
+      "label": "WETH9",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000006",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000006?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:09.664358+00:00",
+      "matchId": "37651",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:47Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.5.17+commit.d19bba13",
+        "compilerSettings": {
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": []
+        },
+        "name": "WETH9",
+        "fullyQualifiedName": "WETH9.sol:WETH9"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "a2e99902ce139cd47346b4c7c997a985dd5cd23f188c1474094445ba65c980d4"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000007",
+      "label": "L2CrossDomainMessenger",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000007",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000007?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:09.666028+00:00",
+      "matchId": "37631",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:46Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xFe016829CbD44B469a4Bb76Ed95343A9458DCbA6",
+            "name": "L2CrossDomainMessenger"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "38380bd6fbb15ac062d6e12078edbeef93f7d12f47d8cb827e681a99e34b5c81"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000010",
+      "label": "L2StandardBridge",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000010",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000010?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:09.668181+00:00",
+      "matchId": "37650",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:47Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xff312C3496f0848CD94d71dC06C434D487A46a10",
+            "name": "L2StandardBridge"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "4aca6c17102d3cb34237ab623163b9d86e646fd06a749e98246c9fba06ea069a"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000011",
+      "label": "SequencerFeeVault",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000011",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000011?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:09.671177+00:00",
+      "matchId": "52479",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:39:00Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x31574645D1Cc22778e10b394BF3713beA4aa2B68",
+            "name": "SequencerFeeVault"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "c3f0da1fdb33fcd64b5672330e60f37b201d6de8cb52e0a916a9d024659a0877"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xF10122D428B4bc8A9d050D06a2037259b4c4B83B",
+      "label": "OptimismMintableERC20Factory",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0xf10122d428b4bc8a9d050d06a2037259b4c4b83b",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xF10122D428B4bc8A9d050D06a2037259b4c4B83B?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:13.401687+00:00",
+      "matchId": "1447249",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-06-24T02:58:43Z",
+      "deployment": {
+        "transactionHash": "0xd267280e459e3323d71da55c3f98543c5bc0c4a568de7e7233a7b709310797b8",
+        "blockNumber": "13847200",
+        "transactionIndex": "61",
+        "deployer": "0xfd896Bf5Eba7E1B9843B91ef6182DE16B547273B"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/src/",
+            ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            ":ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":openzeppelin/=lib/openzeppelin-contracts/contracts/",
+            ":optimism/=lib/optimism/packages/contracts-bedrock/src/",
+            ":solady/=lib/solady/src/",
+            ":solmate/=lib/solmate/src/",
+            ":src/universal/=lib/optimism/packages/contracts-bedrock/src/universal/"
+          ]
+        },
+        "name": "ERC20Factory",
+        "fullyQualifiedName": "src/ERC20Factory.sol:ERC20Factory"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 12,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "a1c1404622dcedcad9066ee83a1a038ba8c2764c2c1a6de5de8fbe1076e3e183"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x420000000000000000000000000000000000000F",
+      "label": "GasPriceOracle",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x420000000000000000000000000000000000000f",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x420000000000000000000000000000000000000F?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:13.406128+00:00",
+      "matchId": "2905937",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:37Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1",
+            "name": "GasPriceOracle"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "371e215224b583d28e8a33c5e4845ffd3cc1c4d477754e602710456238dadde8"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000015",
+      "label": "L1Block",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000015",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000015?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:13.407451+00:00",
+      "matchId": "37695",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:48Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "d48f76b9b72138aafa5d8055c882b20166cf0ac35105376f0c921388a65bb112"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000016",
+      "label": "L2ToL1MessagePasser",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000016",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000016?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:14.234973+00:00",
+      "matchId": "37641",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:47Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xF729d45aA58A015835A745474D4bd18551C3A92c",
+            "name": "L2ToL1MessagePasser"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "6b298c36b6e102d8bacdf7602304b092b6c8ca3bcde1c57973b0cd3b3f0da065"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000014",
+      "label": "L2ERC721Bridge",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000014",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000014?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:17.358114+00:00",
+      "matchId": "38908",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:36:07Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x6cf5489360C17e648d9009c74019699aa716d60c",
+            "name": "L2ERC721Bridge"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "923ca8916604390aa0732fe8b1246b5b6ab0563a34b4f4d0f92b5520045ed1b4"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000017",
+      "label": "OptimismMintableERC721Factory",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000017",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000017?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:17.383418+00:00",
+      "matchId": "37622",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T10:35:46Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x6e4f4f3E193880339c79605F88a2CD15370C8e02",
+            "name": "OptimismMintableERC721Factory"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "904d801d78262feb2601f6f2eec2bd3973d0916e7b7da05b34641618c560ae05"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000018",
+      "label": "ProxyAdmin",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000018",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000018?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:17.790351+00:00",
+      "matchId": "2905938",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:37Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xC0d3C0D3c0d3C0d3c0d3c0D3C0D3C0d3C0D30018",
+            "name": "ProxyAdmin"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "eb0c79bcc999e02717128e8ed2e19344188351ecc8597841d6a889343be0e9f2"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000019",
+      "label": "BaseFeeVault",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000019",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000019?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:18.404735+00:00",
+      "matchId": "2906004",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:39Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x113B0749737B06D94267fe59e935D38e13849deF"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "177ade788ab0b938ce3a274a615dd1b2becd154babbeb3b2b13bc5a88496ab13"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x420000000000000000000000000000000000001a",
+      "label": "L1FeeVault",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x420000000000000000000000000000000000001a",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x420000000000000000000000000000000000001a?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:20.819095+00:00",
+      "matchId": "2905999",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:38Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x93759deE9D2100Ca0a0e3EA10A0e5Cc5f07b229B",
+            "name": "BaseFeeVault"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "8d3982dadcd94f5678cf7d07bc2d8d15f848dd7a4ef2ccb520bcd295e6cfb47e"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000021",
+      "label": "EAS",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000021",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000021?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:20.827747+00:00",
+      "matchId": "2905975",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:38Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xb6288DE3f61E3aCfAf4f1b0923656e2ab78C1Ad4",
+            "name": "EAS"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "7d2d9abb36417250f97f8313069fd531a648c729616dbc1cdb5cf8c3ca0a273e"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4200000000000000000000000000000000000020",
+      "label": "EASSchemaRegistry",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0x4200000000000000000000000000000000000020",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4200000000000000000000000000000000000020?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:20.854135+00:00",
+      "matchId": "2905988",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T16:59:38Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": []
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xA88AB4351cC11acd42Ca148cd98Cfd91294Aa7BD",
+            "name": "SchemaRegistry"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "160786e567cc08ea1f30e19e2aa298d6935830a414b2fbc10e0b751c60a9e7ba"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000",
+      "label": "LegacyERC20ETH",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/base/0xdeaddeaddeaddeaddeaddeaddeaddeaddead0000",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xDeadDeAddeAddEAddeadDEaDDEAdDeaDDeAD0000?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:20.865833+00:00",
+      "status": "source_unavailable",
+      "error": "HTTP Error 404: Not Found",
+      "alternativeProviderErrors": {
+        "Blockscout": "HTTP Error 403: Forbidden",
+        "Tenderly": "HTTP Error 404: Not Found"
+      }
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x8EfB6B5c4767B09Dc9AA6Af4eAA89F749522BaE2",
+      "label": "AddressManager",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x8efb6b5c4767b09dc9aa6af4eaa89f749522bae2",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x8EfB6B5c4767B09Dc9AA6Af4eAA89F749522BaE2?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:25.954172+00:00",
+      "matchId": "251279",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T11:03:58Z",
+      "deployment": {
+        "transactionHash": "0x01fb3e2e9a399c212ea33b0798810581c043dfa2ccbbaa1ffb01f6256489ba14",
+        "blockNumber": "17482143",
+        "transactionIndex": "122",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "AddressManager",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol:AddressManager"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 3,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "a45fcaee759592ef3220ef803c17318885ed33fe6e48039f060ce7642e63e5a7"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xc08b8fFAF04Abb1d7013B74a0E57Eccbd7fa5A70",
+      "label": "AggregateVerifier",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0xc08b8ffaf04abb1d7013b74a0e57eccbd7fa5a70",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xc08b8fFAF04Abb1d7013B74a0E57Eccbd7fa5A70?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:26.057580+00:00",
+      "matchId": "58430356",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-05T00:33:42Z",
+      "deployment": {
+        "transactionHash": "0xc2f3aec472499a87f0bc14bab6aefb22edeb8222167e072dbedd54361ca6f298",
+        "blockNumber": "26285895",
+        "transactionIndex": "188",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "ds-test/=lib/solady/lib/ds-test/src/",
+            "solady/=lib/solady/"
+          ]
+        },
+        "name": "AggregateVerifier",
+        "fullyQualifiedName": "src/L1/proofs/AggregateVerifier.sol:AggregateVerifier"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 23,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "cc878353a43c623a7501e8365a21c433518735e41ec7b7e50ca74601c6bf12b8"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x909f6cf47ed12f010A796527f562bFc26C7F4E72",
+      "label": "AnchorStateRegistryProxy",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x909f6cf47ed12f010a796527f562bfc26c7f4e72",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x909f6cf47ed12f010A796527f562bFc26C7F4E72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:26.127022+00:00",
+      "matchId": "46828344",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-08-26T13:15:46Z",
+      "deployment": {
+        "transactionHash": "0x98ef4f3ecc10996b184385bd4ca5b877dce0a3b527d88f4ee0cfe296cf004a38",
+        "blockNumber": "23527741",
+        "transactionIndex": "299",
+        "deployer": "0x1841CB3C2ce6870D0417844C817849da64E6e937"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "none"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@cwia/=lib/clones-with-immutable-args/src/",
+            ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+            ":@solady/=lib/lib-keccak/lib/solady/src/",
+            ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            ":lib-keccak/=lib/lib-keccak/contracts/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solady/=lib/solady/src/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "src/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x4483F964F6711Cb55f633820ED174E780369b99D",
+            "name": "AnchorStateRegistry"
+          }
+        ]
+      },
+      "sourcesArchived": 16,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "7bf5e4d4c05fa1d0f11385b702a62327222cac45656bc19e932066bf545cd2f4"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x7227d8C477CD0A9EC1446A19b1FCf940Ba3Fba17",
+      "label": "CertManager",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x7227d8c477cd0a9ec1446a19b1fcf940ba3fba17",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x7227d8C477CD0A9EC1446A19b1FCf940Ba3Fba17",
+      "retrievedAt": "2026-12-26T09:58:34.302788+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 6,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "b1ac1ba44b38acb7fb154ceb7306fb027d853b7de8af842de9e3f14373d0e289",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "CertManager",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xd0D07924AdD740a87e41Ca8A0d4CBBf6b074EF71",
+      "label": "DelayedWETHProxy",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0xd0d07924add740a87e41ca8a0d4cbbf6b074ef71",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xd0D07924AdD740a87e41Ca8A0d4CBBf6b074EF71?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:30.604339+00:00",
+      "matchId": "46829348",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-08-26T13:50:13Z",
+      "deployment": {
+        "transactionHash": "0xfd842c6b1c4aad8ae12b603e378a5c3b87265966c9d2eecf5c8f01247cd20972",
+        "blockNumber": "25145976",
+        "transactionIndex": "595",
+        "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/contracts/src/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x437c42d7927fe396E54da837d6aC57756cD868e3",
+            "name": "DelayedWETH"
+          }
+        ]
+      },
+      "sourcesArchived": 3,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "b1ea5146d67a03007e8b645e01576167befbe23abeb6b2d0dd1b1e27c2dfe16d"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e",
+      "label": "DisputeGameFactoryProxy",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x43edb88c4b80fdd2adff2412a7bebf9df42cb40e",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:31.040311+00:00",
+      "matchId": "5612729",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-11-09T12:00:00Z",
+      "deployment": {
+        "transactionHash": "0x952abe6f0168992ba003effda8e6211f20ed2ef08c3f86ab781a2225fd265ab3",
+        "blockNumber": "20914005",
+        "transactionIndex": "122",
+        "deployer": "0x4B7FcC44F12b1F7A61D0E5f34521cF37E38e23E5"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "none"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@cwia/=lib/clones-with-immutable-args/src/",
+            ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+            ":@solady/=lib/lib-keccak/lib/solady/src/",
+            ":clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            ":lib-keccak/=lib/lib-keccak/contracts/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solady/=lib/solady/src/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "src/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x94eab8f73fd83407D26C006D159923760D483029",
+            "name": "DisputeGameFactory"
+          }
+        ]
+      },
+      "sourcesArchived": 16,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "c525837628cb8bea8872541d2652cc58821a002dd790cc206338d58425b91c53"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x866E82a600A1414e583f7F13623F1aC5d58b0Afa",
+      "label": "L1CrossDomainMessenger",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x866e82a600a1414e583f7f13623f1ac5d58b0afa",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x866E82a600A1414e583f7F13623F1aC5d58b0Afa?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:31.140712+00:00",
+      "matchId": "241190",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T11:02:54Z",
+      "deployment": {
+        "transactionHash": "0x9da775120e5b13e684db15506fff093c38c0b02e36986e9ff5e32f15c435f613",
+        "blockNumber": "17482143",
+        "transactionIndex": "136",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "ResolvedDelegateProxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/legacy/ResolvedDelegateProxy.sol:ResolvedDelegateProxy"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 4,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "527b36108807a35eed176b1f3dc111cd0e2da10fc3195ab7210004f2fe768d99"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x608d94945A64503E642E6370Ec598e519a2C1E53",
+      "label": "L1ERC721Bridge",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x608d94945a64503e642e6370ec598e519a2c1e53",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x608d94945A64503E642E6370Ec598e519a2C1E53?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:31.193351+00:00",
+      "matchId": "176790",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:55:23Z",
+      "deployment": {
+        "transactionHash": "0x58df07f8ee32a3d602e15f4ee777886efdb8241a0c2102370756a568c86748fc",
+        "blockNumber": "17482143",
+        "transactionIndex": "151",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x74f1aC50EB0BE98853805D381C884f5f9abDEcf9"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "0cfff2d7e236ee0c7a0461bb358e5140adb6cd351e25402a8146b697b5900cc5"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x3154Cf16ccdb4C6d922629664174b904d80F2C35",
+      "label": "L1StandardBridge",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x3154cf16ccdb4c6d922629664174b904d80f2c35",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x3154Cf16ccdb4C6d922629664174b904d80F2C35?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:36.588119+00:00",
+      "matchId": "105580",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:46:43Z",
+      "deployment": {
+        "transactionHash": "0xa4982150b369fa4038863ef2324e8808f3da2f30c720152ae8614459e0b57b91",
+        "blockNumber": "17482143",
+        "transactionIndex": "125",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "L1ChugSplashProxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/legacy/L1ChugSplashProxy.sol:L1ChugSplashProxy"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "919cc8a5ec713b5a3af94dc6bde0c7da9e820bf9b158f3b8f8681d84a524b193"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x47C1ab20fac92c789d9e5708D06641c79b03C460",
+      "label": "NitroValidator",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x47c1ab20fac92c789d9e5708d06641c79b03c460",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x47C1ab20fac92c789d9e5708D06641c79b03C460",
+      "retrievedAt": "2026-12-26T09:58:34.965600+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 6,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "a0f4383cf1b747d02078d34cafe56f525d00b2d8fc38a7f6c46564a10068685f",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "NitroValidator",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x05cc379EBD9B30BbA19C6fA282AB29218EC61D84",
+      "label": "OptimismMintableERC20Factory",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x05cc379ebd9b30bba19c6fa282ab29218ec61d84",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x05cc379EBD9B30BbA19C6fA282AB29218EC61D84?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:36.705258+00:00",
+      "matchId": "17938",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:22:31Z",
+      "deployment": {
+        "transactionHash": "0xce48ee505e8660dbabf73f157d4637e985521c7f8bbfaa6e4c7c9af13c3e741a",
+        "blockNumber": "17482143",
+        "transactionIndex": "148",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x8ee6fB13c6c9a7e401531168E196Fbf8b05cEabB"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "253d79aee7d332291202ec01fb6c0d0b37341fb4e6921881cf9b7c14d1cd851e"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x49048044D57e1C92A77f79988d21Fa8fAF74E97e",
+      "label": "OptimismPortal",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x49048044d57e1c92a77f79988d21fa8faf74e97e",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x49048044D57e1C92A77f79988d21Fa8fAF74E97e?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:37.066281+00:00",
+      "matchId": "143717",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:51:31Z",
+      "deployment": {
+        "transactionHash": "0x57c102f31c77771203f635fe7efc43166305877f89b6075e63a78f19b4f160a7",
+        "blockNumber": "17482143",
+        "transactionIndex": "142",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70",
+            "name": "OptimismPortal2"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "ac59459d48d66da3d329b40482d4bedb02cab1e5d82bbab00c2f27408697439d"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xe0aa6868e14300355001130C6DC29f2f4467D86c",
+      "label": "P384Verifier",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0xe0aa6868e14300355001130c6dc29f2f4467d86c",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0xe0aa6868e14300355001130C6DC29f2f4467D86c",
+      "retrievedAt": "2026-12-26T09:58:35.381184+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 5,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "b352eacc35732722442d2aadf82303ef16e7947dcf673d58477cc735a206faa3",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "P384Verifier",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x7480Afc8D99a5c645c247dB5A1e4a4f440e6e095",
+      "label": "ProtocolVersionsProxy",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x7480afc8d99a5c645c247db5a1e4a4f440e6e095",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x7480Afc8D99a5c645c247dB5A1e4a4f440e6e095",
+      "retrievedAt": "2026-12-26T09:58:37.538985+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 10,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "a7aa0bed947647cf6981c6bc4bb15fd11b30e1b639b0919ff8c28af3ed7874e3",
+      "proxyResolution": {
+        "isProxy": true,
+        "implementations": [
+          {
+            "address": "0xE01aF68e2cb6c4335b17279393E0D60f6F0406f2"
+          }
+        ]
+      },
+      "contractName": "Proxy",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x0475cBCAebd9CE8AfA5025828d5b98DFb67E059E",
+      "label": "ProxyAdmin",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x0475cbcaebd9ce8afa5025828d5b98dfb67e059e",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x0475cBCAebd9CE8AfA5025828d5b98DFb67E059E?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:40.602233+00:00",
+      "matchId": "16827",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:20:28Z",
+      "deployment": {
+        "transactionHash": "0x2902242b6536965e4b4823ac0619318d30214e39f0513264d3b82db78aeb19fe",
+        "blockNumber": "17482143",
+        "transactionIndex": "119",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "ProxyAdmin",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/ProxyAdmin.sol:ProxyAdmin"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 6,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "db9e6c2560d5fad70f7249c0720d0954d2be490614504c77669f6e0c3c15de44"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x5005aBa3DFf7C940fcc1e48DccCAD611a80eEB85",
+      "label": "RiscZeroSetVerifier",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x5005aba3dff7c940fcc1e48dcccad611a80eeb85",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x5005aBa3DFf7C940fcc1e48DccCAD611a80eEB85?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:40.607309+00:00",
+      "matchId": "46827728",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-08-26T12:31:34Z",
+      "deployment": {
+        "transactionHash": "0x1af653607002b991bd14c82ba363f7b8ae295f75dd27aaa5008aa8a31723548f",
+        "blockNumber": "23277627",
+        "transactionIndex": "130",
+        "deployer": "0xC450a7c66f97202605c1B46ED0735DbE49c8F4fB"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.26+commit.8a97fa7a",
+        "compilerSettings": {
+          "viaIR": true,
+          "metadata": {
+            "appendCBOR": true,
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 10000,
+            "enabled": true
+          },
+          "evmVersion": "cancun",
+          "remappings": [
+            "forge-std/=../lib/forge-std/src/",
+            "openzeppelin/=../lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/contracts/",
+            "ds-test/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+            "erc4626-tests/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "openzeppelin-contracts/=/Users/angelo/dev/risc-zero/risc0-ethereum/lib/openzeppelin-contracts/contracts/"
+          ]
+        },
+        "name": "RiscZeroSetVerifier",
+        "fullyQualifiedName": "src/RiscZeroSetVerifier.sol:RiscZeroSetVerifier"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 6,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "9d9aa8acf0359cd36a1ee542dfa9a369339267da09a3eb718c280e139c190be8"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x8EaB2D97Dfce405A1692a21b3ff3A172d593D319",
+      "label": "RiscZeroVerifierRouter",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x8eab2d97dfce405a1692a21b3ff3a172d593d319",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x8EaB2D97Dfce405A1692a21b3ff3A172d593D319?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:43.501702+00:00",
+      "matchId": "2746559",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T16:22:21Z",
+      "deployment": {
+        "transactionHash": "0x774c014f325042473274112d8757ba07f06843165ae054bf6661e2ea53057a94",
+        "blockNumber": "20079232",
+        "transactionIndex": "32",
+        "deployer": "0xC450a7c66f97202605c1B46ED0735DbE49c8F4fB"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.23+commit.f704f362",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "paris",
+          "remappings": [
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":ds-test/=lib/openzeppelin-contracts/lib/forge-std/lib/ds-test/src/",
+            ":erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":openzeppelin/=lib/openzeppelin-contracts/"
+          ]
+        },
+        "name": "RiscZeroVerifierRouter",
+        "fullyQualifiedName": "contracts/src/RiscZeroVerifierRouter.sol:RiscZeroVerifierRouter"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 6,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "998759438e52ecc23180acfb119145e18bb8d80e8fbc1a87cce1c87b04320094"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x73a79Fab69143498Ed3712e519A88a918e1f4072",
+      "label": "SystemConfig",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x73a79fab69143498ed3712e519a88a918e1f4072",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x73a79Fab69143498Ed3712e519A88a918e1f4072?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:43.541174+00:00",
+      "matchId": "209174",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:59:24Z",
+      "deployment": {
+        "transactionHash": "0x8f5d71255083a72dabc510921b763c49f6dd490d69b42c20d3bd7761aa93f177",
+        "blockNumber": "17482143",
+        "transactionIndex": "155",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x56ca4f4F5Ba9B42d360B48429e8C4a60C5A0795D",
+            "name": "SystemConfig"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "2e3439e5ea770530c82e5696a40c0cb8f422b3c743a95bfd054fe134724236c9"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x1fE3fdd1F0193Dd657C0a9AAC37314D6B479E557",
+      "label": "SystemDictator",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x1fe3fdd1f0193dd657c0a9aac37314d6b479e557",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1fE3fdd1F0193Dd657C0a9AAC37314D6B479E557?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:43.825908+00:00",
+      "matchId": "65897",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T10:41:21Z",
+      "deployment": {
+        "transactionHash": "0xd509b9eb64f7b7d9ca844d44023da25a92ce5ef6afdaf56a1115888d684d9342",
+        "blockNumber": "17482143",
+        "transactionIndex": "162",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0xB85Fe401c98aa0d464c8F6bed4778Ed61f2152B7",
+            "name": "SystemDictator"
+          }
+        ]
+      },
+      "sourcesArchived": 1,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "c9bbe2c89a0a9ef79995ac6790b1ff3b0f2298a2627cc1e7af1648eccb917293"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA",
+      "label": "TEEProverRegistryProxy",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x1af2a7e537de2ee795de5b8bfbb1ad0dd513a5aa",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:43.977533+00:00",
+      "matchId": "46827335",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-08-26T12:15:54Z",
+      "deployment": {
+        "transactionHash": "0x050816abd8454edd9aee85bd901bf790dbb4d779eb9508ff473d3d970c9a3f33",
+        "blockNumber": "25145975",
+        "transactionIndex": "494",
+        "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "Proxy",
+        "fullyQualifiedName": "lib/contracts/src/universal/Proxy.sol:Proxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "EIP1967Proxy",
+        "implementations": [
+          {
+            "address": "0x1d8728CabC8BC022005dd08D02a749B8a32Af440",
+            "name": "TEEProverRegistry"
+          }
+        ]
+      },
+      "sourcesArchived": 3,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "0650d788aef0fd252f3aa9bd9ae8d7728fc548800daa1336ce24f48499960bcf"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x1FbA0C57b07Af804A9717e51dec9CC27FBC12228",
+      "label": "TEEVerifier",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0x1fba0c57b07af804a9717e51dec9cc27fbc12228",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1FbA0C57b07Af804A9717e51dec9CC27FBC12228?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:47.286919+00:00",
+      "matchId": "30876697",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-06-04T14:14:27Z",
+      "deployment": {
+        "transactionHash": "0x6e5eb03f9bd769d96710d7c670d3c23b86db3e4ef26940c42dfb07b19b7dec0c",
+        "blockNumber": "25145977",
+        "transactionIndex": "114",
+        "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "TEEVerifier",
+        "fullyQualifiedName": "lib/contracts/src/multiproof/tee/TEEVerifier.sol:TEEVerifier"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 37,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "9459c231272f9f8cee5d2d61a9c4516a2d5a483a35f896f498ed48990df1f8f1"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xB88D95bDf6972508942d184866890c1834219B75",
+      "label": "ZkVerifier",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "base/ethereum/0xb88d95bdf6972508942d184866890c1834219b75",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xB88D95bDf6972508942d184866890c1834219B75?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:47.427873+00:00",
+      "matchId": "30255745",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-06-01T23:53:55Z",
+      "deployment": {
+        "transactionHash": "0xdf4df8a4b0d7b929634d2cd88b9cc6c334d446739c365e25b773a2cb835cd99d",
+        "blockNumber": "25225910",
+        "transactionIndex": "195",
+        "deployer": "0x1841CB3C2ce6870D0417844C817849da64E6e937"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "ZkVerifier",
+        "fullyQualifiedName": "lib/contracts/src/multiproof/zk/ZKVerifier.sol:ZkVerifier"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 26,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "4cf6a0055cf59faea6d5219d1e1eff4b537684910f3cdf77929a9f32222f934d"
+    },
+    {
+      "product": "cbBTC",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "label": "cbBTC",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "cbBTC/ethereum/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:47.496496+00:00",
+      "matchId": "5354301",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2025-07-24T04:34:34Z",
+      "deployment": {
+        "transactionHash": "0x09001d384305288073faa8f5cf3051c6cc13d55b66114064be17e12f71469753",
+        "blockNumber": "20570548",
+        "transactionIndex": "104",
+        "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            ":@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            ":@openzeppelin/=lib/openzeppelin-contracts/",
+            ":@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            ":openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            ":stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenProxy",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "ZeppelinOSProxy",
+        "implementations": [
+          {
+            "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+            "name": "FiatTokenV2_1"
+          }
+        ]
+      },
+      "sourcesArchived": 5,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "37071a662da17f47acf174612c38c72c89577019aaefd542e82696bf9dac22b0"
+    },
+    {
+      "product": "cbBTC",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "label": "cbBTC",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "cbBTC/base/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:48.418672+00:00",
+      "matchId": "5325773",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2025-04-10T07:54:37Z",
+      "deployment": {
+        "transactionHash": "0xea266eb1cec7aa4962d6168041d7180b89b77ac407a167ab03fc2bb8a29a26af",
+        "blockNumber": "18688094",
+        "transactionIndex": "2",
+        "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            ":@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            ":@openzeppelin/=lib/openzeppelin-contracts/",
+            ":@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            ":openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            ":stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenProxy",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "ZeppelinOSProxy",
+        "implementations": [
+          {
+            "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+            "name": "FiatTokenV2_1"
+          }
+        ]
+      },
+      "sourcesArchived": 5,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "696d6b38c77746b00164052f67bb7d72d56c0953e55c1c9d774b0c94506a308d"
+    },
+    {
+      "product": "cbBTC",
+      "network": "arbitrum",
+      "chainId": 42161,
+      "address": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "label": "cbBTC",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "cbBTC/arbitrum/0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/42161/0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:50.672163+00:00",
+      "matchId": "5794382",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-12-15T21:45:39Z",
+      "deployment": {
+        "transactionHash": "0xf180e9eafee8efc819641ab780034e0fb1e73908c5851b1ca3742f093aa3466c",
+        "blockNumber": "272420846",
+        "transactionIndex": "1",
+        "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            ":@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            ":@openzeppelin/=lib/openzeppelin-contracts/",
+            ":@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            ":openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            ":stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenProxy",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "ZeppelinOSProxy",
+        "implementations": [
+          {
+            "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+            "name": "FiatTokenV2_1"
+          }
+        ]
+      },
+      "sourcesArchived": 5,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "931be88bafe64309cbfbe152c316e9f0185cc4777f162ec6ac34445bb742f860"
+    },
+    {
+      "product": "cbETH",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+      "label": "cbETH",
+      "role": "scope_address",
+      "parentAddress": null,
+      "directory": "cbETH/ethereum/0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xBe9895146f7AF43049ca1c1AE358B0541Ea49704?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:50.685474+00:00",
+      "matchId": "316890",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T11:10:22Z",
+      "deployment": {
+        "transactionHash": "0xca367fd4a96737c90cf119dd898038d403637b9bbd47256d4ed37d266078f52d",
+        "blockNumber": "14133762",
+        "transactionIndex": "267",
+        "deployer": "0xdf95DC8971217ce0b345B31D8A4B9Cc13D6825c9"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 1000000,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": []
+        },
+        "name": "FiatTokenProxy",
+        "fullyQualifiedName": "centre-tokens/contracts/v1/FiatTokenProxy.sol:FiatTokenProxy"
+      },
+      "proxyResolution": {
+        "isProxy": true,
+        "proxyType": "ZeppelinOSProxy",
+        "implementations": [
+          {
+            "address": "0x31724cA0C982A31fbb5C57f4217AB585271fc9a5",
+            "name": "StakedTokenV1"
+          }
+        ]
+      },
+      "sourcesArchived": 5,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "d8b2acd40edc397c10c03b290e47d5f47ba66eb4406a4d79f7087c2ff97c5e46"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xFe016829CbD44B469a4Bb76Ed95343A9458DCbA6",
+      "label": "L2CrossDomainMessenger",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000007",
+      "directory": "base/base/0xfe016829cbd44b469a4bb76ed95343a9458dcba6",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xFe016829CbD44B469a4Bb76Ed95343A9458DCbA6?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:54.126821+00:00",
+      "matchId": "59728059",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-22T20:31:05Z",
+      "deployment": {
+        "transactionHash": "0x622eec94fd64715562d4f5e10d10fb688878767fd5658684ffccfbcd172bf901",
+        "blockNumber": "53168594",
+        "transactionIndex": "159",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": true
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "forge-std/=lib/forge-std/src/",
+            "ds-test/=lib/forge-std/lib/ds-test/src/",
+            "safe-contracts/=lib/safe-contracts/contracts/",
+            "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            "interfaces/=interfaces/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "L2CrossDomainMessenger",
+        "fullyQualifiedName": "src/L2/L2CrossDomainMessenger.sol:L2CrossDomainMessenger"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 18,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "bb85a14bdb7486f2311c63eca103b5704f50acec899e769b1137d4c4ff411ba6"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xff312C3496f0848CD94d71dC06C434D487A46a10",
+      "label": "L2StandardBridge",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000010",
+      "directory": "base/base/0xff312c3496f0848cd94d71dc06c434d487a46a10",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xff312C3496f0848CD94d71dC06C434D487A46a10?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:54.128266+00:00",
+      "matchId": "59117809",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-11T19:56:55Z",
+      "deployment": {
+        "transactionHash": "0x0bcf2a8c268fb4a2b146fff47e8eff72e479822673fbc3eeacd9b0d37dec698f",
+        "blockNumber": "53168597",
+        "transactionIndex": "193",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "forge-std/=../../lib/forge-std/src/",
+            "@base-contracts/=../../lib/contracts/",
+            "interfaces/=../../lib/contracts/interfaces/",
+            "src/=../../lib/contracts/src/",
+            "lib/=../../lib/",
+            "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+            "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+            "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+            "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+            "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+            "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+          ]
+        },
+        "name": "L2StandardBridge",
+        "fullyQualifiedName": "../../lib/contracts/src/L2/L2StandardBridge.sol:L2StandardBridge"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 26,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "b4cbc9976c593a46b3eed6f39d4a6eafce5e9f309261139e34b2f0626ad798e8"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x31574645D1Cc22778e10b394BF3713beA4aa2B68",
+      "label": "SequencerFeeVault",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000011",
+      "directory": "base/base/0x31574645d1cc22778e10b394bf3713bea4aa2b68",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x31574645D1Cc22778e10b394BF3713beA4aa2B68?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:54.129160+00:00",
+      "matchId": "59216619",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-13T13:29:25Z",
+      "deployment": {
+        "transactionHash": "0x9cb2fc979fd90d0ec36c60b6de5e9ee57fdf244cd26d07655af54f69618f0c23",
+        "blockNumber": "53168553",
+        "transactionIndex": "149",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.25+commit.b61c2a91",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "appendCBOR": true,
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "cancun",
+          "remappings": [
+            "forge-std/=../../lib/forge-std/src/",
+            "@base-contracts/=../../lib/contracts/",
+            "interfaces/=../../lib/contracts/interfaces/",
+            "src/=../../lib/contracts/src/",
+            "lib/=../../lib/",
+            "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+            "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+            "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+            "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+            "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+            "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+          ]
+        },
+        "name": "SequencerFeeVault",
+        "fullyQualifiedName": "../../lib/contracts/src/L2/SequencerFeeVault.sol:SequencerFeeVault"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 15,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "4a000e98f2e131a44f51e10218bbf265684ba6fc4a14561a41da316ddd8c6836"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1",
+      "label": "GasPriceOracle",
+      "role": "implementation",
+      "parentAddress": "0x420000000000000000000000000000000000000F",
+      "directory": "base/base/0x4f1db3c6abd250ba86e0928471a8f7db3afd88f1",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x4f1db3c6AbD250ba86E0928471A8F7DB3AFd88F1?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:54.130734+00:00",
+      "matchId": "50633868",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-09-13T18:07:00Z",
+      "deployment": {
+        "transactionHash": "0x675febfc848d9b30f27dce1aabb6572d1de80c9eaa75773ac2106eeea7ff3aff",
+        "blockNumber": "38950927",
+        "transactionIndex": "3",
+        "deployer": "0x4210000000000000000000000000000000000007"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": true
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "forge-std/=lib/forge-std/src/",
+            "ds-test/=lib/forge-std/lib/ds-test/src/",
+            "safe-contracts/=lib/safe-contracts/contracts/",
+            "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            "interfaces/=interfaces/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "GasPriceOracle",
+        "fullyQualifiedName": "src/L2/GasPriceOracle.sol:GasPriceOracle"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 12,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "dc52bc584a9b54d61541ba011d6558e3d515cdc7804a23bb3e789cbccb42d6d8"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881",
+      "label": "Implementation",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000015",
+      "directory": "base/base/0x8bde8f549f56d405f07e1aa15df9e1fc69839881",
+      "sourceProvider": "Tenderly",
+      "sourceUrl": "https://api.tenderly.co/api/v1/public-contracts/8453/0x8BDE8F549F56D405f07e1aA15Df9e1FC69839881",
+      "retrievedAt": "2026-12-26T10:00:34.001775+00:00",
+      "status": "verified_source_archived",
+      "alternativeProviderErrors": {
+        "Blockscout": "HTTP Error 403: Forbidden"
+      },
+      "sourcesArchived": 4,
+      "contractName": "L1Block",
+      "verificationLevel": "provider_published_verified_source",
+      "verifiedAt": "2026-10-27T19:11:24Z",
+      "sourcifyError": "HTTP Error 404: Not Found",
+      "providerPayloadSha256": "8a0a3695ff573d0022a8ea98125f93b3c1fba21759e8dd23e71b35ae5460963d"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xF729d45aA58A015835A745474D4bd18551C3A92c",
+      "label": "L2ToL1MessagePasser",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000016",
+      "directory": "base/base/0xf729d45aa58a015835a745474d4bd18551c3a92c",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xF729d45aA58A015835A745474D4bd18551C3A92c?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:58.175168+00:00",
+      "matchId": "59576986",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-20T08:32:17Z",
+      "deployment": {
+        "transactionHash": "0x1664e01098d54b24ed34c589bb9de6ba226aed57c2d75599afe62cead55fc52f",
+        "blockNumber": "53168542",
+        "transactionIndex": "179",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "forge-std/=lib/forge-std/src/",
+            "ds-test/=lib/forge-std/lib/ds-test/src/",
+            "safe-contracts/=lib/safe-contracts/contracts/",
+            "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            "interfaces/=interfaces/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "L2ToL1MessagePasser",
+        "fullyQualifiedName": "src/L2/L2ToL1MessagePasser.sol:L2ToL1MessagePasser"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 7,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "42981d4d3c038d298aa9dd11014665b48f5f3881e8b01d027fcb0fc649a62994"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x6cf5489360C17e648d9009c74019699aa716d60c",
+      "label": "L2ERC721Bridge",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000014",
+      "directory": "base/base/0x6cf5489360c17e648d9009c74019699aa716d60c",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x6cf5489360C17e648d9009c74019699aa716d60c?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:58.177351+00:00",
+      "matchId": "59231291",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-13T19:22:05Z",
+      "deployment": {
+        "transactionHash": "0x3aa8f42fef14effb7e6d3f6cc9c5edc904c812f92402e343d39ea43d28d3c3fc",
+        "blockNumber": "53168601",
+        "transactionIndex": "46",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "forge-std/=../../lib/forge-std/src/",
+            "@base-contracts/=../../lib/contracts/",
+            "interfaces/=../../lib/contracts/interfaces/",
+            "src/=../../lib/contracts/src/",
+            "lib/=../../lib/",
+            "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+            "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+            "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+            "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+            "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+            "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+          ]
+        },
+        "name": "L2ERC721Bridge",
+        "fullyQualifiedName": "../../lib/contracts/src/L2/L2ERC721Bridge.sol:L2ERC721Bridge"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 20,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "d67223ec17a703b08909e26ca997a032af0ed663e61eb577bf61020286809a9c"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x6e4f4f3E193880339c79605F88a2CD15370C8e02",
+      "label": "OptimismMintableERC721Factory",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000017",
+      "directory": "base/base/0x6e4f4f3e193880339c79605f88a2cd15370c8e02",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x6e4f4f3E193880339c79605F88a2CD15370C8e02?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:56:58.399802+00:00",
+      "matchId": "58708211",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-07T03:26:27Z",
+      "deployment": {
+        "transactionHash": "0x9e96bd3fd4e2c204d601b51dce0fd81a1051216e003af10d5589c11ed31a1f1f",
+        "blockNumber": "53168583",
+        "transactionIndex": "63",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 5000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "forge-std/=../../lib/forge-std/src/",
+            "@base-contracts/=../../lib/contracts/",
+            "interfaces/=../../lib/contracts/interfaces/",
+            "src/=../../lib/contracts/src/",
+            "lib/=../../lib/",
+            "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+            "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+            "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+            "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+            "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+            "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+          ]
+        },
+        "name": "OptimismMintableERC721Factory",
+        "fullyQualifiedName": "../../lib/contracts/src/L2/OptimismMintableERC721Factory.sol:OptimismMintableERC721Factory"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 15,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "3b66acd5fa0d7b9b2a98bdda4150c77d5a5616630818d4a6327c63f6e1f8862f"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xC0d3C0D3c0d3C0d3c0d3c0D3C0D3C0d3C0D30018",
+      "label": "ProxyAdmin",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000018",
+      "directory": "base/base/0xc0d3c0d3c0d3c0d3c0d3c0d3c0d3c0d3c0d30018",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xC0d3C0D3c0d3C0d3c0d3c0D3C0D3C0d3C0D30018?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:01.871858+00:00",
+      "matchId": "3820712",
+      "match": "match",
+      "creationMatch": null,
+      "runtimeMatch": "match",
+      "verifiedAt": "2024-08-08T22:21:28Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "none"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@cwia/=node_modules/clones-with-immutable-args/src/",
+            ":@openzeppelin/=node_modules/@openzeppelin/",
+            ":@openzeppelin/contracts-upgradeable/=node_modules/@openzeppelin/contracts-upgradeable/",
+            ":@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+            ":@rari-capital/=node_modules/@rari-capital/",
+            ":@rari-capital/solmate/=node_modules/@rari-capital/solmate/",
+            ":clones-with-immutable-args/=node_modules/clones-with-immutable-args/",
+            ":ds-test/=node_modules/ds-test/src/",
+            ":forge-std/=node_modules/forge-std/src/"
+          ]
+        },
+        "name": "ProxyAdmin",
+        "fullyQualifiedName": "contracts/universal/ProxyAdmin.sol:ProxyAdmin"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 120,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "324d7c7d9f7c6e446e7a341298aa3c29f215025f544b0452c033c3f12f0fc673"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x113B0749737B06D94267fe59e935D38e13849deF",
+      "label": "Implementation",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000019",
+      "directory": "base/base/0x113b0749737b06d94267fe59e935d38e13849def",
+      "sourceProvider": "Tenderly",
+      "sourceUrl": "https://api.tenderly.co/api/v1/public-contracts/8453/0x113B0749737B06D94267fe59e935D38e13849deF",
+      "retrievedAt": "2026-12-26T10:00:40.818874+00:00",
+      "status": "verified_source_archived",
+      "alternativeProviderErrors": {
+        "Blockscout": "HTTP Error 403: Forbidden"
+      },
+      "sourcesArchived": 15,
+      "contractName": "BaseFeeVault",
+      "verificationLevel": "provider_published_verified_source",
+      "verifiedAt": "2026-10-27T19:37:43Z",
+      "sourcifyError": "HTTP Error 404: Not Found",
+      "providerPayloadSha256": "7aaa7ab8716546c1c6f2db02faf368341409b22b63db6f2d55e02973d43a8e0c"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x93759deE9D2100Ca0a0e3EA10A0e5Cc5f07b229B",
+      "label": "BaseFeeVault",
+      "role": "implementation",
+      "parentAddress": "0x420000000000000000000000000000000000001a",
+      "directory": "base/base/0x93759dee9d2100ca0a0e3ea10a0e5cc5f07b229b",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x93759deE9D2100Ca0a0e3EA10A0e5Cc5f07b229B?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:02.135602+00:00",
+      "matchId": "59226565",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-11-13T17:20:45Z",
+      "deployment": {
+        "transactionHash": "0xd4e92bd81134a31d6e216a28485ee8bd5e5a829a7e6818225f3b7b2689431f22",
+        "blockNumber": "53168560",
+        "transactionIndex": "134",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.25+commit.b61c2a91",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "appendCBOR": true,
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "cancun",
+          "remappings": [
+            "forge-std/=../../lib/forge-std/src/",
+            "@base-contracts/=../../lib/contracts/",
+            "interfaces/=../../lib/contracts/interfaces/",
+            "src/=../../lib/contracts/src/",
+            "lib/=../../lib/",
+            "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+            "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+            "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+            "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+            "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+            "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+          ]
+        },
+        "name": "BaseFeeVault",
+        "fullyQualifiedName": "../../lib/contracts/src/L2/BaseFeeVault.sol:BaseFeeVault"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 15,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "54f907a7856af52dd873e9efb1ea93a4a5451225b89662c882737ad461efa1c1"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xb6288DE3f61E3aCfAf4f1b0923656e2ab78C1Ad4",
+      "label": "EAS",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000021",
+      "directory": "base/base/0xb6288de3f61e3acfaf4f1b0923656e2ab78c1ad4",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xb6288DE3f61E3aCfAf4f1b0923656e2ab78C1Ad4?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:02.221545+00:00",
+      "matchId": "62806544",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-12-21T06:07:20Z",
+      "deployment": {
+        "transactionHash": "0x530fa028dbabdceba565f7bddfb7b22e8e0580be03a861d7c7e78eb864b87721",
+        "blockNumber": "53168624",
+        "transactionIndex": "128",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.19+commit.7dd6d404",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "appendCBOR": true,
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "paris",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "forge-std/=lib/forge-std/src/",
+            "ds-test/=lib/forge-std/lib/ds-test/src/",
+            "safe-contracts/=lib/safe-contracts/contracts/",
+            "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            "interfaces/=interfaces/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "EAS",
+        "fullyQualifiedName": "src/vendor/eas/EAS.sol:EAS"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 18,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "a91da90a3a0ee20b59af5bba93edacd0fbcecbedfcb2248c94f46f60f6bd3fed"
+    },
+    {
+      "product": "base",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0xA88AB4351cC11acd42Ca148cd98Cfd91294Aa7BD",
+      "label": "SchemaRegistry",
+      "role": "implementation",
+      "parentAddress": "0x4200000000000000000000000000000000000020",
+      "directory": "base/base/0xa88ab4351cc11acd42ca148cd98cfd91294aa7bd",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0xA88AB4351cC11acd42Ca148cd98Cfd91294Aa7BD?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:09.596087+00:00",
+      "matchId": "62806545",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-12-21T06:07:21Z",
+      "deployment": {
+        "transactionHash": "0xe11fccf787e62eb65a7f4d2844941fc1d5821552e5c56a683587c7a8f6173a28",
+        "blockNumber": "53168620",
+        "transactionIndex": "138",
+        "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.19+commit.7dd6d404",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "appendCBOR": true,
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "paris",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "forge-std/=lib/forge-std/src/",
+            "ds-test/=lib/forge-std/lib/ds-test/src/",
+            "safe-contracts/=lib/safe-contracts/contracts/",
+            "kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+            "interfaces/=interfaces/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "SchemaRegistry",
+        "fullyQualifiedName": "src/vendor/eas/SchemaRegistry.sol:SchemaRegistry"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 5,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "e088735f70a8ba031b6e7dc0cf8d24a4dae17ec1df3dc5d4170379f980c48f98"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x4483F964F6711Cb55f633820ED174E780369b99D",
+      "label": "AnchorStateRegistry",
+      "role": "implementation",
+      "parentAddress": "0x909f6cf47ed12f010A796527f562bFc26C7F4E72",
+      "directory": "base/ethereum/0x4483f964f6711cb55f633820ed174e780369b99d",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x4483F964F6711Cb55f633820ED174E780369b99D?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:09.961187+00:00",
+      "matchId": "29644271",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-05-21T20:21:37Z",
+      "deployment": {
+        "transactionHash": "0xb42eb35b932389b1e945ed52230f1cdece516deddeb51a3fc799c2b2e94ec9b5",
+        "blockNumber": "25145979",
+        "transactionIndex": "108",
+        "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "AnchorStateRegistry",
+        "fullyQualifiedName": "lib/contracts/src/dispute/AnchorStateRegistry.sol:AnchorStateRegistry"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 30,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "81391a2f74be77c49b04beacd3435d85e5096a4f63badb7591ee41d4ecc0b44f"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x437c42d7927fe396E54da837d6aC57756cD868e3",
+      "label": "DelayedWETH",
+      "role": "implementation",
+      "parentAddress": "0xd0D07924AdD740a87e41Ca8A0d4CBBf6b074EF71",
+      "directory": "base/ethereum/0x437c42d7927fe396e54da837d6ac57756cd868e3",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x437c42d7927fe396E54da837d6aC57756cD868e3?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:10.381421+00:00",
+      "matchId": "29644391",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-05-21T20:27:25Z",
+      "deployment": {
+        "transactionHash": "0x317b364dcbef5b7913d7803909af798efe1f84f9e731d0dcde4165ff24758d55",
+        "blockNumber": "25145974",
+        "transactionIndex": "576",
+        "deployer": "0x7Ad8E6B7B1f6D66F49559f20053Cef8a7b6c488E"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "@rari-capital/solmate/=lib/solmate/",
+            "@base-contracts/=lib/contracts/",
+            "solady/=lib/solady/src/",
+            "@solady/=lib/solady/src/",
+            "@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "@lib-keccak/=lib/lib-keccak/contracts/lib/",
+            "forge-std/=lib/forge-std/src/",
+            "interfaces/dispute/=lib/contracts/interfaces/dispute/",
+            "interfaces/cannon/=lib/contracts/interfaces/cannon/",
+            "interfaces/multiproof/=lib/contracts/interfaces/multiproof/",
+            "interfaces/universal/=lib/contracts/interfaces/universal/",
+            "interfaces/L1/=lib/contracts/interfaces/L1/",
+            "interfaces/legacy/=lib/contracts/interfaces/legacy/",
+            "src/dispute/=lib/contracts/src/dispute/",
+            "src/multiproof/=lib/contracts/src/multiproof/",
+            "src/universal/=lib/contracts/src/universal/",
+            "src/L1/=lib/contracts/src/L1/",
+            "src/cannon/=lib/contracts/src/cannon/",
+            "src/vendor/=lib/contracts/src/vendor/",
+            "src/libraries/=lib/contracts/src/libraries/",
+            "lib/op-enclave/=lib/op-enclave/",
+            "openzeppelin/=lib/risc0-ethereum/lib/openzeppelin-contracts/",
+            "@openzeppelin/contracts-v5/=lib/contracts/lib/openzeppelin-contracts-v5/contracts/",
+            "@solady-test/=lib/lib-keccak/lib/solady/test/",
+            "automate/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/contracts/",
+            "clones-with-immutable-args/=lib/clones-with-immutable-args/src/",
+            "contracts/=lib/contracts/src/",
+            "ds-test/=lib/clones-with-immutable-args/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "kontrol-cheatcodes/=lib/contracts/lib/kontrol-cheatcodes/src/",
+            "lib-keccak/=lib/lib-keccak/contracts/",
+            "nitro-validator/=lib/op-enclave/contracts/lib/nitro-validator/src/",
+            "op-enclave/=lib/op-enclave/contracts/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "optimism/=lib/op-enclave/contracts/lib/optimism/",
+            "prb-test/=lib/op-enclave/contracts/lib/optimism/packages/contracts-bedrock/lib/automate/lib/prb-test/src/",
+            "risc0-ethereum/=lib/risc0-ethereum/",
+            "safe-contracts/=lib/contracts/lib/safe-contracts/contracts/",
+            "solady-v0.0.245/=lib/solady-v0.0.245/src/",
+            "solidity-lib/=lib/op-enclave/contracts/lib/nitro-validator/lib/solidity-lib/contracts/",
+            "solmate/=lib/solmate/src/",
+            "sp1-contracts/=lib/sp1-contracts/contracts/"
+          ]
+        },
+        "name": "DelayedWETH",
+        "fullyQualifiedName": "lib/contracts/src/dispute/DelayedWETH.sol:DelayedWETH"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 16,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "ec34c8d628493af10c60b254b909a8c69c2238e5694a4bc197c0fa8db694c19a"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x94eab8f73fd83407D26C006D159923760D483029",
+      "label": "DisputeGameFactory",
+      "role": "implementation",
+      "parentAddress": "0x43edB88C4B80fDD2AdFF2412A7BebF9dF42cB40e",
+      "directory": "base/ethereum/0x94eab8f73fd83407d26c006d159923760d483029",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x94eab8f73fd83407D26C006D159923760D483029?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:10.516131+00:00",
+      "matchId": "52057874",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-09-25T00:45:39Z",
+      "deployment": {
+        "transactionHash": "0xf0f82ea5623d52cd4538bed4f84d378223ef8f86dc4abcbe3dfcefae3308afd4",
+        "blockNumber": "26048274",
+        "transactionIndex": "30",
+        "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 5000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "ds-test/=lib/solmate/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "forge-std/=lib/openzeppelin-contracts-upgradeable/lib/forge-std/src/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "DisputeGameFactory",
+        "fullyQualifiedName": "src/L1/proofs/DisputeGameFactory.sol:DisputeGameFactory"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 26,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "1257a30999b9a7316e71aa55e78797f1c116ad35bf43ce2e651f65b268a8b249"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x74f1aC50EB0BE98853805D381C884f5f9abDEcf9",
+      "label": "Implementation",
+      "role": "implementation",
+      "parentAddress": "0x608d94945A64503E642E6370Ec598e519a2C1E53",
+      "directory": "base/ethereum/0x74f1ac50eb0be98853805d381c884f5f9abdecf9",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x74f1aC50EB0BE98853805D381C884f5f9abDEcf9",
+      "retrievedAt": "2026-12-26T09:58:41.008513+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 25,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "7ab926b08a266be7f22a280d4e5825c82737252e5b346d1d94159900d99917ec",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "L1ERC721Bridge",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x8ee6fB13c6c9a7e401531168E196Fbf8b05cEabB",
+      "label": "Implementation",
+      "role": "implementation",
+      "parentAddress": "0x05cc379EBD9B30BbA19C6fA282AB29218EC61D84",
+      "directory": "base/ethereum/0x8ee6fb13c6c9a7e401531168e196fbf8b05ceabb",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0x8ee6fB13c6c9a7e401531168E196Fbf8b05cEabB",
+      "retrievedAt": "2026-12-26T09:58:41.103967+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 46,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "e2497acd6810de614f63c94ced7ba5a42225a1e28af417f0383c31954f733da3",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "OptimismMintableERC20Factory",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70",
+      "label": "OptimismPortal2",
+      "role": "implementation",
+      "parentAddress": "0x49048044D57e1C92A77f79988d21Fa8fAF74E97e",
+      "directory": "base/ethereum/0x03863ab7f64b733cff85c8ff44a86601c568ca70",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x03863Ab7F64B733cFF85C8fF44a86601C568Ca70?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:13.606446+00:00",
+      "matchId": "54957399",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-10-06T06:24:52Z",
+      "deployment": {
+        "transactionHash": "0x64d63897b27ef91aa5fcb3cdd140277536cb1bc5afe2c7ea6b8ef1d0767d42bb",
+        "blockNumber": "26128256",
+        "transactionIndex": "55",
+        "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 5000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "ds-test/=lib/solmate/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts/lib/erc4626-tests/",
+            "forge-std/=lib/openzeppelin-contracts/lib/forge-std/src/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts/lib/halmos-cheatcodes/src/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "OptimismPortal2",
+        "fullyQualifiedName": "src/L1/OptimismPortal2.sol:OptimismPortal2"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 41,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "08ea11b434dcf9516211c15e626d5fbae2719480d8fb466715af3b3b2e25a475"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x56ca4f4F5Ba9B42d360B48429e8C4a60C5A0795D",
+      "label": "SystemConfig",
+      "role": "implementation",
+      "parentAddress": "0x73a79Fab69143498Ed3712e519A88a918e1f4072",
+      "directory": "base/ethereum/0x56ca4f4f5ba9b42d360b48429e8c4a60c5a0795d",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x56ca4f4F5Ba9B42d360B48429e8C4a60C5A0795D?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:13.632015+00:00",
+      "matchId": "53252644",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-09-27T03:10:56Z",
+      "deployment": {
+        "transactionHash": "0x6952fbc7f113fe887aa916a98572225d6f9455a1d75a62c6f95c4e7c55b499a5",
+        "blockNumber": "26048273",
+        "transactionIndex": "63",
+        "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 5000,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "ds-test/=lib/solmate/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "forge-std/=lib/openzeppelin-contracts-upgradeable/lib/forge-std/src/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "SystemConfig",
+        "fullyQualifiedName": "src/L1/SystemConfig.sol:SystemConfig"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 27,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "07b4f730150927955ec5ae2485425f2414c63959f95c29674da6481ac2add218"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xB85Fe401c98aa0d464c8F6bed4778Ed61f2152B7",
+      "label": "SystemDictator",
+      "role": "implementation",
+      "parentAddress": "0x1fE3fdd1F0193Dd657C0a9AAC37314D6B479E557",
+      "directory": "base/ethereum/0xb85fe401c98aa0d464c8f6bed4778ed61f2152b7",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xB85Fe401c98aa0d464c8F6bed4778Ed61f2152B7?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:17.501315+00:00",
+      "matchId": "314760",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T11:10:11Z",
+      "deployment": {
+        "transactionHash": "0x5a5e128b88405f7a84d932b882d60586b06075f487622395cf6466233a3e6414",
+        "blockNumber": "17482144",
+        "transactionIndex": "123",
+        "deployer": "0x6606D3c20CC94cc7aA1D430C0E83a5129976153A"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            ":@base-contracts/=lib/base-contracts/",
+            ":@eth-optimism-bedrock/=lib/optimism/packages/contracts-bedrock/",
+            ":@gnosissafe/contracts/=lib/safe-contracts/contracts/",
+            ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+            ":@rari-capital/solmate/=lib/solmate/",
+            ":base-contracts/=lib/base-contracts/",
+            ":ds-test/=lib/forge-std/lib/ds-test/src/",
+            ":forge-std/=lib/forge-std/src/",
+            ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            ":optimism/=lib/optimism/",
+            ":safe-contracts/=lib/safe-contracts/contracts/",
+            ":solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "SystemDictator",
+        "fullyQualifiedName": "lib/optimism/packages/contracts-bedrock/contracts/deployment/SystemDictator.sol:SystemDictator"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 57,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "d93392ef26e088333ff6e68e8709d0f97aba7a7d861497135057fc8d1a65d8c5"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x1d8728CabC8BC022005dd08D02a749B8a32Af440",
+      "label": "TEEProverRegistry",
+      "role": "implementation",
+      "parentAddress": "0x1af2A7E537DE2eE795DE5B8BfbB1Ad0DD513A5aA",
+      "directory": "base/ethereum/0x1d8728cabc8bc022005dd08d02a749b8a32af440",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x1d8728CabC8BC022005dd08D02a749B8a32Af440?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:17.506807+00:00",
+      "matchId": "52090618",
+      "match": "match",
+      "creationMatch": "match",
+      "runtimeMatch": "match",
+      "verifiedAt": "2026-09-25T02:30:04Z",
+      "deployment": {
+        "transactionHash": "0xd063cb43ea0f95b3af10a585bb9169a82e3654ed7df6acf74a733460d41923b3",
+        "blockNumber": "26048287",
+        "transactionIndex": "101",
+        "deployer": "0x7eA56fBD8320F032014C8889C4F6cDC86796Db04"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.8.15+commit.e14f2714",
+        "compilerSettings": {
+          "viaIR": false,
+          "metadata": {
+            "bytecodeHash": "none",
+            "useLiteralContent": false
+          },
+          "optimizer": {
+            "runs": 999999,
+            "enabled": true
+          },
+          "evmVersion": "london",
+          "remappings": [
+            "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+            "ds-test/=lib/solmate/lib/ds-test/src/",
+            "erc4626-tests/=lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+            "forge-std/=lib/nitro-validator/lib/forge-std/src/",
+            "halmos-cheatcodes/=lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+            "nitro-validator/=lib/nitro-validator/",
+            "openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/",
+            "solady/=lib/solady/",
+            "solmate/=lib/solmate/src/"
+          ]
+        },
+        "name": "TEEProverRegistry",
+        "fullyQualifiedName": "src/L1/proofs/tee/TEEProverRegistry.sol:TEEProverRegistry"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 24,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "88f854ffad55fdbfdfc5ae18e5a18cdc474522851204fcca8edf8ef4163406ef"
+    },
+    {
+      "product": "cbBTC",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+      "label": "FiatTokenV2_1",
+      "role": "implementation",
+      "parentAddress": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "directory": "cbBTC/ethereum/0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x7458bfDC30034EB860B265E6068121D18Fa5Aa72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:17.693535+00:00",
+      "matchId": "8849580",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2025-08-18T08:27:03Z",
+      "deployment": {
+        "transactionHash": "0x1c70d629ec5b0a2e9d606e734645185fcfec69cc45ae4ed20e2496edcfedbe0a",
+        "blockNumber": "20570484",
+        "transactionIndex": "116",
+        "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            "@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            "@openzeppelin/=lib/openzeppelin-contracts/",
+            "@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            "forge-std/=lib/forge-std/src/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            "openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            "stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenV2_1",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol:FiatTokenV2_1"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 19,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "79a837ae5ec580ce6c90c7d91eb19993f0dd519cf9036e8f995f5cb749a87512"
+    },
+    {
+      "product": "cbBTC",
+      "network": "base",
+      "chainId": 8453,
+      "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+      "label": "FiatTokenV2_1",
+      "role": "implementation",
+      "parentAddress": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "directory": "cbBTC/base/0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x7458bfDC30034EB860B265E6068121D18Fa5Aa72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:18.522131+00:00",
+      "matchId": "35809953",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-06-25T01:39:23Z",
+      "deployment": {
+        "transactionHash": "0xaaff2c8387c7b832d8f211ab1a9babc0cfed5bb2cf806229ffc97f5f4449c350",
+        "blockNumber": "18687707",
+        "transactionIndex": "1",
+        "deployer": "0xCE97003ea2E0a565A9a0b6e36209c6ddaaa14B05"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            "@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            "@openzeppelin/=lib/openzeppelin-contracts/",
+            "@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            "forge-std/=lib/forge-std/src/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            "openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            "stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenV2_1",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol:FiatTokenV2_1"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 19,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "0fcdcb8c377882e3a273f302f7b4438f5972bfadfa35076264ca3c7c4759c852"
+    },
+    {
+      "product": "cbBTC",
+      "network": "arbitrum",
+      "chainId": 42161,
+      "address": "0x7458bfDC30034EB860B265E6068121D18Fa5Aa72",
+      "label": "FiatTokenV2_1",
+      "role": "implementation",
+      "parentAddress": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "directory": "cbBTC/arbitrum/0x7458bfdc30034eb860b265e6068121d18fa5aa72",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/42161/0x7458bfDC30034EB860B265E6068121D18Fa5Aa72?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:21.463714+00:00",
+      "matchId": "32430001",
+      "match": "exact_match",
+      "creationMatch": null,
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2026-06-18T08:28:04Z",
+      "deployment": {
+        "transactionHash": null,
+        "blockNumber": null,
+        "transactionIndex": null,
+        "deployer": null
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs",
+            "useLiteralContent": false
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 200,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": [
+            "@circlefin/stablecoin-evm/=lib/stablecoin-evm/",
+            "@openzeppelin/=lib/openzeppelin-contracts/",
+            "@openzeppelin4.2.0/=lib/openzeppelin-contracts@v4.2.0/",
+            "forge-std/=lib/forge-std/src/",
+            "openzeppelin-contracts/=lib/openzeppelin-contracts/contracts/",
+            "openzeppelin-contracts@v4.2.0/=lib/openzeppelin-contracts@v4.2.0/contracts/",
+            "stablecoin-evm/=lib/stablecoin-evm/"
+          ]
+        },
+        "name": "FiatTokenV2_1",
+        "fullyQualifiedName": "lib/stablecoin-evm/contracts/v2/FiatTokenV2_1.sol:FiatTokenV2_1"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 19,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "51a7f33e717adf0b96545b7a5cd2b7821d131160f2467b5326f036542b80e3d8"
+    },
+    {
+      "product": "cbETH",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0x31724cA0C982A31fbb5C57f4217AB585271fc9a5",
+      "label": "StakedTokenV1",
+      "role": "implementation",
+      "parentAddress": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+      "directory": "cbETH/ethereum/0x31724ca0c982a31fbb5c57f4217ab585271fc9a5",
+      "sourceProvider": "Sourcify",
+      "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0x31724cA0C982A31fbb5C57f4217AB585271fc9a5?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+      "retrievedAt": "2026-12-26T09:57:21.742123+00:00",
+      "matchId": "1954209",
+      "match": "exact_match",
+      "creationMatch": "exact_match",
+      "runtimeMatch": "exact_match",
+      "verifiedAt": "2024-08-08T14:14:56Z",
+      "deployment": {
+        "transactionHash": "0x1f079188ab16cf6c3b46705899ad3c4d3628d94c46fbb15e1f5959f6e0f79c1e",
+        "blockNumber": "14133733",
+        "transactionIndex": "127",
+        "deployer": "0xbf6877B0Cc4136Bc4BB0fCDb689e78720b2428A7"
+      },
+      "compilation": {
+        "language": "Solidity",
+        "compiler": "solc",
+        "compilerVersion": "0.6.12+commit.27d51765",
+        "compilerSettings": {
+          "metadata": {
+            "bytecodeHash": "ipfs"
+          },
+          "libraries": {},
+          "optimizer": {
+            "runs": 1000000,
+            "enabled": true
+          },
+          "evmVersion": "istanbul",
+          "remappings": []
+        },
+        "name": "StakedTokenV1",
+        "fullyQualifiedName": "contracts/wrapped-tokens/staking/StakedTokenV1.sol:StakedTokenV1"
+      },
+      "proxyResolution": {
+        "isProxy": false,
+        "proxyType": null,
+        "implementations": []
+      },
+      "sourcesArchived": 20,
+      "status": "verified_source_archived",
+      "providerPayloadSha256": "94e24ebd54d39b971c7bc742b40b6946a44342ca90e226cd6ee853abf748f58a"
+    },
+    {
+      "product": "base",
+      "network": "ethereum",
+      "chainId": 1,
+      "address": "0xE01aF68e2cb6c4335b17279393E0D60f6F0406f2",
+      "label": "Implementation",
+      "role": "implementation",
+      "parentAddress": "0x7480Afc8D99a5c645c247dB5A1e4a4f440e6e095",
+      "directory": "base/ethereum/0xe01af68e2cb6c4335b17279393e0d60f6f0406f2",
+      "sourceProvider": "Routescan",
+      "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0xE01aF68e2cb6c4335b17279393E0D60f6F0406f2",
+      "retrievedAt": "2026-12-26T09:58:48.920006+00:00",
+      "status": "verified_source_archived",
+      "sourcesArchived": 12,
+      "verificationLevel": "explorer_published_verified_source",
+      "providerPayloadSha256": "1c554e6d7089199817ab6fef34f34ac56be6fa04c659e4284b1dd11693285ef0",
+      "proxyResolution": {
+        "isProxy": false,
+        "implementations": []
+      },
+      "contractName": "ProtocolVersions",
+      "sourcifyError": "HTTP Error 404: Not Found"
+    }
+  ]
+}

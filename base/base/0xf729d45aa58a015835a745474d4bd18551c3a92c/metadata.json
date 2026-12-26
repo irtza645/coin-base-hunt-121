@@ -1,0 +1,332 @@
+{
+  "compiler": {
+    "version": "0.8.15+commit.e14f2714"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "uint256",
+            "name": "nonce",
+            "type": "uint256"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "sender",
+            "type": "address"
+          },
+          {
+            "indexed": true,
+            "internalType": "address",
+            "name": "target",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "value",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "gasLimit",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes",
+            "name": "data",
+            "type": "bytes"
+          },
+          {
+            "indexed": false,
+            "internalType": "bytes32",
+            "name": "withdrawalHash",
+            "type": "bytes32"
+          }
+        ],
+        "name": "MessagePassed",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": true,
+            "internalType": "uint256",
+            "name": "amount",
+            "type": "uint256"
+          }
+        ],
+        "name": "WithdrawerBalanceBurnt",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "MESSAGE_VERSION",
+        "outputs": [
+          {
+            "internalType": "uint16",
+            "name": "",
+            "type": "uint16"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "burn",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_target",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_gasLimit",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes",
+            "name": "_data",
+            "type": "bytes"
+          }
+        ],
+        "name": "initiateWithdrawal",
+        "outputs": [],
+        "stateMutability": "payable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "messageNonce",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "bytes32",
+            "name": "",
+            "type": "bytes32"
+          }
+        ],
+        "name": "sentMessages",
+        "outputs": [
+          {
+            "internalType": "bool",
+            "name": "",
+            "type": "bool"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "pure",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "custom:predeploy": "0x4200000000000000000000000000000000000016",
+      "custom:proxied": "true",
+      "events": {
+        "MessagePassed(uint256,address,address,uint256,uint256,bytes,bytes32)": {
+          "params": {
+            "data": "The data to be forwarded to the target on L1.",
+            "gasLimit": "The minimum amount of gas that must be provided when withdrawing.",
+            "nonce": "Unique value corresponding to each withdrawal.",
+            "sender": "The L2 account address which initiated the withdrawal.",
+            "target": "The L1 account address the call will be send to.",
+            "value": "The ETH value submitted for withdrawal, to be forwarded to the target.",
+            "withdrawalHash": "The hash of the withdrawal."
+          }
+        },
+        "WithdrawerBalanceBurnt(uint256)": {
+          "params": {
+            "amount": "Amount of ETH that was burned."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "initiateWithdrawal(address,uint256,bytes)": {
+          "params": {
+            "_data": "Data to forward to L1 target.",
+            "_gasLimit": "Minimum gas limit for executing the message on L1.",
+            "_target": "Address to call on L1 execution."
+          }
+        },
+        "messageNonce()": {
+          "returns": {
+            "_0": "Nonce of the next message to be sent, with added message version."
+          }
+        },
+        "version()": {
+          "custom:semver": "1.2.0"
+        }
+      },
+      "title": "L2ToL1MessagePasser",
+      "version": 1
+    },
+    "userdoc": {
+      "events": {
+        "MessagePassed(uint256,address,address,uint256,uint256,bytes,bytes32)": {
+          "notice": "Emitted any time a withdrawal is initiated."
+        },
+        "WithdrawerBalanceBurnt(uint256)": {
+          "notice": "Emitted when the balance of this contract is burned."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "MESSAGE_VERSION()": {
+          "notice": "The current message version identifier."
+        },
+        "burn()": {
+          "notice": "Removes all ETH held by this contract from the state. Used to prevent the amount of         ETH on L2 inflating when ETH is withdrawn. Currently only way to do this is to         create a contract and self-destruct it to itself. Anyone can call this function. Not         incentivized since this function is very cheap."
+        },
+        "initiateWithdrawal(address,uint256,bytes)": {
+          "notice": "Sends a message from L2 to L1."
+        },
+        "messageNonce()": {
+          "notice": "Retrieves the next message nonce. Message version will be added to the upper two         bytes of the message nonce. Message version allows us to treat messages as having         different structures."
+        },
+        "sentMessages(bytes32)": {
+          "notice": "Includes the message hashes for all withdrawals"
+        }
+      },
+      "notice": "The L2ToL1MessagePasser is a dedicated contract where messages that are being sent from         L2 to L1 can be stored. The storage root of this contract is pulled up to the top level         of the L2 output to reduce the cost of proving the existence of sent messages.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "src/L2/L2ToL1MessagePasser.sol": "L2ToL1MessagePasser"
+    },
+    "evmVersion": "london",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@lib-keccak/=lib/lib-keccak/contracts/lib/",
+      ":@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@openzeppelin/contracts-v5/=lib/openzeppelin-contracts-v5/contracts/",
+      ":@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+      ":@rari-capital/solmate/=lib/solmate/",
+      ":@solady-test/=lib/lib-keccak/lib/solady/test/",
+      ":@solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":@solady/=lib/solady/src/",
+      ":ds-test/=lib/forge-std/lib/ds-test/src/",
+      ":erc4626-tests/=lib/openzeppelin-contracts-v5/lib/erc4626-tests/",
+      ":forge-std/=lib/forge-std/src/",
+      ":interfaces/=interfaces/",
+      ":kontrol-cheatcodes/=lib/kontrol-cheatcodes/src/",
+      ":lib-keccak/=lib/lib-keccak/contracts/",
+      ":openzeppelin-contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts-v5/=lib/openzeppelin-contracts-v5/",
+      ":openzeppelin-contracts/=lib/openzeppelin-contracts/",
+      ":safe-contracts/=lib/safe-contracts/contracts/",
+      ":solady-v0.0.245/=lib/solady-v0.0.245/src/",
+      ":solady/=lib/solady/",
+      ":solmate/=lib/solmate/src/"
+    ]
+  },
+  "sources": {
+    "interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "src/L2/L2ToL1MessagePasser.sol": {
+      "keccak256": "0x86c21d7518a238d7feb6fac53ac360698b64b31fd5fd1987e9b95931099c8fb2",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://b472b5ab5baf7a539cdfb15fd06b96bbda168af3c6c1d4e12ed19d2514e5476a",
+        "dweb:/ipfs/QmQ4pg3azmqGKChQhp387PPTm9iJ5xK8mNnGuqR1HP7BbJ"
+      ]
+    },
+    "src/libraries/Burn.sol": {
+      "keccak256": "0x90a795bcea3ef06d6d5011256c4bd63d1a4271f519246dbf1ee3e8f1c0e21010",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://9f60c3aa77cf0c484ddda4754157cff4dc0e2eace4bea67990daff4c0612ab5f",
+        "dweb:/ipfs/QmSYGanMFve9uBC17X7hFneSFnwnJxz86Jgh6MX9BRMweb"
+      ]
+    },
+    "src/libraries/Encoding.sol": {
+      "keccak256": "0x334ebdf8cc958555b3e2e368636126288bf795d4e54beee9dcef63ec838bfb45",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0fb52d057431a1301da93df9491dc5807b87740ef88d10320dcd343de1945219",
+        "dweb:/ipfs/QmTVFrhhPkQ4F4WQV9tsn4e5ACHqTbZF9o1UCnD59oDJ9K"
+      ]
+    },
+    "src/libraries/Hashing.sol": {
+      "keccak256": "0x25fe85ae167db35e2c77d808ba3ae11f9cef28f59db571d4821a5dfe27f3a419",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://ac46ced5195ff66168b870450c3c0e478a82b7a56a37444f4c586fb10cda9ea2",
+        "dweb:/ipfs/QmbbdsMpGURCTGithd9DBdX15xtJzFHX3h8TPufGLWAWxn"
+      ]
+    },
+    "src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "src/libraries/rlp/RLPWriter.sol": {
+      "keccak256": "0x9441d7ba98153e674874a0b16ba63ba6c1d6f781e0c2bf02c8744c3c2b97bcee",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7ab19db2df665004c58b9bb9233ff18717fca19f84d2db13f1aa74df424eeadf",
+        "dweb:/ipfs/QmZYGupDp3hD4LXEKFpnZy47ebNC7tMGZrTy6TMiJ7aZZN"
+      ]
+    }
+  },
+  "version": 1
+}

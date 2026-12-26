@@ -1,0 +1,750 @@
+{
+  "compiler": {
+    "version": "0.8.25+commit.b61c2a91"
+  },
+  "language": "Solidity",
+  "output": {
+    "abi": [
+      {
+        "inputs": [],
+        "name": "InvalidInitialization",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "NotInitializing",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdmin",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotResolvedDelegateProxy",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_NotSharedProxyAdminOwner",
+        "type": "error"
+      },
+      {
+        "inputs": [],
+        "name": "ProxyAdminOwnedBase_ProxyAdminNotFound",
+        "type": "error"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint64",
+            "name": "version",
+            "type": "uint64"
+          }
+        ],
+        "name": "Initialized",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "oldWithdrawalAmount",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "newWithdrawalAmount",
+            "type": "uint256"
+          }
+        ],
+        "name": "MinWithdrawalAmountUpdated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "oldRecipient",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "newRecipient",
+            "type": "address"
+          }
+        ],
+        "name": "RecipientUpdated",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "value",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          }
+        ],
+        "name": "Withdrawal",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "uint256",
+            "name": "value",
+            "type": "uint256"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "to",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "address",
+            "name": "from",
+            "type": "address"
+          },
+          {
+            "indexed": false,
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "withdrawalNetwork",
+            "type": "uint8"
+          }
+        ],
+        "name": "Withdrawal",
+        "type": "event"
+      },
+      {
+        "anonymous": false,
+        "inputs": [
+          {
+            "indexed": false,
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "oldWithdrawalNetwork",
+            "type": "uint8"
+          },
+          {
+            "indexed": false,
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "newWithdrawalNetwork",
+            "type": "uint8"
+          }
+        ],
+        "name": "WithdrawalNetworkUpdated",
+        "type": "event"
+      },
+      {
+        "inputs": [],
+        "name": "MIN_WITHDRAWAL_AMOUNT",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "RECIPIENT",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "WITHDRAWAL_NETWORK",
+        "outputs": [
+          {
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_recipient",
+            "type": "address"
+          },
+          {
+            "internalType": "uint256",
+            "name": "_minWithdrawalAmount",
+            "type": "uint256"
+          },
+          {
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "_withdrawalNetwork",
+            "type": "uint8"
+          }
+        ],
+        "name": "initialize",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "l1FeeWallet",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "minWithdrawalAmount",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdmin",
+        "outputs": [
+          {
+            "internalType": "contract IProxyAdmin",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "proxyAdminOwner",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "recipient",
+        "outputs": [
+          {
+            "internalType": "address",
+            "name": "",
+            "type": "address"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "uint256",
+            "name": "_newMinWithdrawalAmount",
+            "type": "uint256"
+          }
+        ],
+        "name": "setMinWithdrawalAmount",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "address",
+            "name": "_newRecipient",
+            "type": "address"
+          }
+        ],
+        "name": "setRecipient",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [
+          {
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "_newWithdrawalNetwork",
+            "type": "uint8"
+          }
+        ],
+        "name": "setWithdrawalNetwork",
+        "outputs": [],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "totalProcessed",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "version",
+        "outputs": [
+          {
+            "internalType": "string",
+            "name": "",
+            "type": "string"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "withdraw",
+        "outputs": [
+          {
+            "internalType": "uint256",
+            "name": "value_",
+            "type": "uint256"
+          }
+        ],
+        "stateMutability": "nonpayable",
+        "type": "function"
+      },
+      {
+        "inputs": [],
+        "name": "withdrawalNetwork",
+        "outputs": [
+          {
+            "internalType": "enum Types.WithdrawalNetwork",
+            "name": "",
+            "type": "uint8"
+          }
+        ],
+        "stateMutability": "view",
+        "type": "function"
+      },
+      {
+        "stateMutability": "payable",
+        "type": "receive"
+      }
+    ],
+    "devdoc": {
+      "custom:predeploy": "0x4200000000000000000000000000000000000011",
+      "custom:proxied": "true",
+      "errors": {
+        "InvalidInitialization()": [
+          {
+            "details": "The contract is already initialized."
+          }
+        ],
+        "NotInitializing()": [
+          {
+            "details": "The contract is not initializing."
+          }
+        ]
+      },
+      "events": {
+        "Initialized(uint64)": {
+          "details": "Triggered when the contract has been initialized or reinitialized."
+        },
+        "MinWithdrawalAmountUpdated(uint256,uint256)": {
+          "params": {
+            "newWithdrawalAmount": "The new minimum withdrawal amount.",
+            "oldWithdrawalAmount": "The previous minimum withdrawal amount."
+          }
+        },
+        "RecipientUpdated(address,address)": {
+          "params": {
+            "newRecipient": "The new recipient address.",
+            "oldRecipient": "The previous recipient address."
+          }
+        },
+        "Withdrawal(uint256,address,address)": {
+          "custom:legacy": "@notice Emitted each time a withdrawal occurs. This event will be deprecated         in favor of the Withdrawal event containing the WithdrawalNetwork parameter.",
+          "params": {
+            "from": "Address that triggered the withdrawal.",
+            "to": "Address that the funds were sent to.",
+            "value": "Amount that was withdrawn (in wei)."
+          }
+        },
+        "Withdrawal(uint256,address,address,uint8)": {
+          "params": {
+            "from": "Address that triggered the withdrawal.",
+            "to": "Address that the funds were sent to.",
+            "value": "Amount that was withdrawn (in wei).",
+            "withdrawalNetwork": "Network which the to address will receive funds on."
+          }
+        },
+        "WithdrawalNetworkUpdated(uint8,uint8)": {
+          "params": {
+            "newWithdrawalNetwork": "The new withdrawal network.",
+            "oldWithdrawalNetwork": "The previous withdrawal network."
+          }
+        }
+      },
+      "kind": "dev",
+      "methods": {
+        "MIN_WITHDRAWAL_AMOUNT()": {
+          "custom:legacy": "@notice Minimum balance before a withdrawal can be triggered.         Use the `minWithdrawalAmount()` getter as this is deprecated         and is subject to be removed in the future."
+        },
+        "RECIPIENT()": {
+          "custom:legacy": "@notice Account that will receive the fees. Can be located on L1 or L2.         Use the `recipient()` getter as this is deprecated         and is subject to be removed in the future.",
+          "returns": {
+            "_0": "The recipient address."
+          }
+        },
+        "WITHDRAWAL_NETWORK()": {
+          "custom:legacy": "@notice Network which the recipient will receive fees on.         Use the `withdrawalNetwork()` getter as this is deprecated         and is subject to be removed in the future."
+        },
+        "initialize(address,uint256,uint8)": {
+          "details": "Callable only by the ProxyAdmin or its owner.",
+          "params": {
+            "_minWithdrawalAmount": "Minimum balance for withdrawals.",
+            "_recipient": "Wallet that will receive the fees.",
+            "_withdrawalNetwork": "Network which the recipient will receive fees on."
+          }
+        },
+        "l1FeeWallet()": {
+          "custom:legacy": "@notice Legacy getter for the recipient address.",
+          "returns": {
+            "_0": "The recipient address."
+          }
+        },
+        "setMinWithdrawalAmount(uint256)": {
+          "params": {
+            "_newMinWithdrawalAmount": "The new minimum withdrawal amount."
+          }
+        },
+        "setRecipient(address)": {
+          "params": {
+            "_newRecipient": "The new recipient address."
+          }
+        },
+        "setWithdrawalNetwork(uint8)": {
+          "params": {
+            "_newWithdrawalNetwork": "The new withdrawal network."
+          }
+        },
+        "withdraw()": {
+          "returns": {
+            "value_": "The amount of ETH that was withdrawn."
+          }
+        }
+      },
+      "stateVariables": {
+        "version": {
+          "custom:semver": "1.6.0"
+        }
+      },
+      "title": "SequencerFeeVault",
+      "version": 1
+    },
+    "userdoc": {
+      "errors": {
+        "ProxyAdminOwnedBase_NotProxyAdmin()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOrProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner or the ProxyAdmin."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the caller is not the ProxyAdmin owner."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotResolvedDelegateProxy()": [
+          {
+            "notice": "Thrown when the current contract is not a ResolvedDelegateProxy."
+          }
+        ],
+        "ProxyAdminOwnedBase_NotSharedProxyAdminOwner()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not the same as the         ProxyAdmin owner of the other Proxy address provided."
+          }
+        ],
+        "ProxyAdminOwnedBase_ProxyAdminNotFound()": [
+          {
+            "notice": "Thrown when the ProxyAdmin owner of the current contract is not found."
+          }
+        ]
+      },
+      "events": {
+        "MinWithdrawalAmountUpdated(uint256,uint256)": {
+          "notice": "Emitted when the minimum withdrawal amount for the vault is updated."
+        },
+        "RecipientUpdated(address,address)": {
+          "notice": "Emitted when the fee recipient for this vault is updated."
+        },
+        "Withdrawal(uint256,address,address,uint8)": {
+          "notice": "Emitted each time a withdrawal occurs."
+        },
+        "WithdrawalNetworkUpdated(uint8,uint8)": {
+          "notice": "Emitted when the withdrawal network for this vault is updated."
+        }
+      },
+      "kind": "user",
+      "methods": {
+        "initialize(address,uint256,uint8)": {
+          "notice": "Initializes the FeeVault contract."
+        },
+        "minWithdrawalAmount()": {
+          "notice": "Minimum balance before a withdrawal can be triggered."
+        },
+        "proxyAdmin()": {
+          "notice": "Getter for the ProxyAdmin contract that owns this Proxy contract."
+        },
+        "proxyAdminOwner()": {
+          "notice": "Getter for the owner of the ProxyAdmin."
+        },
+        "recipient()": {
+          "notice": "Account that will receive the fees. Can be located on L1 or L2."
+        },
+        "setMinWithdrawalAmount(uint256)": {
+          "notice": "Updates the minimum amount of funds the FeeVault contract must hold before they can be withdrawn."
+        },
+        "setRecipient(address)": {
+          "notice": "Updates the recipient of vault fees when they are withdrawn from the vault."
+        },
+        "setWithdrawalNetwork(uint8)": {
+          "notice": "Updates the network to which vault fees will be withdrawn. This can be either WithdrawalNetwork.L1 to withdraw them to an address on L1 by using the L2ToL1MessagePasser predeploy, or WithdrawalNetwork.L2 to withdraw them to an address on the same chain."
+        },
+        "totalProcessed()": {
+          "notice": "Total amount of wei processed by the contract."
+        },
+        "withdraw()": {
+          "notice": "Triggers a withdrawal of funds to the fee wallet on L1 or L2."
+        },
+        "withdrawalNetwork()": {
+          "notice": "Network which the recipient will receive fees on."
+        }
+      },
+      "notice": "The SequencerFeeVault is the contract that holds any fees paid to the Sequencer during         transaction processing and block production.",
+      "version": 1
+    }
+  },
+  "settings": {
+    "compilationTarget": {
+      "../../lib/contracts/src/L2/SequencerFeeVault.sol": "SequencerFeeVault"
+    },
+    "evmVersion": "cancun",
+    "libraries": {},
+    "metadata": {
+      "bytecodeHash": "none"
+    },
+    "optimizer": {
+      "enabled": true,
+      "runs": 999999
+    },
+    "remappings": [
+      ":@base-contracts/=../../lib/contracts/",
+      ":@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+      ":@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+      ":@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+      ":contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+      ":ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+      ":erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+      ":forge-std/=../../lib/forge-std/src/",
+      ":halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+      ":interfaces/=../../lib/contracts/interfaces/",
+      ":lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+      ":lib/=../../lib/",
+      ":openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+      ":openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+      ":solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/",
+      ":src/=../../lib/contracts/src/"
+    ]
+  },
+  "sources": {
+    "../../lib/contracts/interfaces/L1/IResourceMetering.sol": {
+      "keccak256": "0xece74b5d533cad4069c69377fbaafa653be49ebb14c4b5b8acb85c4ac27c570c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://5a3ff8473453898e0f010313c69f833f2206c73fd25d9594df3a1332780be990",
+        "dweb:/ipfs/QmQiX2nNwCY9aMUynjWdGBi5HG9Py2LCyQ2nNDi7gtaJNz"
+      ]
+    },
+    "../../lib/contracts/interfaces/L2/IL2ToL1MessagePasser.sol": {
+      "keccak256": "0xa4e47b260e104b1b71cbd78bf3014a816ea6cfde01c9ebdceb6eaf3be0f7983c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://dfc437c1343db982df88029de08552bec1ca5ff84b5443b4003d48077b3c3263",
+        "dweb:/ipfs/QmWbpMf4jQ8JBrSqWQZzrUbhwEJUhomG5bR9eJ7cUFPvu4"
+      ]
+    },
+    "../../lib/contracts/interfaces/legacy/IAddressManager.sol": {
+      "keccak256": "0x74271519c6de14835db53504ead93818aa51176739eacec201d15d7d270a77e0",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://81a3f6955286b98999dc82aec94a28fceba9d7465ae1f88955950cd83ea86820",
+        "dweb:/ipfs/QmcDB1tGEj5RS7SSxquXu4tPiT2WnLwctU92RbF6rdsc85"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/IOwnable.sol": {
+      "keccak256": "0xd4c1f5bf6fbbc378f2815132ba416010fa7ea8aa40576cc7a9f81236622583f9",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://10ff7fa5814576e6217e5ecb39104f2b108c72b9e0fb0d54866b278ade292b6d",
+        "dweb:/ipfs/QmPGNVrE611GjNSdrWAQ1aJa3EEMWcmCEx9CvHH35feh7M"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/IProxyAdmin.sol": {
+      "keccak256": "0xf0812a901db8eb3b3ecf72cf292bcb0b18612a28264226f2b8fd64481eeed29d",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://d00d943bffd1048896867b3346757431e832fe5bdf13ef7e61b470998cd0da88",
+        "dweb:/ipfs/QmXhxAqjus8KWJa3qVm4ZergZvDFy7KphNqmZ9vRu9jwFQ"
+      ]
+    },
+    "../../lib/contracts/interfaces/universal/ISemver.sol": {
+      "keccak256": "0xba34562a8026f59886d2e07d1d58d90b9691d00e0788c6263cef6c22740cab44",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://0826f998632f83c103c3085bf2e872db79a69022b6d2e0444c83a64ca5283c2a",
+        "dweb:/ipfs/QmcJ7PNqkAfKqbjFGRordtAg1v9DvcBSKvdTkVvciLyvQR"
+      ]
+    },
+    "../../lib/contracts/src/L2/FeeVault.sol": {
+      "keccak256": "0x2b7013e5059cde5881f0ad219698483a014d217e7e9b1e3b5220c7c0cbf3d367",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4999562b0a11c4b1550ab4a19a07250a9ef670234c8bed5d58204a57e420aee5",
+        "dweb:/ipfs/QmStwfi57ikLTRi3i1cmb9tikQy62UnypiVbfsMc4SBbLm"
+      ]
+    },
+    "../../lib/contracts/src/L2/SequencerFeeVault.sol": {
+      "keccak256": "0x6ca409a2b21426974c7cceb0ef2bed5dd395fc6a1d0729460c5fcafee5401a6b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4d074f16c012e8d830411bcf10921b68cdc3da7a4cfe31cea4805205a42d91f3",
+        "dweb:/ipfs/Qma7MNAuNBCDSh4dJKzjnaFrc1FHE7xxGEXNR1kV26Aagx"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Constants.sol": {
+      "keccak256": "0xcb521e59aad2c75d7d7e70011c426091d65fda922f8c4c7d7ad191ccdab60491",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://64e6bb1abcd9f141be223fdb41577884c6e6e8c3fa38d97f8b10a1d672436ba0",
+        "dweb:/ipfs/QmZ7ut4pKaYEYwoTvyD78sjrAEfXKhTTkrW8njy3Az3tmC"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Predeploys.sol": {
+      "keccak256": "0x4f281a20fdb594b60034f167a7ff8a87566f79c37365b7cae222bd920fc8cb0c",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://60233327bf43fc0da508b9de8671e7b4942d546664f896987ef6b3d21ffda356",
+        "dweb:/ipfs/QmZocPUyspu8yL9KyBJwpcMfYNBNj9QF8kFuQZvrF3E3ud"
+      ]
+    },
+    "../../lib/contracts/src/libraries/SafeCall.sol": {
+      "keccak256": "0xd3f58c10e2022d00be74c9bfc2f7dc8db70c6b656b02a1cd937cf3f4ba47802a",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://95fbca272702b2c32467d499faa23b8ada303dbb1462cbd9c82e87779eb5a28c",
+        "dweb:/ipfs/QmcY9FRFtVHt2bMsmRfJRMYhr9w3WHqiYHbHJHG724z6Ms"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Storage.sol": {
+      "keccak256": "0x7ce27a05552aa69afa6b2ab6684dfe99f27366cf8ef2046baeb1fb62fff0022f",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://a6a24f3ed56681720707a5ab0372fd67fcb1a4f6fb072c7140cda28bdb70f269",
+        "dweb:/ipfs/QmW9uTpUULV4xmP7A7MoBDeDhVfQgmJG5qVUFGtXxWpWWK"
+      ]
+    },
+    "../../lib/contracts/src/libraries/Types.sol": {
+      "keccak256": "0xd7f07ff5abb8e0ade10f7af93a95cc9e1b2a74bac2aa03562f0a0169fc517c26",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://1d165aa6ee5d364ae2fb1bd85cc6905c534962fda2f918115981f8737aff9ebe",
+        "dweb:/ipfs/QmXcF4aHxUwQyAxa5VqF4iE7is31aHftP9Mi4cPPZD6pTT"
+      ]
+    },
+    "../../lib/contracts/src/universal/ProxyAdminOwnedBase.sol": {
+      "keccak256": "0x3408bbee5ff0e2d4c5963300100e4e83d2f33bf069f15a2eda1dd8683c8573a5",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://4fc94957a63217f207d3eed0b1c1e8ed7792aa6e7f8c7a4ac1b0b5caa8b8033e",
+        "dweb:/ipfs/QmSSBmvfeKrANfavbWqEswxyP7sW15uVF73xFsPs14wyhV"
+      ]
+    },
+    "../../lib/contracts/src/vendor/Initializable.sol": {
+      "keccak256": "0x631188737069917d2f909d29ce62c4d48611d326686ba6683e26b72a23bfac0b",
+      "license": "MIT",
+      "urls": [
+        "bzz-raw://7a61054ae84cd6c4d04c0c4450ba1d6de41e27e0a2c4f1bcdf58f796b401c609",
+        "dweb:/ipfs/QmUvtdp7X1mRVyC3CsHrtPbgoqWaXHp3S1ZR24tpAQYJWM"
+      ]
+    }
+  },
+  "version": 1
+}

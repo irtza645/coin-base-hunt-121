@@ -1,0 +1,23 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0xe0aa6868e14300355001130C6DC29f2f4467D86c",
+  "label": "P384Verifier",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0xe0aa6868e14300355001130c6dc29f2f4467d86c",
+  "sourceProvider": "Routescan",
+  "sourceUrl": "https://api.routescan.io/v2/network/mainnet/evm/1/etherscan/api?module=contract&action=getsourcecode&address=0xe0aa6868e14300355001130C6DC29f2f4467D86c",
+  "retrievedAt": "2026-12-26T09:58:35.381184+00:00",
+  "status": "verified_source_archived",
+  "sourcesArchived": 5,
+  "verificationLevel": "explorer_published_verified_source",
+  "providerPayloadSha256": "b352eacc35732722442d2aadf82303ef16e7947dcf673d58477cc735a206faa3",
+  "proxyResolution": {
+    "isProxy": false,
+    "implementations": []
+  },
+  "contractName": "P384Verifier",
+  "sourcifyError": "HTTP Error 404: Not Found"
+}

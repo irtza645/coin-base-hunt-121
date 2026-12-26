@@ -1,0 +1,77 @@
+[
+  {
+    "compilerPath": "../../lib/contracts/src/L2/BaseFeeVault.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/L2/BaseFeeVault.sol",
+    "sha256": "bd8045e3f3a2c9a8cd111c9a1cecae7f3a4eb1a16b04f6e1a830607c9a8f2c7d"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/L2/FeeVault.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/L2/FeeVault.sol",
+    "sha256": "9668365d2a19d23ae7408b37d2a2538693503342d91c5571c3d851710841d728"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/ISemver.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/ISemver.sol",
+    "sha256": "f99418bb0e92ae42b2148222cde9332c19656a48b5077e6d226598b7b728f122"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/universal/ProxyAdminOwnedBase.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/universal/ProxyAdminOwnedBase.sol",
+    "sha256": "1cd103e70adfe34b05eafedfa2f8669f98f9cb109cccaea5ed0161f2445de24f"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/SafeCall.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/SafeCall.sol",
+    "sha256": "2a7723445a2bddc259f5d27f4227bf31500335ef351d6433a209e91b402c6982"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Predeploys.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Predeploys.sol",
+    "sha256": "d6fb0933b8303359217889325fb706505235c2d1208882546e8d1d86eaf4f847"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Types.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Types.sol",
+    "sha256": "100f2f7f3183837fe114f26b24c41fc8c50786d274699bd1330796fc97e93bd9"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L2/IL2ToL1MessagePasser.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L2/IL2ToL1MessagePasser.sol",
+    "sha256": "fc83c9794454dcf3bbe9ec1ab8c8fffbadd374c9b68b2270f84a5fe312f624af"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/vendor/Initializable.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/vendor/Initializable.sol",
+    "sha256": "a8b7eafa0fdc7cb5a644c8c61a8e4c51e031d5e1e6f268f72dbe18b768ead56e"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Storage.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Storage.sol",
+    "sha256": "4b1bee93de73daa76d5f8cdf8963066330f54b2958964d7861fe4fdff09b37ba"
+  },
+  {
+    "compilerPath": "../../lib/contracts/src/libraries/Constants.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/src/libraries/Constants.sol",
+    "sha256": "49c1e0381943fd9530d346a236455f8ae9428d9745e972569ddb99bc2187ae4a"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IProxyAdmin.sol",
+    "sha256": "3e6135cfbb9c075bddc38130c352f81a323fd7a6a92ee9a32e28a0aed50b5e4a"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/legacy/IAddressManager.sol",
+    "sha256": "5c58f940752abb1441f1b2f58b524641ebea878d0d613de528d7c23ecd15ab39"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/L1/IResourceMetering.sol",
+    "sha256": "33d1370dfac9bedcbe7920e413553605204498aa0fd6260c9a4e2d1426f4695c"
+  },
+  {
+    "compilerPath": "../../lib/contracts/interfaces/universal/IOwnable.sol",
+    "archivePath": "sources/__parent__/__parent__/lib/contracts/interfaces/universal/IOwnable.sol",
+    "sha256": "92defc25cc4def07682383d297ae43c74ec3f5b234a82ad4669dc5d011c618c7"
+  }
+]

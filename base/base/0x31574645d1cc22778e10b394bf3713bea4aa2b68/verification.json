@@ -1,0 +1,70 @@
+{
+  "product": "base",
+  "network": "base",
+  "chainId": 8453,
+  "address": "0x31574645D1Cc22778e10b394BF3713beA4aa2B68",
+  "label": "SequencerFeeVault",
+  "role": "implementation",
+  "parentAddress": "0x4200000000000000000000000000000000000011",
+  "directory": "base/base/0x31574645d1cc22778e10b394bf3713bea4aa2b68",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/8453/0x31574645D1Cc22778e10b394BF3713beA4aa2B68?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:54.129160+00:00",
+  "matchId": "59216619",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-11-13T13:29:25Z",
+  "deployment": {
+    "transactionHash": "0x9cb2fc979fd90d0ec36c60b6de5e9ee57fdf244cd26d07655af54f69618f0c23",
+    "blockNumber": "53168553",
+    "transactionIndex": "149",
+    "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.25+commit.b61c2a91",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "appendCBOR": true,
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "cancun",
+      "remappings": [
+        "forge-std/=../../lib/forge-std/src/",
+        "@base-contracts/=../../lib/contracts/",
+        "interfaces/=../../lib/contracts/interfaces/",
+        "src/=../../lib/contracts/src/",
+        "lib/=../../lib/",
+        "@openzeppelin/contracts-upgradeable/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/lib/openzeppelin-contracts-upgradeable/contracts/",
+        "@solady-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/test/",
+        "@solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/lib/solady/src/",
+        "contracts/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/contracts/src/",
+        "ds-test/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/lib/ds-test/src/",
+        "erc4626-tests/=../../lib/openzeppelin-contracts-upgradeable/lib/erc4626-tests/",
+        "halmos-cheatcodes/=../../lib/openzeppelin-contracts-upgradeable/lib/halmos-cheatcodes/src/",
+        "lib-keccak/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/lib-keccak/contracts/",
+        "openzeppelin-contracts-upgradeable/=../../lib/openzeppelin-contracts-upgradeable/",
+        "openzeppelin-contracts/=../../lib/openzeppelin-contracts/",
+        "solady/=/Users/jackchuma/.mux/worktrees/contract-deployments/deploy-mainnet-denim/active/evm/lib/solady/src/"
+      ]
+    },
+    "name": "SequencerFeeVault",
+    "fullyQualifiedName": "../../lib/contracts/src/L2/SequencerFeeVault.sol:SequencerFeeVault"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 15,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "4a000e98f2e131a44f51e10218bbf265684ba6fc4a14561a41da316ddd8c6836"
+}

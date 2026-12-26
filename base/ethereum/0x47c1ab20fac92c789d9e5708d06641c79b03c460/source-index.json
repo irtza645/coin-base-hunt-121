@@ -1,0 +1,32 @@
+[
+  {
+    "compilerPath": "src/NitroValidator.sol",
+    "archivePath": "sources/src/NitroValidator.sol",
+    "sha256": "7a4656a23a7d80ae050324bb7097da6da2ee2e36e1ca5c4ff00e72e7eb65727a"
+  },
+  {
+    "compilerPath": "src/ICertManager.sol",
+    "archivePath": "sources/src/ICertManager.sol",
+    "sha256": "420022bce229d34c398f59926766770622bc217d814dab08327ffefab5808f65"
+  },
+  {
+    "compilerPath": "src/Sha2Ext.sol",
+    "archivePath": "sources/src/Sha2Ext.sol",
+    "sha256": "31b428b1c484d4dac80d8cd3031f90a73121342423df30df37a34fa9669e4c3b"
+  },
+  {
+    "compilerPath": "src/CborDecode.sol",
+    "archivePath": "sources/src/CborDecode.sol",
+    "sha256": "8545bf73f1f2021d7975d8ba74e066122fd4b8dc179109fa1e311a9178110d85"
+  },
+  {
+    "compilerPath": "src/IP384Verifier.sol",
+    "archivePath": "sources/src/IP384Verifier.sol",
+    "sha256": "03cbe0e39011b6f4c3b4e702ff632a066772baffdf0227f4f0c3a4e812ce3817"
+  },
+  {
+    "compilerPath": "src/LibBytes.sol",
+    "archivePath": "sources/src/LibBytes.sol",
+    "sha256": "e9d9f1d1168f035728ed741a66ee60bea33664741fdb1f7ecb1ce75a211a6bfb"
+  }
+]

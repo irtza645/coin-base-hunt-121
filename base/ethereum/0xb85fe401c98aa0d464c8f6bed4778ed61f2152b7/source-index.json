@@ -1,0 +1,287 @@
+[
+  {
+    "compilerPath": "lib/solmate/src/utils/FixedPointMathLib.sol",
+    "archivePath": "sources/lib/solmate/src/utils/FixedPointMathLib.sol",
+    "sha256": "d3121e2524f26fbf7790f498f15a89b72af683ee4d99c826fbff9c68fd71ebfb"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Address.sol",
+    "sha256": "1e0922f6c0bf6b1b8b4d480dcabb691b1359195a297bde6dc5172e79f3a1f826"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Context.sol",
+    "sha256": "1458c260d010a08e4c20a4a517882259a23a4baa0b5bd9add9fb6d6a1549814a"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/Strings.sol",
+    "sha256": "34127ad0054df5963b0fd694c1b313d17e9114a2f426b85526d6d976210298ab"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/access/Ownable.sol",
+    "sha256": "9353af89436556f7ba8abb3f37a6677249aa4df6024fbfaa94f79ab2f44f3231"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/Math.sol",
+    "sha256": "929523c09910460ad708c75878d89b9fbed12b65cb5d8b670200c793131072f4"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/ERC20.sol",
+    "sha256": "5031430cc2613c32736d598037d3075985a2a09e61592a013dbd09a5bc2041b8"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/IERC20.sol",
+    "sha256": "94f23e4af51a18c2269b355b8c7cf4db8003d075c9c541019eb8dcf4122864d5"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC721/IERC721.sol",
+    "sha256": "fde830ac73ef320f7e3ce977b8cf567173f1e479ba86d584498f8362a67a5dc0"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol",
+    "sha256": "27125c61cb6f30d84019da07d2d8847a84d0224abeb4ec20849081240b5c3da4"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/proxy/utils/Initializable.sol",
+    "sha256": "36cf1b60e8da3e2bca15b187f775780310bb219c30dccd6258123c43fbf84ad8"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/utils/SafeERC20.sol",
+    "sha256": "fa36a21bd954262006d806b988e4495562e7b50420775e2aa0deecb596fd1902"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol",
+    "sha256": "701e025d13ec6be09ae892eb029cd83b3064325801d73654847a5fb11c58b1e5"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Burn.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Burn.sol",
+    "sha256": "ca79b85b8e51633091a4a290b7f38c3005ccd8a106f59cd2ed2f3778b14e0d45"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/SystemConfig.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/SystemConfig.sol",
+    "sha256": "ca9ae4bde078dd864fa802920c86538387307dff3cd5c1b8120fa6f70f889799"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Bytes.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Bytes.sol",
+    "sha256": "3bade5a8e5ee29202ae98eee352a7c9991a4927e6fbe0cf3bbbd037571a34351"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Types.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Types.sol",
+    "sha256": "baae018d28e88e2b9ca4effc83dfe6ad910a2e8ff9d36f5fdf3ec6cf9f020ecf"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/Proxy.sol",
+    "sha256": "a060031b8c6e8a13fea7027e602a84741ca07a3ccd472ee26d0a61008aec53fd"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/Semver.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/Semver.sol",
+    "sha256": "6cf924a060105c28fd03feaefa258ae3c58a1465f0586f79b1da62174942d98b"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/L1ERC721Bridge.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/L1ERC721Bridge.sol",
+    "sha256": "3e9dd6b2e1aab928befa9cceb542c0aee53fb25dd38a487ac817ac9eb9ab2187"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/L2OutputOracle.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/L2OutputOracle.sol",
+    "sha256": "cce1c8415b7ae0618c38af79e20aa930ebed8fc14c4b59a5f12082e525ca715c"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/OptimismPortal.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/OptimismPortal.sol",
+    "sha256": "a759a301931bb245b969b0cede0684f6ee62ad19cf8a74904601cd7a3fe3c734"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L2/L2ERC721Bridge.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L2/L2ERC721Bridge.sol",
+    "sha256": "36b1eb3bdc7e11db17f8ffa0b8f5a128a4caf2bd56657a31ceb2ba3de01797a3"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Hashing.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Hashing.sol",
+    "sha256": "f722d1247d730f16f013566397ae0edf5a3d3163aef93f63d9044a36266bca41"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Encoding.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Encoding.sol",
+    "sha256": "c3217579eccbe2ad59938c8d3e00a99783fe9f72e805258d19b13d0c431d715e"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/SafeCall.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/SafeCall.sol",
+    "sha256": "f4dcd2ad5681432c91e48649b553edddf2e56ef88adb9cb60b80f616cd6fdf10"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/L1StandardBridge.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/L1StandardBridge.sol",
+    "sha256": "3ca7f9518cf6902019a2dd8840db4cb620b8a00edb066783a73e35dab8e17f7b"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/ResourceMetering.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/ResourceMetering.sol",
+    "sha256": "a8f98d53e5ecb374aba5ac2676f04458af62da6a72aa9d40f6cbab16322f1496"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Constants.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Constants.sol",
+    "sha256": "3cbb59e48dd60cabe5e638bc88883449ec0958607bcb59450c948a278899d323"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/utils/introspection/ERC165Checker.sol",
+    "sha256": "267e8d6a7788d50fbb80a5f7f048f365b9d71772ea5e7d6eeb2b09aa6ae62ea5"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Arithmetic.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Arithmetic.sol",
+    "sha256": "56cf15ffced0bb07f625e61ab7848d033ac79f96e2a125ff1e43e8da44639e5b"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/Predeploys.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/Predeploys.sol",
+    "sha256": "302de1cbbbd6f46efd822a2746b8557e7e46db47e41ed641e226b025f515e111"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/ProxyAdmin.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/ProxyAdmin.sol",
+    "sha256": "e2c4aead84accbb297e0933656e5163e4d14e935d81658bca955fa6bd508ac41"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/legacy/AddressManager.sol",
+    "sha256": "1edafdd332a2b64d03dbc2fb8e47c2b76c9c0228d53df4419f876c91069bf055"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/ERC721Bridge.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/ERC721Bridge.sol",
+    "sha256": "daa23f125cb974e00ae4674b82569460f152454de1121eb49b9ac5739bdcf42f"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/AddressUpgradeable.sol",
+    "sha256": "35fb271561f3dc72e91b3a42c6e40c2bb2e788cd8ca58014ac43f6198b8d32ca"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/utils/ContextUpgradeable.sol",
+    "sha256": "5fb301961e45cb482fe4e05646d2f529aa449fe0e90c6671475d6a32356fa2d4"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/deployment/PortalSender.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/deployment/PortalSender.sol",
+    "sha256": "05217c6ae3605035d7f85d74a129c0cb54476e96e2f680cd954b86b1679126dd"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/rlp/RLPReader.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/rlp/RLPReader.sol",
+    "sha256": "8b943b3f30b12a9c57fbe27653e77addb46fd473815b1ed15696e4d0cec96caa"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/rlp/RLPWriter.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/rlp/RLPWriter.sol",
+    "sha256": "23b60472f6f24a478e52258cbb652cc54b8376cccc2885b0cb9d7c2ee61155bf"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/access/OwnableUpgradeable.sol",
+    "sha256": "da66c17044345dc892d85bd7ddc9745d25df0b3dacfba8f84eb87c60d6e40fe3"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts-upgradeable/contracts/proxy/utils/Initializable.sol",
+    "sha256": "cd823c76cbf5f5b6ef1bda565d58be66c843c37707cd93eb8fb5425deebd6756"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/IERC20Metadata.sol",
+    "sha256": "af5c8a77965cc82c33b7ff844deb9826166689e55dc037a7f2f790d057811990"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/legacy/L1ChugSplashProxy.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/legacy/L1ChugSplashProxy.sol",
+    "sha256": "666723aef99d628b90d0316676638c480c1c908741a96b48ff7ed880365f699d"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/StandardBridge.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/StandardBridge.sol",
+    "sha256": "2c78a658ba08af4dd1331563d5e1606f01aab24b13b65ce8203b6778e476e8d1"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/L1/L1CrossDomainMessenger.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/L1/L1CrossDomainMessenger.sol",
+    "sha256": "439c8f6cefab7d1fb047d166dcfd74a5d35713600eec860033f1b65f63470648"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/deployment/SystemDictator.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/deployment/SystemDictator.sol",
+    "sha256": "d46671d1f0229648118974935547e547c802a46bf8b018d99040f025cea072ae"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/trie/MerkleTrie.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/trie/MerkleTrie.sol",
+    "sha256": "dfe27728b88de668b00b042d79181bf588758ce68b3247a638d03255beff3b8f"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/vendor/AddressAliasHelper.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/vendor/AddressAliasHelper.sol",
+    "sha256": "5e50ac377582ca57313e14676ddb32665726e7f331f6e908158c728655798e2e"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC20/extensions/draft-IERC20Permit.sol",
+    "sha256": "3e7aa0e0f69eec8f097ad664d525e7b3f0a3fda8dcdd97de5433ddb131db86ef"
+  },
+  {
+    "compilerPath": "lib/openzeppelin-contracts/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+    "archivePath": "sources/lib/openzeppelin-contracts/contracts/token/ERC721/extensions/IERC721Enumerable.sol",
+    "sha256": "ec7cb6a8cc0fdad9e3a707146b503d976595a880d24d62c99565787593f3660b"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/CrossDomainMessenger.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/CrossDomainMessenger.sol",
+    "sha256": "6f371c3408f1a12e1d53342c3631d80ef05a570d3d6200bdef1f97d6ebd09a26"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/libraries/trie/SecureMerkleTrie.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/libraries/trie/SecureMerkleTrie.sol",
+    "sha256": "84796ac92ce02e7cb4b5955aa3727c9ef98096c8e894e76fecaa079858f20720"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/OptimismMintableERC20.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/OptimismMintableERC20.sol",
+    "sha256": "906599c42efe57fcf8c26a7eebc2ff3f9a9c38a25a4faa2f5a3336c03486504e"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/IOptimismMintableERC20.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/IOptimismMintableERC20.sol",
+    "sha256": "a86a1f9db18405689542fad50db708aa6f68b82b4607eee40b88b1f84c0d7228"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/IOptimismMintableERC721.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/IOptimismMintableERC721.sol",
+    "sha256": "4820b682e59cc5905baacb90aeb93c0046de2e35270dc6c6f635576547edf111"
+  },
+  {
+    "compilerPath": "lib/optimism/packages/contracts-bedrock/contracts/universal/OptimismMintableERC20Factory.sol",
+    "archivePath": "sources/lib/optimism/packages/contracts-bedrock/contracts/universal/OptimismMintableERC20Factory.sol",
+    "sha256": "25e7a665b7e6319269aadc076a0c3e818e1c9dd55cebef6e884af8b391a023e3"
+  }
+]

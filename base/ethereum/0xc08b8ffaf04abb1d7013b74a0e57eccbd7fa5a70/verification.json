@@ -1,0 +1,56 @@
+{
+  "product": "base",
+  "network": "ethereum",
+  "chainId": 1,
+  "address": "0xc08b8fFAF04Abb1d7013B74a0E57Eccbd7fa5A70",
+  "label": "AggregateVerifier",
+  "role": "scope_address",
+  "parentAddress": null,
+  "directory": "base/ethereum/0xc08b8ffaf04abb1d7013b74a0e57eccbd7fa5a70",
+  "sourceProvider": "Sourcify",
+  "sourceUrl": "https://sourcify.dev/server/v2/contract/1/0xc08b8fFAF04Abb1d7013B74a0E57Eccbd7fa5A70?fields=sources,compilation,metadata,abi,deployment,proxyResolution,creationBytecode,runtimeBytecode",
+  "retrievedAt": "2026-12-26T09:56:26.057580+00:00",
+  "matchId": "58430356",
+  "match": "match",
+  "creationMatch": "match",
+  "runtimeMatch": "match",
+  "verifiedAt": "2026-11-05T00:33:42Z",
+  "deployment": {
+    "transactionHash": "0xc2f3aec472499a87f0bc14bab6aefb22edeb8222167e072dbedd54361ca6f298",
+    "blockNumber": "26285895",
+    "transactionIndex": "188",
+    "deployer": "0x644e3DedB0e4F83Bfcf8F9992964d240224B74dc"
+  },
+  "compilation": {
+    "language": "Solidity",
+    "compiler": "solc",
+    "compilerVersion": "0.8.15+commit.e14f2714",
+    "compilerSettings": {
+      "viaIR": false,
+      "metadata": {
+        "bytecodeHash": "none",
+        "useLiteralContent": false
+      },
+      "optimizer": {
+        "runs": 999999,
+        "enabled": true
+      },
+      "evmVersion": "london",
+      "remappings": [
+        "@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/",
+        "ds-test/=lib/solady/lib/ds-test/src/",
+        "solady/=lib/solady/"
+      ]
+    },
+    "name": "AggregateVerifier",
+    "fullyQualifiedName": "src/L1/proofs/AggregateVerifier.sol:AggregateVerifier"
+  },
+  "proxyResolution": {
+    "isProxy": false,
+    "proxyType": null,
+    "implementations": []
+  },
+  "sourcesArchived": 23,
+  "status": "verified_source_archived",
+  "providerPayloadSha256": "cc878353a43c623a7501e8365a21c433518735e41ec7b7e50ca74601c6bf12b8"
+}
